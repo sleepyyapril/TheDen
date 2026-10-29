@@ -1,0 +1,1 @@
+server-updates-received-custom = Restart on round end has been requested: ${message}

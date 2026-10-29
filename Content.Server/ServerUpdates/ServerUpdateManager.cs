@@ -21,7 +21,7 @@ namespace Content.Server.ServerUpdates;
 /// <summary>
 /// Responsible for restarting the server for update, when not disruptive.
 /// </summary>
-public sealed class ServerUpdateManager
+public sealed partial class ServerUpdateManager // DEN: add partial
 {
     [Dependency] private readonly IGameTiming _gameTiming = default!;
     [Dependency] private readonly IWatchdogApi _watchdog = default!;
