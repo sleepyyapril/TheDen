@@ -107,7 +107,7 @@ public readonly record struct MaterialAmountChangedEvent;
 /// Event raised to get all the materials that the
 /// </summary>
 [ByRefEvent]
-public record struct GetMaterialWhitelistEvent(EntityUid Storage)
+public partial record struct GetMaterialWhitelistEvent(EntityUid Storage)
 {
     public readonly EntityUid Storage = Storage;
 

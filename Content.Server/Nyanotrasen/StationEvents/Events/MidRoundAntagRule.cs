@@ -70,6 +70,6 @@ public sealed partial class MidRoundAntagRule : StationEventSystem<MidRoundAntag
 }
 
 [ByRefEvent]
-public record struct BeforeMidRoundAntagSpawnEvent(
+public partial record struct BeforeMidRoundAntagSpawnEvent(
     Entity<MidRoundAntagRuleComponent> MidRoundAntagRule,
     bool Cancelled = false);

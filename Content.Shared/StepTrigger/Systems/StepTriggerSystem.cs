@@ -259,7 +259,7 @@ public sealed partial class StepTriggerSystem : EntitySystem
 ///     Allows for entities to end the steptrigger early via args.Cancelled.
 /// </summary>
 [ByRefEvent]
-public record struct StepTriggerAttemptEvent(EntityUid Source, EntityUid Tripper, bool Continue, bool Cancelled);
+public partial record struct StepTriggerAttemptEvent(EntityUid Source, EntityUid Tripper, bool Continue, bool Cancelled);
 
 /// <summary>
 ///     Raised when an entity stands on a steptrigger initially (assuming it has both on and off states).

@@ -45,7 +45,7 @@ public sealed partial class AbsorbantDoAfterEvent : DoAfterEvent
 /// Raised when trying to spray something, for example a fire extinguisher.
 /// </summary>
 [ByRefEvent]
-public record struct SprayAttemptEvent(EntityUid User, bool Cancelled = false)
+public partial record struct SprayAttemptEvent(EntityUid User, bool Cancelled = false)
 {
     public void Cancel()
     {

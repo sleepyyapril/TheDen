@@ -472,10 +472,10 @@ public abstract partial class SharedStunSystem : EntitySystem
 ///     Raised directed on an entity when it is stunned.
 /// </summary>
 [ByRefEvent]
-public record struct StunnedEvent;
+public partial record struct StunnedEvent;
 
 /// <summary>
 ///     Raised directed on an entity when it is knocked down.
 /// </summary>
 [ByRefEvent]
-public record struct KnockedDownEvent;
+public partial record struct KnockedDownEvent;

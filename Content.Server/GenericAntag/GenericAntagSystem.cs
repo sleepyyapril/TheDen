@@ -79,4 +79,4 @@ public sealed partial class GenericAntagSystem : EntitySystem
 /// Use this to add a briefing, roles, etc.
 /// </summary>
 [ByRefEvent]
-public record struct GenericAntagCreatedEvent(EntityUid MindId, MindComponent Mind);
+public partial record struct GenericAntagCreatedEvent(EntityUid MindId, MindComponent Mind);

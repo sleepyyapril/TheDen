@@ -270,5 +270,5 @@ namespace Content.Server.PDA.Ringer
     }
 
     [ByRefEvent]
-    public record struct BeforeRingtoneSetEvent(Note[] Ringtone, bool Handled = false);
+    public partial record struct BeforeRingtoneSetEvent(Note[] Ringtone, bool Handled = false);
 }

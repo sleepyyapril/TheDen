@@ -108,7 +108,7 @@ public sealed partial class AdvertiseSystem : EntitySystem
 }
 
 [ByRefEvent]
-public record struct AttemptAdvertiseEvent(EntityUid? Advertiser)
+public partial record struct AttemptAdvertiseEvent(EntityUid? Advertiser)
 {
     public bool Cancelled = false;
 }

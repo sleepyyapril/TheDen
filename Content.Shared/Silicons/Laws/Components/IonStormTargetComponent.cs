@@ -59,4 +59,4 @@ public sealed partial class IonStormTargetComponent : Component
 /// Raised on an ion storm target to modify its laws.
 /// </summary>
 [ByRefEvent]
-public record struct IonStormLawsEvent(SiliconLawset Lawset);
+public partial record struct IonStormLawsEvent(SiliconLawset Lawset);

@@ -431,7 +431,7 @@ public sealed partial class AfterGeneralRecordCreatedEvent : StationRecordEvent
 /// </summary>
 public sealed partial class RecordRemovedEvent : StationRecordEvent
 {
-    public RecordRemovedEvent(StationRecordKey key) : base(key)
+    public partial recordRemovedEvent(StationRecordKey key) : base(key)
     {
     }
 }
@@ -443,7 +443,7 @@ public sealed partial class RecordRemovedEvent : StationRecordEvent
 /// </summary>
 public sealed partial class RecordModifiedEvent : StationRecordEvent
 {
-    public RecordModifiedEvent(StationRecordKey key) : base(key)
+    public partial recordModifiedEvent(StationRecordKey key) : base(key)
     {
     }
 }

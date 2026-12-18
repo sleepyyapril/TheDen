@@ -510,4 +510,4 @@ public sealed partial class AdminSystem : EntitySystem
 /// </summary>
 /// <param name="PlayerNetUserId">NetUserId of the player that was the target of the Erase</param>
 [ByRefEvent]
-public record struct EraseEvent(NetUserId PlayerNetUserId);
+public partial record struct EraseEvent(NetUserId PlayerNetUserId);

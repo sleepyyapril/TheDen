@@ -202,4 +202,4 @@ public struct AttemptPacifiedThrowEvent
 ///     <see cref="Reason"/> should be a loc string, if there needs to be special text for why the user isn't able to attack this.
 /// </summary>
 [ByRefEvent]
-public record struct AttemptPacifiedAttackEvent(EntityUid User, bool Cancelled = false, string Reason = "pacified-cannot-harm-directly");
+public partial record struct AttemptPacifiedAttackEvent(EntityUid User, bool Cancelled = false, string Reason = "pacified-cannot-harm-directly");

@@ -52,4 +52,4 @@ public sealed partial class StationAiCoreComponent : Component
 /// </summary>
 /// <param name="NewRemoteEntity">The entity UID of the replacement entity</param>
 [ByRefEvent]
-public record struct StationAiRemoteEntityReplacementEvent(EntityUid? NewRemoteEntity);
+public partial record struct StationAiRemoteEntityReplacementEvent(EntityUid? NewRemoteEntity);

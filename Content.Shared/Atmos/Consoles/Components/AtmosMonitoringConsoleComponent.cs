@@ -242,7 +242,7 @@ public struct AtmosMonitoringConsoleEntry
 /// <param name="PipeLayer">The associated pipe layer.</param>
 /// <param name="HexCode">The color of the pipe.</param>
 [Serializable, NetSerializable]
-public record AtmosMonitoringConsoleSubnet(int NetId, AtmosPipeLayer PipeLayer, string HexCode);
+public partial record AtmosMonitoringConsoleSubnet(int NetId, AtmosPipeLayer PipeLayer, string HexCode);
 
 public enum AtmosPipeChunkDataFacing : byte
 {

@@ -10,5 +10,5 @@ namespace Content.Shared.Fax.Components;
 /// Event for killing any mob within the fax machine.
 /// </summary
 [ByRefEvent]
-public record struct DamageOnFaxecuteEvent(FaxMachineComponent? Action);
+public partial record struct DamageOnFaxecuteEvent(FaxMachineComponent? Action);
 

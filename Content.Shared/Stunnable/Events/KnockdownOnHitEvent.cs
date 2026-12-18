@@ -6,4 +6,4 @@
 namespace Content.Shared.Stunnable.Events;
 
 [ByRefEvent]
-public record struct KnockdownOnHitAttemptEvent(bool Cancelled);
+public partial record struct KnockdownOnHitAttemptEvent(bool Cancelled);

@@ -169,7 +169,7 @@ public sealed partial class FoldableSystem : EntitySystem
 /// </summary>
 /// <param name="Cancelled"></param>
 [ByRefEvent]
-public record struct FoldAttemptEvent(bool Cancelled = false);
+public partial record struct FoldAttemptEvent(bool Cancelled = false);
 
 /// <summary>
 /// Event raised on an entity after it has been folded.

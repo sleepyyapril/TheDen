@@ -54,4 +54,4 @@ public sealed partial class DamageMarkerComponent : Component
 ///     I hate having to deal with only serverside for this, but atmos is not predicted lmao.
 ///     EE-TODO: MAS :trolley:
 /// </remarks>
-public record struct ApplyMarkerBonusEvent(EntityUid Weapon, EntityUid User);
+public partial record struct ApplyMarkerBonusEvent(EntityUid Weapon, EntityUid User);

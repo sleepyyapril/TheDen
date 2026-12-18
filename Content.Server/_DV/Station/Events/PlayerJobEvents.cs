@@ -16,7 +16,7 @@ namespace Content.Server._DV.Station.Events;
 /// <param name="NetUserId">Player whos jobs were removed</param>
 /// <param name="PlayerJobs">Entry in PlayerJobs removed a list of JobPrototypes</param>
 [ByRefEvent]
-public record struct PlayerJobsRemovedEvent(NetUserId NetUserId, List<ProtoId<JobPrototype>> PlayerJobs);
+public partial record struct PlayerJobsRemovedEvent(NetUserId NetUserId, List<ProtoId<JobPrototype>> PlayerJobs);
 
 /// <summary>
 /// Raised on a staion when a job is added to a player
@@ -24,4 +24,4 @@ public record struct PlayerJobsRemovedEvent(NetUserId NetUserId, List<ProtoId<Jo
 /// <param name="NetUserId">Player who recived a job</param>
 /// <param name="JobPrototypeId">Id of the jobPrototype added</param>
 [ByRefEvent]
-public record struct PlayerJobAddedEvent(NetUserId NetUserId, string JobPrototypeId);
+public partial record struct PlayerJobAddedEvent(NetUserId NetUserId, string JobPrototypeId);

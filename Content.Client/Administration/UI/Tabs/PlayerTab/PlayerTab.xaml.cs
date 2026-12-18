@@ -240,5 +240,5 @@ namespace Content.Client.Administration.UI.Tabs.PlayerTab
         #endregion
     }
 
-    public record PlayerListData(PlayerInfo Info, string FilteringString) : ListData;
+    public partial record PlayerListData(PlayerInfo Info, string FilteringString) : ListData;
 }

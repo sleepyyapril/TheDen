@@ -350,10 +350,10 @@ public sealed partial class ObjectivesSystem : SharedObjectivesSystem
 /// The objectives system already checks if the game rule is added so you don't need to check that in this event's handler.
 /// </remarks>
 [ByRefEvent]
-public record struct ObjectivesTextGetInfoEvent(List<(EntityUid, string)> Minds, string AgentName);
+public partial record struct ObjectivesTextGetInfoEvent(List<(EntityUid, string)> Minds, string AgentName);
 
 /// <summary>
 /// Raised on the game rule before text for each agent's objectives is added, letting you prepend something.
 /// </summary>
 [ByRefEvent]
-public record struct ObjectivesTextPrependEvent(string Text);
+public partial record struct ObjectivesTextPrependEvent(string Text);

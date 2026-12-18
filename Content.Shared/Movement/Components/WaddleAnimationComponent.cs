@@ -12,7 +12,7 @@ namespace Content.Shared.Movement.Components;
 /// </summary>
 /// <param name="Entity">The newly be-waddled.</param>
 [ByRefEvent]
-public record struct StartedWaddlingEvent(EntityUid Entity)
+public partial record struct StartedWaddlingEvent(EntityUid Entity)
 {
     public EntityUid Entity = Entity;
 }
@@ -22,7 +22,7 @@ public record struct StartedWaddlingEvent(EntityUid Entity)
 /// </summary>
 /// <param name="Entity">The former waddle-er.</param>
 [ByRefEvent]
-public record struct StoppedWaddlingEvent(EntityUid Entity)
+public partial record struct StoppedWaddlingEvent(EntityUid Entity)
 {
     public EntityUid Entity = Entity;
 }

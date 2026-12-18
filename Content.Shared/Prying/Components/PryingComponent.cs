@@ -53,7 +53,7 @@ public sealed partial class PryingComponent : Component
 /// Cancel to stop the entity from being pried open.
 /// </summary>
 [ByRefEvent]
-public record struct BeforePryEvent(EntityUid User, bool PryPowered, bool Force)
+public partial record struct BeforePryEvent(EntityUid User, bool PryPowered, bool Force)
 {
     public readonly EntityUid User = User;
 
@@ -80,7 +80,7 @@ public readonly record struct PriedEvent(EntityUid User)
 /// Multiply PryTimeModifier by the desired amount.
 /// </summary>
 [ByRefEvent]
-public record struct GetPryTimeModifierEvent
+public partial record struct GetPryTimeModifierEvent
 {
     public readonly EntityUid User;
     public float PryTimeModifier = 1.0f;

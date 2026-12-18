@@ -475,7 +475,7 @@ namespace Content.Shared.Damage
     ///     Raised before damage is done, so stuff can cancel it if necessary.
     /// </summary>
     [ByRefEvent]
-    public record struct BeforeDamageChangedEvent(
+    public partial record struct BeforeDamageChangedEvent(
         DamageSpecifier Damage,
         EntityUid? Origin = null,
         TargetBodyPart? TargetPart = null, // Shitmed Change
@@ -486,7 +486,7 @@ namespace Content.Shared.Damage
     ///     Shitmed Change: Raised on parts before damage is done so we can cancel the damage if they evade.
     /// </summary>
     [ByRefEvent]
-    public record struct TryChangePartDamageEvent(
+    public partial record struct TryChangePartDamageEvent(
         DamageSpecifier Damage,
         EntityUid? Origin = null,
         TargetBodyPart? TargetPart = null,

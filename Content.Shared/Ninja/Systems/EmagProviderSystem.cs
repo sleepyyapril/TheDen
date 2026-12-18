@@ -69,4 +69,4 @@ public sealed partial class EmagProviderSystem : EntitySystem
 /// Raised on the player when emagging something.
 /// </summary>
 [ByRefEvent]
-public record struct EmaggedSomethingEvent(EntityUid Target);
+public partial record struct EmaggedSomethingEvent(EntityUid Target);

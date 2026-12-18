@@ -35,7 +35,7 @@ public sealed partial class PressureProtectionComponent : Component
 /// Event raised on an entity with <see cref="PressureProtectionComponent"/> in order to adjust its default values.
 /// </summary>
 [ByRefEvent]
-public record struct GetPressureProtectionValuesEvent
+public partial record struct GetPressureProtectionValuesEvent
 {
     public float HighPressureMultiplier;
     public float HighPressureModifier;

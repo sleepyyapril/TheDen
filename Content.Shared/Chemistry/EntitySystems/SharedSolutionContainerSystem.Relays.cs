@@ -16,7 +16,7 @@ namespace Content.Shared.Chemistry.EntitySystems;
 /// This event alerts system that the solution was changed
 /// </summary>
 [ByRefEvent]
-public record struct SolutionContainerChangedEvent
+public partial record struct SolutionContainerChangedEvent
 {
     public readonly Solution Solution;
     public readonly string SolutionId;
@@ -32,7 +32,7 @@ public record struct SolutionContainerChangedEvent
 /// An event raised when more reagents are added to a (managed) solution than it can hold.
 /// </summary>
 [ByRefEvent]
-public record struct SolutionContainerOverflowEvent(EntityUid SolutionEnt, Solution SolutionHolder, Solution Overflow)
+public partial record struct SolutionContainerOverflowEvent(EntityUid SolutionEnt, Solution SolutionHolder, Solution Overflow)
 {
     /// <summary>The entity which contains the solution that has overflowed.</summary>
     public readonly EntityUid SolutionEnt = SolutionEnt;
@@ -54,7 +54,7 @@ public record struct SolutionContainerOverflowEvent(EntityUid SolutionEnt, Solut
 /// <param name="ContainerEnt">The container entity that the event is being relayed to.</param>
 /// <param name="Name">The name of the solution entity that the event is being relayed from.</param>
 [ByRefEvent]
-public record struct SolutionRelayEvent<TEvent>(TEvent Event, EntityUid ContainerEnt, string Name)
+public partial record struct SolutionRelayEvent<TEvent>(TEvent Event, EntityUid ContainerEnt, string Name)
 {
     public readonly EntityUid ContainerEnt = ContainerEnt;
     public readonly string Name = Name;
@@ -69,7 +69,7 @@ public record struct SolutionRelayEvent<TEvent>(TEvent Event, EntityUid Containe
 /// <param name="SolutionEnt">The solution entity that the event is being relayed to.</param>
 /// <param name="Name">The name of the solution entity that the event is being relayed to.</param>
 [ByRefEvent]
-public record struct SolutionContainerRelayEvent<TEvent>(TEvent Event, Entity<SolutionComponent> SolutionEnt, string Name)
+public partial record struct SolutionContainerRelayEvent<TEvent>(TEvent Event, Entity<SolutionComponent> SolutionEnt, string Name)
 {
     public readonly Entity<SolutionComponent> SolutionEnt = SolutionEnt;
     public readonly string Name = Name;

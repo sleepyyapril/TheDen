@@ -52,10 +52,10 @@ public abstract class SharedItemCreatorSystem : EntitySystem
 /// Raised on the item creator before adding the action.
 /// </summary>
 [ByRefEvent]
-public record struct CheckItemCreatorEvent(EntityUid User, bool Cancelled = false);
+public partial record struct CheckItemCreatorEvent(EntityUid User, bool Cancelled = false);
 
 /// <summary>
 /// Raised on the item creator before creating an item.
 /// </summary>
 [ByRefEvent]
-public record struct CreateItemAttemptEvent(EntityUid User, bool Cancelled = false);
+public partial record struct CreateItemAttemptEvent(EntityUid User, bool Cancelled = false);

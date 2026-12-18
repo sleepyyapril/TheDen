@@ -261,7 +261,7 @@ public sealed partial class PsionicHypnoSystem : EntitySystem
     }
 }
 
-public record struct HypnosisBrokenEvent(Entity<HypnotizedComponent> hypnotized)
+public partial record struct HypnosisBrokenEvent(Entity<HypnotizedComponent> hypnotized)
 {
     public Entity<HypnotizedComponent> Hypnotized { get; set; } = hypnotized;
 }

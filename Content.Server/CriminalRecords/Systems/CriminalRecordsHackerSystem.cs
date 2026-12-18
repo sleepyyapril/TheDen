@@ -64,4 +64,4 @@ public sealed partial class CriminalRecordsHackerSystem : SharedCriminalRecordsH
 /// Raised on the user after hacking a criminal records console.
 /// </summary>
 [ByRefEvent]
-public record struct CriminalRecordsHackedEvent(EntityUid User, EntityUid Target);
+public partial record struct CriminalRecordsHackedEvent(EntityUid User, EntityUid Target);

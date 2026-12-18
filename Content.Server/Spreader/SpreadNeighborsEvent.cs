@@ -15,7 +15,7 @@ namespace Content.Server.Spreader;
 /// If the spread is no longer able to happen you MUST cancel this event!
 /// </summary>
 [ByRefEvent]
-public record struct SpreadNeighborsEvent
+public partial record struct SpreadNeighborsEvent
 {
     public ValueList<(MapGridComponent Grid, TileRef Tile)> NeighborFreeTiles;
     public ValueList<EntityUid> Neighbors;

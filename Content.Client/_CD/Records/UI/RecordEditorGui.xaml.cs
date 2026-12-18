@@ -28,7 +28,7 @@ public sealed partial class RecordEditorGui : Control
     private Action<PlayerProvidedCharacterRecords>? _updateProfileRecords;
     private PlayerProvidedCharacterRecords _records = default!;
 
-    public RecordEditorGui()
+    public partial recordEditorGui()
     {
         RobustXamlLoader.Load(this);
 

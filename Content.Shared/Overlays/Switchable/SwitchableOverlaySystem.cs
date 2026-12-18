@@ -202,4 +202,4 @@ public abstract class SwitchableOverlaySystem<TComp, TEvent> : EntitySystem
 }
 
 [ByRefEvent]
-public record struct SwitchableOverlayToggledEvent(EntityUid User, bool Activated);
+public partial record struct SwitchableOverlayToggledEvent(EntityUid User, bool Activated);

@@ -348,4 +348,4 @@ public sealed partial class StockMarketSystem : EntitySystem
 /// Broadcast whenever a stock market is updated.
 /// </summary>
 [ByRefEvent]
-public record struct StockMarketUpdatedEvent(EntityUid Station);
+public partial record struct StockMarketUpdatedEvent(EntityUid Station);

@@ -121,4 +121,4 @@ public sealed partial class DoAfter
 /// <remarks>
 ///     Can be used to track currently active do-afters to prevent simultaneous do-afters.
 /// </remarks>
-public record struct DoAfterId(EntityUid Uid, ushort Index);
+public partial record struct DoAfterId(EntityUid Uid, ushort Index);

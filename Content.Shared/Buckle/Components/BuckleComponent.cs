@@ -102,7 +102,7 @@ public sealed partial class BuckleComponent : Component
 /// Event raised directed at a strap entity before some entity gets buckled to it.
 /// </summary>
 [ByRefEvent]
-public record struct StrapAttemptEvent(
+public partial record struct StrapAttemptEvent(
     Entity<StrapComponent> Strap,
     Entity<BuckleComponent> Buckle,
     EntityUid? User,
@@ -115,7 +115,7 @@ public record struct StrapAttemptEvent(
 /// Event raised directed at a buckle entity before it gets buckled to some strap entity.
 /// </summary>
 [ByRefEvent]
-public record struct BuckleAttemptEvent(
+public partial record struct BuckleAttemptEvent(
     Entity<StrapComponent> Strap,
     Entity<BuckleComponent> Buckle,
     EntityUid? User,
@@ -128,7 +128,7 @@ public record struct BuckleAttemptEvent(
 /// Event raised directed at a strap entity before some entity gets unbuckled from it.
 /// </summary>
 [ByRefEvent]
-public record struct UnstrapAttemptEvent(
+public partial record struct UnstrapAttemptEvent(
     Entity<StrapComponent> Strap,
     Entity<BuckleComponent> Buckle,
     EntityUid? User,
@@ -141,7 +141,7 @@ public record struct UnstrapAttemptEvent(
 /// Event raised directed at a buckle entity before it gets unbuckled.
 /// </summary>
 [ByRefEvent]
-public record struct UnbuckleAttemptEvent(
+public partial record struct UnbuckleAttemptEvent(
     Entity<StrapComponent> Strap,
     Entity<BuckleComponent> Buckle,
     EntityUid? User,

@@ -169,7 +169,7 @@ public  ThermalVisionOverlay : Overlay
     }
 }
 
-public record struct ThermalVisionRenderEntry(
+public partial record struct ThermalVisionRenderEntry(
     Entity<SpriteComponent, TransformComponent> Ent,
     MapId? Map,
     Angle EyeRot);

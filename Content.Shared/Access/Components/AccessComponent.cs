@@ -68,7 +68,7 @@ public struct GetAdditionalAccessEvent
 }
 
 [ByRefEvent]
-public record struct GetAccessTagsEvent(HashSet<ProtoId<AccessLevelPrototype>> Tags, IPrototypeManager PrototypeManager)
+public partial record struct GetAccessTagsEvent(HashSet<ProtoId<AccessLevelPrototype>> Tags, IPrototypeManager PrototypeManager)
 {
     public void AddGroup(ProtoId<AccessGroupPrototype> group)
     {

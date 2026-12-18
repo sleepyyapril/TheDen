@@ -518,4 +518,4 @@ public sealed partial class CartridgeAfterInteractEvent : EntityEventArgs
 /// Raised on an attempt of program installation.
 /// </summary>
 [ByRefEvent]
-public record struct ProgramInstallationAttempt(EntityUid LoaderUid, string Prototype, bool Cancelled = false);
+public partial record struct ProgramInstallationAttempt(EntityUid LoaderUid, string Prototype, bool Cancelled = false);

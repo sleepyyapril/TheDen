@@ -10,4 +10,4 @@ namespace Content.Shared.Weapons.Ranged.Events;
 /// </summary>
 /// <param name="Cancelled">If set to true, the muzzle flash will not be shown.</param>
 [ByRefEvent]
-public record struct GunMuzzleFlashAttemptEvent(bool Cancelled);
+public partial record struct GunMuzzleFlashAttemptEvent(bool Cancelled);

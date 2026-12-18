@@ -606,4 +606,4 @@ public abstract class SharedMindSystem : EntitySystem
 /// </summary>
 /// <param name="Dead"></param>
 [ByRefEvent]
-public record struct GetCharactedDeadIcEvent(bool? Dead);
+public partial record struct GetCharactedDeadIcEvent(bool? Dead);

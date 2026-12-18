@@ -284,7 +284,7 @@ public sealed partial class PressurizedSolutionSystem : EntitySystem
 }
 
 [ByRefEvent]
-public record struct AttemptAddFizzinessEvent(Entity<PressurizedSolutionComponent> Entity, float Amount)
+public partial record struct AttemptAddFizzinessEvent(Entity<PressurizedSolutionComponent> Entity, float Amount)
 {
     public bool Cancelled;
 }

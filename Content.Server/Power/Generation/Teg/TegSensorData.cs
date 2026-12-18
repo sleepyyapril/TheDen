@@ -48,7 +48,7 @@ public sealed partial class TegSensorData
     /// <param name="OutletPressure">Pressure measured at the circulator's output pipe</param>
     /// <param name="InletTemperature">Temperature measured at the circulator's input pipe</param>
     /// <param name="OutletTemperature">Temperature measured at the circulator's output pipe</param>
-    public record struct Circulator(
+    public partial record struct Circulator(
         float InletPressure,
         float OutletPressure,
         float InletTemperature,

@@ -34,7 +34,7 @@ public sealed partial class NukeChatMessagesCommand : ToolshedCommand
     }
 }
 
-public record struct NukeMessagesForUsernameError(string Reason) : IConError
+public partial record struct NukeMessagesForUsernameError(string Reason) : IConError
 {
     public FormattedMessage DescribeInner()
     {

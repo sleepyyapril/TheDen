@@ -27,4 +27,4 @@ public sealed partial class SurgeryToolComponent : Component
 ///     If this is cancelled the step can't be completed.
 /// </summary>
 [ByRefEvent]
-public record struct SurgeryToolUsedEvent(EntityUid User, EntityUid Target, bool Cancelled = false);
+public partial record struct SurgeryToolUsedEvent(EntityUid User, EntityUid Target, bool Cancelled = false);

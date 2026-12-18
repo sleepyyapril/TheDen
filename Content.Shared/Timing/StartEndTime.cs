@@ -17,7 +17,7 @@ namespace Content.Shared.Timing;
 /// <param name="Start">The time the action starts.</param>
 /// <param name="End">The time action ends.</param>
 [Serializable]
-public record struct StartEndTime(TimeSpan Start, TimeSpan End)
+public partial record struct StartEndTime(TimeSpan Start, TimeSpan End)
 {
     /// <summary>
     /// How long the action takes.

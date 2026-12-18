@@ -9,4 +9,4 @@ namespace Content.Server.Ninja.Events;
 /// Raised on the ninja and suit when the suit has its powercell changed.
 /// </summary>
 [ByRefEvent]
-public record struct NinjaBatteryChangedEvent(EntityUid Battery, EntityUid BatteryHolder);
+public partial record struct NinjaBatteryChangedEvent(EntityUid Battery, EntityUid BatteryHolder);

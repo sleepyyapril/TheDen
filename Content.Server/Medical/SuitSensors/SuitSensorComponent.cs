@@ -121,7 +121,7 @@ public sealed partial class SuitSensorComponent : Component
 }
 
 [ByRefEvent]
-public record struct SuitSensorsSendAttemptEvent
+public partial record struct SuitSensorsSendAttemptEvent
 {
     public bool Cancelled;
 };

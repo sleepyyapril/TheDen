@@ -317,7 +317,7 @@ internal sealed partial class ChargerSystem : EntitySystem
 
 // Goobstation - Modsuits stuff
 [ByRefEvent]
-public record struct FindInventoryBatteryEvent() : IInventoryRelayEvent
+public partial record struct FindInventoryBatteryEvent() : IInventoryRelayEvent
 {
     public SlotFlags TargetSlots { get; } = SlotFlags.WITHOUT_POCKET;
 

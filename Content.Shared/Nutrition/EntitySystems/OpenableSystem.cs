@@ -224,10 +224,10 @@ public sealed partial class OpenableSystem : EntitySystem
 /// Raised after an Openable is opened.
 /// </summary>
 [ByRefEvent]
-public record struct OpenableOpenedEvent(EntityUid? User = null);
+public partial record struct OpenableOpenedEvent(EntityUid? User = null);
 
 /// <summary>
 /// Raised after an Openable is closed.
 /// </summary>
 [ByRefEvent]
-public record struct OpenableClosedEvent(EntityUid? User = null);
+public partial record struct OpenableClosedEvent(EntityUid? User = null);

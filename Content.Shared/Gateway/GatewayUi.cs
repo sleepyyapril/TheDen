@@ -71,7 +71,7 @@ public sealed partial class GatewayBoundUserInterfaceState : BoundUserInterfaceS
 }
 
 [Serializable, NetSerializable]
-public record struct GatewayDestinationData
+public partial record struct GatewayDestinationData
 {
     public NetEntity Entity;
 

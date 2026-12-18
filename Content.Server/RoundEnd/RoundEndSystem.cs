@@ -530,7 +530,7 @@ namespace Content.Server.RoundEnd
     }
 
     [ByRefEvent]
-    public record struct CanCallOrRecallEvent(EntityUid Station, bool Cancelled = false);
+    public partial record struct CanCallOrRecallEvent(EntityUid Station, bool Cancelled = false);
 
     public enum RoundEndBehavior : byte
     {

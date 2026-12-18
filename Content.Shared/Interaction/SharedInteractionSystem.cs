@@ -1509,7 +1509,7 @@ namespace Content.Shared.Interaction
     ///     Raised directed by-ref on an entity to determine what item will be used in interactions.
     /// </summary>
     [ByRefEvent]
-    public record struct GetUsedEntityEvent()
+    public partial record struct GetUsedEntityEvent()
     {
         public EntityUid? Used = null;
 
@@ -1522,7 +1522,7 @@ namespace Content.Shared.Interaction
     /// </summary>
     /// <param name="Cancelled">Whether the hand interaction should be cancelled.</param>
     [ByRefEvent]
-    public record struct CombatModeShouldHandInteractEvent(bool Cancelled = false);
+    public partial record struct CombatModeShouldHandInteractEvent(bool Cancelled = false);
 
     /// <summary>
     /// Override event raised directed on the user to say the target is accessible.
@@ -1530,7 +1530,7 @@ namespace Content.Shared.Interaction
     /// <param name="User"></param>
     /// <param name="Target"></param>
     [ByRefEvent]
-    public record struct AccessibleOverrideEvent(EntityUid User, EntityUid Target)
+    public partial record struct AccessibleOverrideEvent(EntityUid User, EntityUid Target)
     {
         public readonly EntityUid User = User;
         public readonly EntityUid Target = Target;
@@ -1543,7 +1543,7 @@ namespace Content.Shared.Interaction
     /// Override event raised directed on a user to check InRangeUnoccluded AND InRangeUnobstructed to the target if you require custom logic.
     /// </summary>
     [ByRefEvent]
-    public record struct InRangeOverrideEvent(EntityUid User, EntityUid Target)
+    public partial record struct InRangeOverrideEvent(EntityUid User, EntityUid Target)
     {
         public readonly EntityUid User = User;
         public readonly EntityUid Target = Target;

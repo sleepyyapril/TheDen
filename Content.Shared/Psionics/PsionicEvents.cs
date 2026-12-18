@@ -15,7 +15,7 @@ namespace Content.Shared.Psionics;
 /// <param name="amplificationChangedAmount"></param>
 /// <param name="dampeningChangedAmount"></param>
 [ByRefEvent]
-public record struct OnSetPsionicStatsEvent(float AmplificationChangedAmount, float DampeningChangedAmount);
+public partial record struct OnSetPsionicStatsEvent(float AmplificationChangedAmount, float DampeningChangedAmount);
 
 [ByRefEvent]
-public record struct OnMindbreakEvent();
+public partial record struct OnMindbreakEvent();

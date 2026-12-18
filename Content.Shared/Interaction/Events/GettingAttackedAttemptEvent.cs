@@ -10,4 +10,4 @@ namespace Content.Shared.Interaction.Events;
 /// Raised directed on the target entity when being attacked.
 /// </summary>
 [ByRefEvent]
-public record struct GettingAttackedAttemptEvent(bool Cancelled);
+public partial record struct GettingAttackedAttemptEvent(bool Cancelled);

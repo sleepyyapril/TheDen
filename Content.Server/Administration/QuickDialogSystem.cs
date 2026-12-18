@@ -180,7 +180,7 @@ public sealed partial class QuickDialogSystem : EntitySystem
 /// A type used with quick dialogs to indicate you want a large entry window for text and not a short one.
 /// </summary>
 /// <param name="String">The string retrieved.</param>
-public record struct LongString(string String)
+public partial record struct LongString(string String)
 {
     public static implicit operator string(LongString longString)
     {

@@ -427,7 +427,7 @@ public sealed partial class PricingSystem : EntitySystem
 /// A directed by-ref event fired on an entity when something needs to know it's price. This value is not cached.
 /// </summary>
 [ByRefEvent]
-public record struct PriceCalculationEvent()
+public partial record struct PriceCalculationEvent()
 {
     /// <summary>
     /// The total price of the entity.
@@ -444,7 +444,7 @@ public record struct PriceCalculationEvent()
 /// Raised broadcast for an entity prototype to determine its estimated price.
 /// </summary>
 [ByRefEvent]
-public record struct EstimatedPriceCalculationEvent()
+public partial record struct EstimatedPriceCalculationEvent()
 {
     public required EntityPrototype Prototype;
 

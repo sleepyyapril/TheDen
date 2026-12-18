@@ -146,7 +146,7 @@ public abstract class SharedLightReactiveSystem : EntitySystem
 /// ONLY called when NetSync is not enabled. Otherwise, uses the light directly.
 /// </summary>
 [ByRefEvent]
-public record struct OnGetLightEnergyEvent()
+public partial record struct OnGetLightEnergyEvent()
 {
     public float LightEnergy = 0f;
     public float LightRadius = 0f;

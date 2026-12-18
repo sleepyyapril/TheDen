@@ -11,7 +11,7 @@ namespace Content.Server.Sticky.Events;
 ///     Risen on sticky entity to see if it can stick to another entity.
 /// </summary>
 [ByRefEvent]
-public record struct AttemptEntityStickEvent(EntityUid Target, EntityUid User)
+public partial record struct AttemptEntityStickEvent(EntityUid Target, EntityUid User)
 {
     public readonly EntityUid Target = Target;
     public readonly EntityUid User = User;
@@ -22,7 +22,7 @@ public record struct AttemptEntityStickEvent(EntityUid Target, EntityUid User)
 ///     Risen on sticky entity to see if it can unstick from another entity.
 /// </summary>
 [ByRefEvent]
-public record struct AttemptEntityUnstickEvent(EntityUid Target, EntityUid User)
+public partial record struct AttemptEntityUnstickEvent(EntityUid Target, EntityUid User)
 {
     public readonly EntityUid Target = Target;
     public readonly EntityUid User = User;

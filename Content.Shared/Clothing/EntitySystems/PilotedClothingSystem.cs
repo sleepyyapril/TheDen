@@ -151,24 +151,24 @@ public sealed partial class PilotedClothingSystem : EntitySystem
 /// Raised on the Pilot when they gain control of the Wearer.
 /// </summary>
 [ByRefEvent]
-public record struct StartedPilotingClothingEvent(EntityUid Clothing, EntityUid Wearer);
+public partial record struct StartedPilotingClothingEvent(EntityUid Clothing, EntityUid Wearer);
 
 /// <summary>
 /// Raised on the Pilot when they lose control of the Wearer,
 /// due to the Pilot exiting the clothing or the clothing being unequipped by the Wearer.
 /// </summary>
 [ByRefEvent]
-public record struct StoppedPilotingClothingEvent(EntityUid Clothing, EntityUid Wearer);
+public partial record struct StoppedPilotingClothingEvent(EntityUid Clothing, EntityUid Wearer);
 
 /// <summary>
 /// Raised on the Wearer when the Pilot gains control of them.
 /// </summary>
 [ByRefEvent]
-public record struct StartingBeingPilotedByClothing(EntityUid Clothing, EntityUid Pilot);
+public partial record struct StartingBeingPilotedByClothing(EntityUid Clothing, EntityUid Pilot);
 
 /// <summary>
 /// Raised on the Wearer when the Pilot loses control of them
 /// due to the Pilot exiting the clothing or the clothing being unequipped by the Wearer.
 /// </summary>
 [ByRefEvent]
-public record struct StoppedBeingPilotedByClothing(EntityUid Clothing, EntityUid Pilot);
+public partial record struct StoppedBeingPilotedByClothing(EntityUid Clothing, EntityUid Pilot);

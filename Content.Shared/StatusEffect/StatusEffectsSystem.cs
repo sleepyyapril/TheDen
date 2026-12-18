@@ -519,7 +519,7 @@ namespace Content.Shared.StatusEffect
     ///     Raised on an entity before a status effect is added to determine if adding it should be cancelled.
     /// </summary>
     [ByRefEvent]
-    public record struct BeforeStatusEffectAddedEvent(string Key, bool Cancelled=false);
+    public partial record struct BeforeStatusEffectAddedEvent(string Key, bool Cancelled=false);
 
     public readonly struct StatusEffectAddedEvent
     {

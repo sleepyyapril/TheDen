@@ -107,7 +107,7 @@ public sealed partial class EmagSystem : EntitySystem
 }
 
 [ByRefEvent]
-public record struct GotEmaggedEvent(EntityUid UserUid, bool Handled = false, bool Repeatable = false);
+public partial record struct GotEmaggedEvent(EntityUid UserUid, bool Handled = false, bool Repeatable = false);
 
 [ByRefEvent]
-public record struct OnAttemptEmagEvent(EntityUid UserUid, bool Handled = false);
+public partial record struct OnAttemptEmagEvent(EntityUid UserUid, bool Handled = false);

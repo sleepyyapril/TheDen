@@ -86,10 +86,10 @@ public readonly struct AtmosDeviceUpdateEvent(float dt, Entity<GridAtmosphereCom
 ///     Raised directed on an atmos device when it is enabled.
 /// </summary>
 [ByRefEvent]
-public record struct AtmosDeviceEnabledEvent;
+public partial record struct AtmosDeviceEnabledEvent;
 
 /// <summary>
 ///     Raised directed on an atmos device when it is enabled.
 /// </summary>
 [ByRefEvent]
-public record struct AtmosDeviceDisabledEvent;
+public partial record struct AtmosDeviceDisabledEvent;

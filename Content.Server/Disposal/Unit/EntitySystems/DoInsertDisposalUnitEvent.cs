@@ -7,5 +7,5 @@
 
 namespace Content.Server.Disposal.Unit.EntitySystems
 {
-    public record DoInsertDisposalUnitEvent(EntityUid? User, EntityUid ToInsert, EntityUid Unit);
+    public partial record DoInsertDisposalUnitEvent(EntityUid? User, EntityUid ToInsert, EntityUid Unit);
 }

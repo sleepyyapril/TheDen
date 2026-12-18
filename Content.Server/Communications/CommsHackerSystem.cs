@@ -106,4 +106,4 @@ public sealed partial class CommsHackerSystem : SharedCommsHackerSystem
 /// For example, you could add a marker component after a threat is called in then check if the user doesn't have that marker before adding CommsHackerComponent.
 /// </remarks>
 [ByRefEvent]
-public record struct ThreatCalledInEvent(EntityUid Used, EntityUid Target);
+public partial record struct ThreatCalledInEvent(EntityUid Used, EntityUid Target);

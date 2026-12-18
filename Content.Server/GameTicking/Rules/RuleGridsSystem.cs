@@ -79,4 +79,4 @@ public sealed partial class RuleGridsSystem : GameRuleSystem<RuleGridsComponent>
 /// A single rule can only load grids for a single map, attempts to load more are ignored.
 /// </summary>
 [ByRefEvent]
-public record struct RuleLoadedGridsEvent(MapId Map, IReadOnlyList<EntityUid> Grids);
+public partial record struct RuleLoadedGridsEvent(MapId Map, IReadOnlyList<EntityUid> Grids);

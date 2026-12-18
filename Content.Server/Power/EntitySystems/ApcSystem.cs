@@ -223,4 +223,4 @@ public sealed partial class ApcSystem : EntitySystem
 }
 
 [ByRefEvent]
-public record struct ApcToggleMainBreakerAttemptEvent(bool Cancelled);
+public partial record struct ApcToggleMainBreakerAttemptEvent(bool Cancelled);

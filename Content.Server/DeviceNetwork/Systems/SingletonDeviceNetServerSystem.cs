@@ -137,10 +137,10 @@ public sealed partial class SingletonDeviceNetServerSystem : EntitySystem
 /// Raised when a server gets activated and connected to the device net
 /// </summary>
 [ByRefEvent]
-public record struct DeviceNetServerConnectedEvent;
+public partial record struct DeviceNetServerConnectedEvent;
 
 /// <summary>
 /// Raised when a server gets disconnected
 /// </summary>
 [ByRefEvent]
-public record struct DeviceNetServerDisconnectedEvent;
+public partial record struct DeviceNetServerDisconnectedEvent;

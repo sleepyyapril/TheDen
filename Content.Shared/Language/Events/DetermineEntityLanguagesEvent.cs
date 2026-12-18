@@ -14,7 +14,7 @@ namespace Content.Shared.Language.Events;
 ///     Typically raised on an entity after a language agent (e.g. a translator) has been added to or removed from them.
 /// </summary>
 [ByRefEvent]
-public record struct DetermineEntityLanguagesEvent
+public partial record struct DetermineEntityLanguagesEvent
 {
     /// <summary>
     ///     The list of all languages the entity may speak.

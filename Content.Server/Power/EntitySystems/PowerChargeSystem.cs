@@ -284,5 +284,5 @@ public sealed partial class PowerChargeSystem : EntitySystem
     }
 }
 
-[ByRefEvent] public record struct ChargedMachineActivatedEvent;
-[ByRefEvent] public record struct ChargedMachineDeactivatedEvent;
+[ByRefEvent] public partial record struct ChargedMachineActivatedEvent;
+[ByRefEvent] public partial record struct ChargedMachineDeactivatedEvent;

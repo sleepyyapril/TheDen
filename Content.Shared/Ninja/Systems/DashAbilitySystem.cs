@@ -109,4 +109,4 @@ public sealed partial class DashAbilitySystem : EntitySystem
 /// Raised on the item before adding the dash action and when using the action.
 /// </summary>
 [ByRefEvent]
-public record struct CheckDashEvent(EntityUid User, bool Cancelled = false);
+public partial record struct CheckDashEvent(EntityUid User, bool Cancelled = false);

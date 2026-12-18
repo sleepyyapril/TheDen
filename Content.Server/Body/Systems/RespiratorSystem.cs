@@ -408,7 +408,7 @@ public sealed partial class RespiratorSystem : EntitySystem
 }
 
 [ByRefEvent]
-public record struct InhaleLocationEvent(GasMixture? Gas);
+public partial record struct InhaleLocationEvent(GasMixture? Gas);
 
 [ByRefEvent]
-public record struct ExhaleLocationEvent(GasMixture? Gas);
+public partial record struct ExhaleLocationEvent(GasMixture? Gas);

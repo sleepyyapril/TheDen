@@ -116,4 +116,4 @@ public sealed partial class AirFilterSystem : EntitySystem
 /// Do not create a new mixture as this will be modified when filtering and intaking air.
 /// </summary>
 [ByRefEvent]
-public record struct GetFilterAirEvent(GasMixture? Air = null);
+public partial record struct GetFilterAirEvent(GasMixture? Air = null);

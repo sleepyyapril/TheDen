@@ -182,7 +182,7 @@ namespace Content.Shared.Gravity
     }
 
     [ByRefEvent]
-    public record struct IsWeightlessEvent(EntityUid Entity, bool IsWeightless = false, bool Handled = false) : IInventoryRelayEvent
+    public partial record struct IsWeightlessEvent(EntityUid Entity, bool IsWeightless = false, bool Handled = false) : IInventoryRelayEvent
     {
         SlotFlags IInventoryRelayEvent.TargetSlots => ~SlotFlags.POCKET;
     }

@@ -115,13 +115,13 @@ public sealed partial class BlindableSystem : EntitySystem
 ///     This event is raised when an entity's blindness changes
 /// </summary>
 [ByRefEvent]
-public record struct BlindnessChangedEvent(bool Blind);
+public partial record struct BlindnessChangedEvent(bool Blind);
 
 /// <summary>
 ///     This event is raised when an entity's eye damage changes
 /// </summary>
 [ByRefEvent]
-public record struct EyeDamageChangedEvent(int Damage);
+public partial record struct EyeDamageChangedEvent(int Damage);
 
 /// <summary>
 ///     Raised directed at an entity to see whether the entity is currently blind or not.

@@ -11,4 +11,4 @@ namespace Content.Server.Radiation.Events;
 ///     Raised when <see cref="RadiationSystem"/> updated all
 ///     radiation receivers and radiation sources.
 /// </summary>
-public record struct RadiationSystemUpdatedEvent;
+public partial record struct RadiationSystemUpdatedEvent;

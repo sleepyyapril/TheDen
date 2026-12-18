@@ -55,4 +55,4 @@ public sealed partial class ResearchStealerSystem : SharedResearchStealerSystem
 /// Techs contains every technology id researched.
 /// </summary>
 [ByRefEvent]
-public record struct ResearchStolenEvent(EntityUid Used, EntityUid Target, List<string> Techs);
+public partial record struct ResearchStolenEvent(EntityUid Used, EntityUid Target, List<string> Techs);

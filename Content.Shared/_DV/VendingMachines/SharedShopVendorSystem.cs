@@ -177,11 +177,11 @@ public abstract class SharedShopVendorSystem : EntitySystem
 /// A currency component sets Balance to whatever it is.
 /// </summary>
 [ByRefEvent]
-public record struct ShopVendorBalanceEvent(EntityUid User, uint Balance = 0);
+public partial record struct ShopVendorBalanceEvent(EntityUid User, uint Balance = 0);
 
 /// <summary>
 /// Raised on a shop vendor when trying to purchase an item.
 /// A currency component sets Paid to true if the user successfully paid for it.
 /// </summary>
 [ByRefEvent]
-public record struct ShopVendorPurchaseEvent(EntityUid User, uint Cost, bool Paid = false);
+public partial record struct ShopVendorPurchaseEvent(EntityUid User, uint Cost, bool Paid = false);

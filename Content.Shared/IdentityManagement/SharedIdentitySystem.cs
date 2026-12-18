@@ -54,4 +54,4 @@ public abstract class SharedIdentitySystem : EntitySystem
 ///     Gets called whenever an entity changes their identity.
 /// </summary>
 [ByRefEvent]
-public record struct IdentityChangedEvent(EntityUid CharacterEntity, EntityUid IdentityEntity);
+public partial record struct IdentityChangedEvent(EntityUid CharacterEntity, EntityUid IdentityEntity);

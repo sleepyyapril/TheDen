@@ -26,7 +26,7 @@ public sealed partial class RelayedActionComponentChangeEvent : ActionComponentC
 }
 
 [ByRefEvent]
-public record struct AttemptRelayActionComponentChangeEvent
+public partial record struct AttemptRelayActionComponentChangeEvent
 {
     public EntityUid? Target;
 }

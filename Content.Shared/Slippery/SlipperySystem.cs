@@ -163,7 +163,7 @@ public sealed partial class SlipAttemptEvent : CancellableEntityEventArgs, IInve
 /// </summary>
 /// <param name="Cancelled">If the slip should be cancelled</param>
 [ByRefEvent]
-public record struct SlipCausingAttemptEvent (bool Cancelled);
+public partial record struct SlipCausingAttemptEvent (bool Cancelled);
 
 /// Raised on an entity that CAUSED some other entity to slip (e.g., the banana peel).
 /// <param name="Slipped">The entity being slipped</param>
@@ -174,7 +174,7 @@ public readonly record struct SlipEvent(EntityUid Slipped);
 /// <param name="Slipper">The entity that caused the slip</param>
 /// <param name="ParalyzeTime">How many seconds the entity will be paralyzed for, modifiable with this event.</param>
 [ByRefEvent]
-public record struct SlippedEvent
+public partial record struct SlippedEvent
 {
     public readonly EntityUid Slipper;
     public float ParalyzeTime;

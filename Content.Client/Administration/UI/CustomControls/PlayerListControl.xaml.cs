@@ -189,4 +189,4 @@ public sealed partial class PlayerListControl : BoxContainer
     }
 }
 
-public record PlayerListData(PlayerInfo Info) : ListData;
+public partial record PlayerListData(PlayerInfo Info) : ListData;

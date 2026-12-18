@@ -140,5 +140,5 @@ public partial class MobStateSystem
 /// <param name="State">The new MobState we want to set</param>
 /// <param name="Origin">Entity that caused the state update (if applicable)</param>
 [ByRefEvent]
-public record struct UpdateMobStateEvent(EntityUid Target, MobStateComponent Component, MobState State,
+public partial record struct UpdateMobStateEvent(EntityUid Target, MobStateComponent Component, MobState State,
     EntityUid? Origin = null);

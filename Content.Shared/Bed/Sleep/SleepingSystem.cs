@@ -332,7 +332,7 @@ public sealed partial class WakeActionEvent : InstantActionEvent;
 /// Raised on an entity when they fall asleep or wake up.
 /// </summary>
 [ByRefEvent]
-public record struct SleepStateChangedEvent
+public partial record struct SleepStateChangedEvent
 {
     public bool FellAsleep = false;
 

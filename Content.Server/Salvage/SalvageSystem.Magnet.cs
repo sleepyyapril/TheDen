@@ -501,7 +501,7 @@ public sealed partial class SalvageSystem
 }
 
 [ByRefEvent]
-public record struct SalvageMagnetActivatedEvent
+public partial record struct SalvageMagnetActivatedEvent
 {
     public EntityUid Magnet;
 }

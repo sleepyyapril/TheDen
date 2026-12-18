@@ -266,4 +266,4 @@ public abstract class SharedMaterialReclaimerSystem : EntitySystem
 }
 
 [ByRefEvent]
-public record struct GotReclaimedEvent(EntityCoordinates ReclaimerCoordinates);
+public partial record struct GotReclaimedEvent(EntityCoordinates ReclaimerCoordinates);

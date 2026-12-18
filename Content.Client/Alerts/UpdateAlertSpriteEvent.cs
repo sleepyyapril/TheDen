@@ -12,7 +12,7 @@ namespace Content.Client.Alerts;
 /// Event raised on an entity with alerts in order to allow it to update visuals for the alert sprite entity.
 /// </summary>
 [ByRefEvent]
-public record struct UpdateAlertSpriteEvent
+public partial record struct UpdateAlertSpriteEvent
 {
     public Entity<SpriteComponent> SpriteViewEnt;
 

@@ -11,4 +11,4 @@ namespace Content.Server._DV.Paper;
 /// 	If it's cancelled the signature wasn't made.
 /// </summary>
 [ByRefEvent]
-public record struct SignAttemptEvent(EntityUid Paper, EntityUid User, bool Cancelled = false);
+public partial record struct SignAttemptEvent(EntityUid Paper, EntityUid User, bool Cancelled = false);

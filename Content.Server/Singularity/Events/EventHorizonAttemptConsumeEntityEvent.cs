@@ -13,7 +13,7 @@ namespace Content.Server.Singularity.Events;
 /// Can be cancelled to prevent the target entity from being consumed.
 /// </summary>
 [ByRefEvent]
-public record struct EventHorizonAttemptConsumeEntityEvent
+public partial record struct EventHorizonAttemptConsumeEntityEvent
 (EntityUid entity, EntityUid eventHorizonUid, EventHorizonComponent eventHorizon)
 {
     /// <summary>

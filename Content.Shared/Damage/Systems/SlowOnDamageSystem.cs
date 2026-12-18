@@ -96,7 +96,7 @@ namespace Content.Shared.Damage
     }
 
     [ByRefEvent]
-    public record struct ModifySlowOnDamageSpeedEvent(float Speed) : IInventoryRelayEvent
+    public partial record struct ModifySlowOnDamageSpeedEvent(float Speed) : IInventoryRelayEvent
     {
         public SlotFlags TargetSlots => SlotFlags.WITHOUT_POCKET;
     }

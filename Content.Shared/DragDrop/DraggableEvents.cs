@@ -9,7 +9,7 @@ namespace Content.Shared.DragDrop;
 /// Raised directed on an entity when attempting to start a drag.
 /// </summary>
 [ByRefEvent]
-public record struct CanDragEvent
+public partial record struct CanDragEvent
 {
     /// <summary>
     /// False if we are unable to drag this entity.
@@ -21,7 +21,7 @@ public record struct CanDragEvent
 /// Raised directed on a dragged entity to indicate whether it has interactions with the target entity.
 /// </summary>
 [ByRefEvent]
-public record struct CanDropDraggedEvent(EntityUid User, EntityUid Target)
+public partial record struct CanDropDraggedEvent(EntityUid User, EntityUid Target)
 {
     public readonly EntityUid User = User;
     public readonly EntityUid Target = Target;
@@ -37,7 +37,7 @@ public record struct CanDropDraggedEvent(EntityUid User, EntityUid Target)
 /// Raised directed on the target entity to indicate whether it has interactions with the dragged entity.
 /// </summary>
 [ByRefEvent]
-public record struct CanDropTargetEvent(EntityUid User, EntityUid Dragged)
+public partial record struct CanDropTargetEvent(EntityUid User, EntityUid Dragged)
 {
     public readonly EntityUid User = User;
     public readonly EntityUid Dragged = Dragged;
@@ -53,7 +53,7 @@ public record struct CanDropTargetEvent(EntityUid User, EntityUid Dragged)
 /// Raised directed on a dragged entity when it is dropped on a target entity.
 /// </summary>
 [ByRefEvent]
-public record struct DragDropDraggedEvent(EntityUid User, EntityUid Target)
+public partial record struct DragDropDraggedEvent(EntityUid User, EntityUid Target)
 {
     public readonly EntityUid User = User;
     public readonly EntityUid Target = Target;
@@ -64,7 +64,7 @@ public record struct DragDropDraggedEvent(EntityUid User, EntityUid Target)
 /// Raised directed on the target entity when a dragged entity is dragged onto it.
 /// </summary>
 [ByRefEvent]
-public record struct DragDropTargetEvent(EntityUid User, EntityUid Dragged)
+public partial record struct DragDropTargetEvent(EntityUid User, EntityUid Dragged)
 {
     public readonly EntityUid User = User;
     public readonly EntityUid Dragged = Dragged;

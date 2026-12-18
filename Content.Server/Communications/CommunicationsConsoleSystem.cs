@@ -368,7 +368,7 @@ namespace Content.Server.Communications
     /// Raised on announcement
     /// </summary>
     [ByRefEvent]
-    public record struct CommunicationConsoleAnnouncementEvent(EntityUid Uid, CommunicationsConsoleComponent Component, string Text, EntityUid? Sender)
+    public partial record struct CommunicationConsoleAnnouncementEvent(EntityUid Uid, CommunicationsConsoleComponent Component, string Text, EntityUid? Sender)
     {
         public EntityUid Uid = Uid;
         public CommunicationsConsoleComponent Component = Component;
@@ -380,7 +380,7 @@ namespace Content.Server.Communications
     /// Raised on shuttle call attempt. Can be cancelled
     /// </summary>
     [ByRefEvent]
-    public record struct CommunicationConsoleCallShuttleAttemptEvent(EntityUid Uid, CommunicationsConsoleComponent Component, EntityUid? Sender)
+    public partial record struct CommunicationConsoleCallShuttleAttemptEvent(EntityUid Uid, CommunicationsConsoleComponent Component, EntityUid? Sender)
     {
         public bool Cancelled = false;
         public EntityUid Uid = Uid;

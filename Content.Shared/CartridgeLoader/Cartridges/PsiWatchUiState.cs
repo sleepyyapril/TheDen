@@ -26,4 +26,4 @@ public sealed partial class PsiWatchUiState : BoundUserInterfaceState
 /// Entry for a person who is suspected, registered, or abusing.
 /// </summary>
 [Serializable, NetSerializable]
-public record struct PsiWatchEntry(string Name, string Job, PsionicsStatus Status, string? Reason);
+public partial record struct PsiWatchEntry(string Name, string Job, PsionicsStatus Status, string? Reason);

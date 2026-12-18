@@ -10,4 +10,4 @@ namespace Content.Shared.Actions.Events;
 /// Allowed to have side effects like modifying the action component.
 /// </summary>
 [ByRefEvent]
-public record struct ActionAttemptEvent(EntityUid User, bool Cancelled = false);
+public partial record struct ActionAttemptEvent(EntityUid User, bool Cancelled = false);

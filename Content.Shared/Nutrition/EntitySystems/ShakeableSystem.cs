@@ -142,14 +142,14 @@ public sealed partial class ShakeableSystem : EntitySystem
 /// Raised when a ShakeableComponent is shaken, after the doAfter completes.
 /// </summary>
 [ByRefEvent]
-public record struct ShakeEvent(EntityUid? Shaker);
+public partial record struct ShakeEvent(EntityUid? Shaker);
 
 /// <summary>
 /// Raised when trying to shake a ShakeableComponent. If cancelled, the
 /// entity will not be shaken.
 /// </summary>
 [ByRefEvent]
-public record struct AttemptShakeEvent()
+public partial record struct AttemptShakeEvent()
 {
     public bool Cancelled;
 }

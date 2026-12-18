@@ -9,4 +9,4 @@ namespace Content.Shared._DV.Polymorph;
 /// Raised directed on an entity before polymorphing it.
 /// </summary>
 [ByRefEvent]
-public record struct BeforePolymorphedEvent();
+public partial record struct BeforePolymorphedEvent();

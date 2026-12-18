@@ -38,4 +38,4 @@ public sealed partial class ArmorComponent : Component
 /// </summary>
 /// <param name="Msg"></param>
 [ByRefEvent]
-public record struct ArmorExamineEvent(FormattedMessage Msg);
+public partial record struct ArmorExamineEvent(FormattedMessage Msg);

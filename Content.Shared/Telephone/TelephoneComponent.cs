@@ -151,7 +151,7 @@ public sealed partial class TelephoneComponent : Component
 /// Raised when one telephone is attempting to call another
 /// </summary>
 [ByRefEvent]
-public record struct TelephoneCallAttemptEvent(Entity<TelephoneComponent> Source, Entity<TelephoneComponent> Receiver, EntityUid? User)
+public partial record struct TelephoneCallAttemptEvent(Entity<TelephoneComponent> Source, Entity<TelephoneComponent> Receiver, EntityUid? User)
 {
     public bool Cancelled = false;
 }
@@ -160,19 +160,19 @@ public record struct TelephoneCallAttemptEvent(Entity<TelephoneComponent> Source
 /// Raised when a telephone's state changes
 /// </summary>
 [ByRefEvent]
-public record struct TelephoneStateChangeEvent(TelephoneState OldState, TelephoneState NewState);
+public partial record struct TelephoneStateChangeEvent(TelephoneState OldState, TelephoneState NewState);
 
 /// <summary>
 /// Raised when communication between one telephone and another begins
 /// </summary>
 [ByRefEvent]
-public record struct TelephoneCallCommencedEvent(Entity<TelephoneComponent> Receiver);
+public partial record struct TelephoneCallCommencedEvent(Entity<TelephoneComponent> Receiver);
 
 /// <summary>
 /// Raised when a telephone hangs up
 /// </summary>
 [ByRefEvent]
-public record struct TelephoneCallEndedEvent();
+public partial record struct TelephoneCallEndedEvent();
 
 /// <summary>
 /// Raised when a chat message is sent by a telephone to another

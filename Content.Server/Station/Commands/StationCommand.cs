@@ -114,7 +114,7 @@ public sealed partial class StationsCommand : ToolshedCommand
     }
 }
 
-public record struct OnlyOneStationsError : IConError
+public partial record struct OnlyOneStationsError : IConError
 {
     public FormattedMessage DescribeInner()
     {

@@ -242,7 +242,7 @@ public sealed partial class DiscordUserLink
     }
 }
 
-public record struct PendingLink
+public partial record struct PendingLink
 {
     public ulong DiscordUserId { get; init; }
     public string Code { get; init; }
@@ -254,7 +254,7 @@ public record struct PendingLink
     }
 }
 
-public record struct ActiveDiscordLink(NetUserId UserId, ulong DiscordUserId)
+public partial record struct ActiveDiscordLink(NetUserId UserId, ulong DiscordUserId)
 {
     public NetUserId InGameUserId { get; init; } = UserId;
     public ulong DiscordUserId { get; init; } = DiscordUserId;

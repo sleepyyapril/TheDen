@@ -281,14 +281,14 @@ public sealed partial class GeneratorSystem : SharedGeneratorSystem
 /// Raised by <see cref="GeneratorSystem"/> to calculate the amount of remaining fuel in the generator.
 /// </summary>
 [ByRefEvent]
-public record struct GeneratorGetFuelEvent(float Fuel);
+public partial record struct GeneratorGetFuelEvent(float Fuel);
 
 /// <summary>
 /// Raised by <see cref="GeneratorSystem"/> to check if a generator is "clogged".
 /// For example there's bad chemicals in the fuel tank that prevent starting it.
 /// </summary>
 [ByRefEvent]
-public record struct GeneratorGetCloggedEvent(bool Clogged);
+public partial record struct GeneratorGetCloggedEvent(bool Clogged);
 
 /// <summary>
 /// Raised by <see cref="GeneratorSystem"/> to draw fuel from its adapters.
@@ -296,7 +296,7 @@ public record struct GeneratorGetCloggedEvent(bool Clogged);
 /// <remarks>
 /// Implementations are expected to round fuel consumption up if the used fuel value is too small (e.g. reagent units).
 /// </remarks>
-public record struct GeneratorUseFuel(float FuelUsed);
+public partial record struct GeneratorUseFuel(float FuelUsed);
 
 /// <summary>
 /// Raised by <see cref="GeneratorSystem"/> to empty a generator of its fuel contents.

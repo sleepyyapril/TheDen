@@ -45,4 +45,4 @@ public sealed partial class ToggleClothingComponent : Component
 /// Raised on the clothing when being equipped to see if it should add the action.
 /// </summary>
 [ByRefEvent]
-public record struct ToggleClothingCheckEvent(EntityUid User, bool Cancelled = false);
+public partial record struct ToggleClothingCheckEvent(EntityUid User, bool Cancelled = false);

@@ -262,4 +262,4 @@ public sealed partial class PaperSystem : EntitySystem
 /// Event fired when using a pen on paper, opening the UI.
 /// </summary>
 [ByRefEvent]
-public record struct PaperWriteEvent(EntityUid User, EntityUid Paper);
+public partial record struct PaperWriteEvent(EntityUid User, EntityUid Paper);

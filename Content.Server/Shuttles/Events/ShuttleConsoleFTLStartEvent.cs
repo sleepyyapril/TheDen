@@ -10,7 +10,7 @@ namespace Content.Server.Shuttles.Events;
 /// Raised when shuttle console approved FTL
 /// </summary>
 [ByRefEvent]
-public record struct ShuttleConsoleFTLTravelStartEvent(EntityUid Uid)
+public partial record struct ShuttleConsoleFTLTravelStartEvent(EntityUid Uid)
 {
     public EntityUid Uid = Uid;
 }

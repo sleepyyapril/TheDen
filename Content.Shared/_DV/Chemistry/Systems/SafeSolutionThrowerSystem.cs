@@ -34,7 +34,7 @@ public sealed partial class SafeSolutionThrowerSystem : EntitySystem
 /// Raised on an entity and its inventory to determine if it can throw spillable objects safely.
 /// </summary>
 [ByRefEvent]
-public record struct SafeSolutionThrowEvent(bool SafeThrow = false) : IInventoryRelayEvent
+public partial record struct SafeSolutionThrowEvent(bool SafeThrow = false) : IInventoryRelayEvent
 {
     SlotFlags IInventoryRelayEvent.TargetSlots => SlotFlags.HEAD | SlotFlags.MASK | SlotFlags.EYES;
 }

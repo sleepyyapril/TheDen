@@ -129,4 +129,4 @@ public sealed partial class PowerSwitchableSystem : SharedPowerSwitchableSystem
 /// If <see cref="DisableMessage"/> is non-null, the verb is disabled with that as the message.
 /// </summary>
 [ByRefEvent]
-public record struct SwitchPowerCheckEvent(string? DisableMessage = null);
+public partial record struct SwitchPowerCheckEvent(string? DisableMessage = null);

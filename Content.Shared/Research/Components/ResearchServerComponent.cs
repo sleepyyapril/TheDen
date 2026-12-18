@@ -87,5 +87,5 @@ public readonly record struct ResearchServerPointsChangedEvent(EntityUid Server,
 /// <param name="Server"></param>
 /// <param name="Points"></param>
 [ByRefEvent]
-public record struct ResearchServerGetPointsPerSecondEvent(EntityUid Server, int Points);
+public partial record struct ResearchServerGetPointsPerSecondEvent(EntityUid Server, int Points);
 

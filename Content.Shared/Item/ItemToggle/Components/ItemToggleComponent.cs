@@ -108,7 +108,7 @@ public sealed partial class ItemToggleComponent : Component
 /// Raised directed on an entity when its ItemToggle is attempted to be activated.
 /// </summary>
 [ByRefEvent]
-public record struct ItemToggleActivateAttemptEvent(EntityUid? User)
+public partial record struct ItemToggleActivateAttemptEvent(EntityUid? User)
 {
     public bool Cancelled = false;
     public readonly EntityUid? User = User;
@@ -123,7 +123,7 @@ public record struct ItemToggleActivateAttemptEvent(EntityUid? User)
 /// Raised directed on an entity when its ItemToggle is attempted to be deactivated.
 /// </summary>
 [ByRefEvent]
-public record struct ItemToggleDeactivateAttemptEvent(EntityUid? User)
+public partial record struct ItemToggleDeactivateAttemptEvent(EntityUid? User)
 {
     public bool Cancelled = false;
     public readonly EntityUid? User = User;

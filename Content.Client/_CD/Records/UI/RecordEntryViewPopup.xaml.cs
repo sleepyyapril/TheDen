@@ -27,7 +27,7 @@ public sealed partial class RecordEntryViewPopup : FancyWindow
         typeof(ItalicTag),
     ];
 
-    public RecordEntryViewPopup()
+    public partial recordEntryViewPopup()
     {
         RobustXamlLoader.Load(this);
 

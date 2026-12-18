@@ -22,10 +22,10 @@ public sealed partial class AutomationFilterComponent : Component;
 /// If <c>CouldAllow</c> is set to true, IsAlwaysBlocked will return false.
 /// </summary>
 [ByRefEvent]
-public record struct AutomationFilterEvent(EntityUid Item, bool Allowed = false, bool CouldAllow = false);
+public partial record struct AutomationFilterEvent(EntityUid Item, bool Allowed = false, bool CouldAllow = false);
 
 /// <summary>
 /// Event raised on a filter to get its stack split size.
 /// </summary>
 [ByRefEvent]
-public record struct AutomationFilterSplitEvent(int Size = 0);
+public partial record struct AutomationFilterSplitEvent(int Size = 0);

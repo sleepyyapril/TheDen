@@ -193,7 +193,7 @@ public abstract class SharedWiresSystem : EntitySystem
 /// Raised directed on a tool to try and override panel visibility.
 /// </summary>
 [ByRefEvent]
-public record struct PanelOverrideEvent()
+public partial record struct PanelOverrideEvent()
 {
     public bool Allowed = true;
 }

@@ -45,7 +45,7 @@ public sealed partial class CleanForensicsDoAfterEvent : SimpleDoAfterEvent
 /// An event to apply DNA evidence from a donor onto some recipient.
 /// </summary>
 [ByRefEvent]
-public record struct TransferDnaEvent()
+public partial record struct TransferDnaEvent()
 {
     /// <summary>
     /// The entity donating the DNA.

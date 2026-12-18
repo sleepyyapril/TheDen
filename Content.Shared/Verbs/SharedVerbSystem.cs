@@ -204,7 +204,7 @@ namespace Content.Shared.Verbs
     /// Raised directed when trying to get the entity menu visibility for entities.
     /// </summary>
     [ByRefEvent]
-    public record struct MenuVisibilityEvent
+    public partial record struct MenuVisibilityEvent
     {
         public MapCoordinates TargetPos;
         public MenuVisibility Visibility;

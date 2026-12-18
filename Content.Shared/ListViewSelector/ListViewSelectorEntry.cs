@@ -8,7 +8,7 @@ using Robust.Shared.Serialization;
 namespace Content.Shared.ListViewSelector;
 
 [Serializable, NetSerializable]
-public record ListViewSelectorEntry(string Id, string Name = "", string Description = "");
+public partial record ListViewSelectorEntry(string Id, string Name = "", string Description = "");
 
 [Serializable, NetSerializable]
 public enum ListViewSelectorUiKey

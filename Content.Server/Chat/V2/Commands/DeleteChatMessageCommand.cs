@@ -29,7 +29,7 @@ public sealed partial class DeleteChatMessageCommand : ToolshedCommand
     }
 }
 
-public record struct MessageIdDoesNotExist() : IConError
+public partial record struct MessageIdDoesNotExist() : IConError
 {
     public FormattedMessage DescribeInner()
     {

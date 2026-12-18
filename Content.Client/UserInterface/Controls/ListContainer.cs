@@ -410,5 +410,5 @@ public  ListContainerButton : ContainerButton, IEntityControl
 #region Data
 public abstract record ListData;
 
-public record EntityListData(EntityUid Uid) : ListData;
+public partial record EntityListData(EntityUid Uid) : ListData;
 #endregion

@@ -37,7 +37,7 @@ public abstract partial class SharedBorgSystem
 }
 
 [ByRefEvent]
-public record struct BorgModuleRelayedEvent<TEvent>(TEvent Args)
+public partial record struct BorgModuleRelayedEvent<TEvent>(TEvent Args)
 {
     public readonly TEvent Args = Args;
 }

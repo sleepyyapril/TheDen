@@ -14,7 +14,7 @@ using Content.Shared._DV.SmartFridge;
 
 namespace Content.Client._DV.SmartFridge;
 
-public record SmartFridgeListData(EntityUid Representative, SmartFridgeEntry Entry, int Amount) : ListData;
+public partial record SmartFridgeListData(EntityUid Representative, SmartFridgeEntry Entry, int Amount) : ListData;
 
 [GenerateTypedNameReferences]
 public sealed partial class SmartFridgeMenu : FancyWindow

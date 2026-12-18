@@ -11,4 +11,4 @@ namespace Content.Server.Shuttles.Events;
 /// <param name="Cancelled"></param>
 /// <param name="Reason"></param>
 [ByRefEvent]
-public record struct ConsoleFTLAttemptEvent(EntityUid Uid, bool Cancelled, string Reason);
+public partial record struct ConsoleFTLAttemptEvent(EntityUid Uid, bool Cancelled, string Reason);

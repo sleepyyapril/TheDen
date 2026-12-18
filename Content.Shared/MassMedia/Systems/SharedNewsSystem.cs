@@ -37,7 +37,7 @@ public struct NewsArticle
 }
 
 [ByRefEvent]
-public record struct NewsArticlePublishedEvent(NewsArticle Article);
+public partial record struct NewsArticlePublishedEvent(NewsArticle Article);
 
 [ByRefEvent]
-public record struct NewsArticleDeletedEvent;
+public partial record struct NewsArticleDeletedEvent;

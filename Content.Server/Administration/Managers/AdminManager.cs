@@ -700,7 +700,7 @@ namespace Content.Server.Administration.Managers
     }
 }
 
-public record struct CommandPermissionsUnassignedError(CommandSpec Command) : IConError
+public partial record struct CommandPermissionsUnassignedError(CommandSpec Command) : IConError
 {
     public FormattedMessage DescribeInner()
     {
@@ -713,7 +713,7 @@ public record struct CommandPermissionsUnassignedError(CommandSpec Command) : IC
 }
 
 
-public record struct NoPermissionError(CommandSpec Command) : IConError
+public partial record struct NoPermissionError(CommandSpec Command) : IConError
 {
     public FormattedMessage DescribeInner()
     {

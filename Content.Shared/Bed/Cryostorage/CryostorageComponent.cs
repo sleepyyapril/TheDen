@@ -55,7 +55,7 @@ public enum CryostorageVisuals : byte
 }
 
 [Serializable, NetSerializable]
-public record struct CryostorageContainedPlayerData()
+public partial record struct CryostorageContainedPlayerData()
 {
     /// <summary>
     /// The player's IC name

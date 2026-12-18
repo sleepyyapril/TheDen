@@ -306,7 +306,7 @@ public sealed partial class GatewaySystem : EntitySystem
 /// Raised directed on the target map when a GatewayDestination is attempted to be opened.
 /// </summary>
 [ByRefEvent]
-public record struct AttemptGatewayOpenEvent(EntityUid MapUid, EntityUid GatewayDestinationUid)
+public partial record struct AttemptGatewayOpenEvent(EntityUid MapUid, EntityUid GatewayDestinationUid)
 {
     public readonly EntityUid MapUid = MapUid;
     public readonly EntityUid GatewayDestinationUid = GatewayDestinationUid;

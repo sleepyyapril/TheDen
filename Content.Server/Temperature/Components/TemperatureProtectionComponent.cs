@@ -27,4 +27,4 @@ public sealed partial class TemperatureProtectionComponent : Component
 /// Event raised on an entity with <see cref="TemperatureProtectionComponent"/> to determine the actual value of the coefficient.
 /// </summary>
 [ByRefEvent]
-public record struct GetTemperatureProtectionEvent(float Coefficient);
+public partial record struct GetTemperatureProtectionEvent(float Coefficient);

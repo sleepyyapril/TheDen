@@ -438,6 +438,6 @@ namespace Content.Client.Actions
             AssignSlot?.Invoke(assignments);
         }
 
-        public record struct SlotAssignment(byte Hotbar, byte Slot, EntityUid ActionId);
+        public partial record struct SlotAssignment(byte Hotbar, byte Slot, EntityUid ActionId);
     }
 }

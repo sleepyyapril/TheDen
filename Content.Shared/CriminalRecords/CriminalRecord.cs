@@ -40,4 +40,4 @@ public sealed partial record CriminalRecord
 /// A line of criminal activity and the time it was added at.
 /// </summary>
 [Serializable, NetSerializable]
-public record struct CrimeHistory(TimeSpan AddTime, string Crime);
+public partial record struct CrimeHistory(TimeSpan AddTime, string Crime);

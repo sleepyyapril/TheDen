@@ -37,7 +37,7 @@ public sealed partial class SiliconLawBoundComponent : Component
 /// </summary>
 /// <param name="Entity"></param>
 [ByRefEvent]
-public record struct GetSiliconLawsEvent(EntityUid Entity)
+public partial record struct GetSiliconLawsEvent(EntityUid Entity)
 {
     public EntityUid Entity = Entity;
 

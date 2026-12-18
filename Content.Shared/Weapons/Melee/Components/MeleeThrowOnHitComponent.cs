@@ -111,10 +111,10 @@ public sealed partial class MeleeThrownComponent : Component
 /// Delta-V modification: Added User field, since it is now also raised on the entity being hit
 /// </summary>
 [ByRefEvent]
-public record struct AttemptMeleeThrowOnHitEvent(EntityUid Hit, Entity<MeleeThrowOnHitComponent> User, bool Cancelled = false, bool Handled = false);
+public partial record struct AttemptMeleeThrowOnHitEvent(EntityUid Hit, Entity<MeleeThrowOnHitComponent> User, bool Cancelled = false, bool Handled = false);
 
 [ByRefEvent]
-public record struct MeleeThrowOnHitStartEvent(EntityUid User, EntityUid Used);
+public partial record struct MeleeThrowOnHitStartEvent(EntityUid User, EntityUid Used);
 
 [ByRefEvent]
-public record struct MeleeThrowOnHitEndEvent();
+public partial record struct MeleeThrowOnHitEndEvent();

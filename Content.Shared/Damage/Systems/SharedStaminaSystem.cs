@@ -559,7 +559,7 @@ public abstract partial class SharedStaminaSystem : EntitySystem
 ///     Raised before stamina damage is dealt to allow other systems to cancel it.
 /// </summary>
 [ByRefEvent]
-public record struct BeforeStaminaDamageEvent(float Value, bool Cancelled = false);
+public partial record struct BeforeStaminaDamageEvent(float Value, bool Cancelled = false);
 
 [Serializable, NetSerializable]
 public sealed partial class StaminaAnimationEvent(NetEntity entity) : EntityEventArgs

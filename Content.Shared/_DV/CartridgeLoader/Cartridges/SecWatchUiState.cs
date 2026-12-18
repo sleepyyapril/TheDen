@@ -30,4 +30,4 @@ public sealed partial class SecWatchUiState : BoundUserInterfaceState
 /// Entry for a person who is wanted or suspected.
 /// </summary>
 [Serializable, NetSerializable]
-public record struct SecWatchEntry(string Name, string Job, SecurityStatus Status, string? Reason);
+public partial record struct SecWatchEntry(string Name, string Job, SecurityStatus Status, string? Reason);

@@ -18,5 +18,5 @@ public sealed partial class CharacterRecordConsoleComponent : Component
     public StationRecordsFilter? Filter;
 
     [DataField(required: true), ViewVariables(VVAccess.ReadOnly)]
-    public RecordConsoleType ConsoleType;
+    public partial recordConsoleType ConsoleType;
 }

@@ -48,7 +48,7 @@ public sealed partial class ReactionMixerComponent : Component
 }
 
 [ByRefEvent]
-public record struct MixingAttemptEvent(EntityUid Mixed, bool Cancelled = false);
+public partial record struct MixingAttemptEvent(EntityUid Mixed, bool Cancelled = false);
 
 public readonly record struct AfterMixingEvent(EntityUid Mixed, EntityUid Mixer);
 

@@ -135,7 +135,7 @@ public sealed partial class HandcuffComponent : Component
 /// Should generate popups on the User.
 /// </summary>
 [ByRefEvent]
-public record struct UncuffAttemptEvent(EntityUid User, EntityUid Target)
+public partial record struct UncuffAttemptEvent(EntityUid User, EntityUid Target)
 {
     public readonly EntityUid User = User;
     public readonly EntityUid Target = Target;

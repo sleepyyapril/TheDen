@@ -37,7 +37,7 @@ public sealed partial class ClothingModifyStunTimeSystem : EntitySystem
 }
 
 [ByRefEvent]
-public record struct ModifyStunTimeEvent(float Modifier) : IInventoryRelayEvent
+public partial record struct ModifyStunTimeEvent(float Modifier) : IInventoryRelayEvent
 {
     public SlotFlags TargetSlots => SlotFlags.WITHOUT_POCKET;
 }

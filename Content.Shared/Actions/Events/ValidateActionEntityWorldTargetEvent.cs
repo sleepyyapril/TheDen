@@ -8,7 +8,7 @@ using Robust.Shared.Map;
 namespace Content.Shared.Actions.Events;
 
 [ByRefEvent]
-public record struct ValidateActionEntityWorldTargetEvent(
+public partial record struct ValidateActionEntityWorldTargetEvent(
     EntityUid User,
     EntityUid? Target,
     EntityCoordinates? Coords,

@@ -16,7 +16,7 @@ namespace Content.Shared.Weapons.Ranged.Events;
 /// Cancel this event to prevent it from shooting.
 /// </summary>
 [ByRefEvent]
-public record struct ShotAttemptedEvent
+public partial record struct ShotAttemptedEvent
 {
     /// <summary>
     /// The user attempting to shoot the gun.

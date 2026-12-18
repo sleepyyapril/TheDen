@@ -250,13 +250,13 @@ public sealed partial class DebrisFeaturePlacerSystem : BaseWorldSystem
 /// </summary>
 [ByRefEvent]
 [PublicAPI]
-public record struct PrePlaceDebrisFeatureEvent(EntityCoordinates Coords, EntityUid Chunk, bool Handled = false);
+public partial record struct PrePlaceDebrisFeatureEvent(EntityCoordinates Coords, EntityUid Chunk, bool Handled = false);
 
 /// <summary>
 ///     Fired directed on the debris feature placer controller and the chunk, to select which debris piece to place.
 /// </summary>
 [ByRefEvent]
 [PublicAPI]
-public record struct TryGetPlaceableDebrisFeatureEvent(EntityCoordinates Coords, EntityUid Chunk,
+public partial record struct TryGetPlaceableDebrisFeatureEvent(EntityCoordinates Coords, EntityUid Chunk,
     string? DebrisProto = null);
 

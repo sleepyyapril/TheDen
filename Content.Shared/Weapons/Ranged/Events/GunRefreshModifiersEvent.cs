@@ -14,7 +14,7 @@ namespace Content.Shared.Weapons.Ranged.Events;
 ///     is called, to update the values of <see cref="GunComponent"/> from other systems.
 /// </summary>
 [ByRefEvent]
-public record struct GunRefreshModifiersEvent(
+public partial record struct GunRefreshModifiersEvent(
     Entity<GunComponent> Gun,
     SoundSpecifier? SoundGunshot,
     float CameraRecoilScalar,

@@ -23,7 +23,7 @@ public sealed partial class RecordEntryEditPopup : FancyWindow
         string LocalizationKey,
         (string, object)[]? Parameters = null);
 
-    public RecordEntryEditPopup()
+    public partial recordEntryEditPopup()
     {
         RobustXamlLoader.Load(this);
         IoCManager.InjectDependencies(this);

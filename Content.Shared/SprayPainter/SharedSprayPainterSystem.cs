@@ -210,4 +210,4 @@ public abstract class SharedSprayPainterSystem : EntitySystem
     #endregion
 }
 
-public record struct AirlockStyle(string Name, string? Department);
+public partial record struct AirlockStyle(string Name, string? Department);

@@ -17,7 +17,7 @@ public  MessageFormatter
 {
     private const char EscapeCharacter = '\\';
 
-    public record FormattingRule(string Mark, string StartTag, string EndTag, bool InsideDialogueOnly, bool IsToggle);
+    public partial record FormattingRule(string Mark, string StartTag, string EndTag, bool InsideDialogueOnly, bool IsToggle);
 
     public class FormatterConfig
     {

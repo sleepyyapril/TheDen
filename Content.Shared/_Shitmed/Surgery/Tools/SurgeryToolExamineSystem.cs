@@ -69,4 +69,4 @@ public sealed partial class SurgeryToolExamineSystem : EntitySystem
 }
 
 [ByRefEvent]
-public record struct SurgeryToolExaminedEvent(FormattedMessage Message);
+public partial record struct SurgeryToolExaminedEvent(FormattedMessage Message);

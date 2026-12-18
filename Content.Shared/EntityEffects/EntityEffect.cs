@@ -99,7 +99,7 @@ public static class EntityEffectExt
 ///     EntityEffectBaseArgs only contains the target of an effect.
 ///     If a trigger wants to include more info (e.g. the quantity of the chemical triggering the effect), it can be extended (see EntityEffectReagentArgs).
 /// </summary>
-public record class EntityEffectBaseArgs
+public partial record class EntityEffectBaseArgs
 {
     public EntityUid TargetEntity;
 
@@ -112,7 +112,7 @@ public record class EntityEffectBaseArgs
     }
 }
 
-public record class EntityEffectReagentArgs : EntityEffectBaseArgs
+public partial record class EntityEffectReagentArgs : EntityEffectBaseArgs
 {
     public EntityUid? OrganEntity;
 

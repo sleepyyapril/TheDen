@@ -441,4 +441,4 @@ public sealed partial class SurveillanceCameraDeactivateEvent : EntityEventArgs
 }
 
 [ByRefEvent]
-public record struct SurveillanceCameraSetActiveAttemptEvent(bool Cancelled);
+public partial record struct SurveillanceCameraSetActiveAttemptEvent(bool Cancelled);

@@ -10,7 +10,7 @@ using Content.Shared.Inventory;
 namespace Content.Shared._Shitmed.Medical.Surgery.Steps;
 
 [ByRefEvent]
-public record struct SurgeryCanPerformStepEvent(
+public partial record struct SurgeryCanPerformStepEvent(
     EntityUid User,
     EntityUid Body,
     List<EntityUid> Tools,

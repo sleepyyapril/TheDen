@@ -50,5 +50,5 @@ public  WelderStatusControl : PollingItemStatusControl<WelderStatusControl.Data>
             ("status", Loc.GetString(data.Lit ? "welder-component-on-examine-welder-lit-message" : "welder-component-on-examine-welder-not-lit-message"))));
     }
 
-    public record struct Data(FixedPoint2 Fuel, FixedPoint2 FuelCapacity, bool Lit);
+    public partial record struct Data(FixedPoint2 Fuel, FixedPoint2 FuelCapacity, bool Lit);
 }

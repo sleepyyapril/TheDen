@@ -29,7 +29,7 @@ public sealed partial class NpcFactionPrototype : IPrototype
 /// <summary>
 /// Cached data for the faction prototype. Is modified at runtime, whereas the prototype is not.
 /// </summary>
-public record struct FactionData
+public partial record struct FactionData
 {
     [ViewVariables]
     public bool IsHostileToSelf;
