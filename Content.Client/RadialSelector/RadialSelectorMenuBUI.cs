@@ -23,7 +23,7 @@ namespace Content.Client.RadialSelector;
 
 // TODO: This entire class is now unnecessary
 [UsedImplicitly]
-public sealed class RadialSelectorMenuBUI : BoundUserInterface
+public sealed partial class RadialSelectorMenuBUI : BoundUserInterface
 {
     [Dependency] private readonly IClyde _displayManager = default!;
     [Dependency] private readonly IInputManager _inputManager = default!;

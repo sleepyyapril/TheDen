@@ -11,7 +11,7 @@ using Robust.Shared.Serialization;
 namespace Content.Shared._Shitmed.Targeting.Events;
 
 [Serializable, NetSerializable]
-public sealed class TargetChangeEvent : EntityEventArgs
+public sealed partial class TargetChangeEvent : EntityEventArgs
 {
     public NetEntity Uid { get; }
     public TargetBodyPart BodyPart { get; }
@@ -23,7 +23,7 @@ public sealed class TargetChangeEvent : EntityEventArgs
 }
 
 [Serializable, NetSerializable]
-public sealed class TargetIntegrityChangeEvent : EntityEventArgs
+public sealed partial class TargetIntegrityChangeEvent : EntityEventArgs
 {
     public NetEntity Uid { get; }
     public bool RefreshUi { get; }

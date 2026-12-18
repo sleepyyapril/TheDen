@@ -13,7 +13,7 @@ namespace Content.Shared._DV.VendingMachines;
 /// Similar to <c>VendingMachineInventoryPrototype</c> but for <see cref="ShopVendorComponent"/>.
 /// </summary>
 [Prototype]
-public sealed class ShopInventoryPrototype : IPrototype
+public sealed partial class ShopInventoryPrototype : IPrototype
 {
     [IdDataField]
     public string ID { get; private set; } = default!;

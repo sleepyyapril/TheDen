@@ -11,7 +11,7 @@ namespace Content.Client._Funkystation.Atmos.UI
     /// Initializes a <see cref="GasHeatPumpWindow"/> and updates it when new server messages are received.
     /// </summary>
     [UsedImplicitly]
-    public sealed class GasHeatPumpBoundUserInterface : BoundUserInterface
+    public sealed partial class GasHeatPumpBoundUserInterface : BoundUserInterface
     {
         [ViewVariables]
         private const float MaxTransferRate = 100f;

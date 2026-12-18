@@ -11,7 +11,7 @@ namespace Content.Client.Nutrition.EntitySystems;
 /// <summary>
 /// This handles visuals for <see cref="InfantComponent"/>
 /// </summary>
-public sealed class InfantSystem : EntitySystem
+public sealed partial class InfantSystem : EntitySystem
 {
     /// <inheritdoc/>
     public override void Initialize()

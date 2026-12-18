@@ -11,7 +11,7 @@ using Robust.Shared.Serialization;
 namespace Content.Shared._DV.CartridgeLoader.Cartridges;
 
 [Serializable, NetSerializable]
-public sealed class NanoChatUiState : BoundUserInterfaceState
+public sealed partial class NanoChatUiState : BoundUserInterfaceState
 {
     public readonly Dictionary<uint, NanoChatRecipient> Recipients;
     public readonly Dictionary<uint, List<NanoChatMessage>> Messages;

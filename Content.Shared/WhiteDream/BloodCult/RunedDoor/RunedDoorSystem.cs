@@ -11,7 +11,7 @@ using Content.Shared.WhiteDream.BloodCult.Constructs;
 
 namespace Content.Shared.WhiteDream.BloodCult.RunedDoor;
 
-public sealed class RunedDoorSystem : EntitySystem
+public sealed partial class RunedDoorSystem : EntitySystem
 {
     public override void Initialize()
     {

@@ -10,7 +10,7 @@ namespace Content.Shared._DEN.Earmuffs;
 public abstract class SharedEarmuffsSystem : EntitySystem;
 
 [Serializable, NetSerializable]
-public sealed class EarmuffsUpdated(float hearRange) : EntityEventArgs
+public sealed partial class EarmuffsUpdated(float hearRange) : EntityEventArgs
 {
     public float HearRange { get; init; } = hearRange;
 }

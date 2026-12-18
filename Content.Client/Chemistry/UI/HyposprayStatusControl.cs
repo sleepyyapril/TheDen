@@ -16,7 +16,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Client.Chemistry.UI;
 
-public sealed class HyposprayStatusControl : Control
+public sealed partial class HyposprayStatusControl : Control
 {
     private readonly Entity<HyposprayComponent> _parent;
     private readonly RichTextLabel _label;

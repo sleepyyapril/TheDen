@@ -19,7 +19,7 @@ namespace Content.Client.Power.Generation.Teg;
 /// </para>
 /// </remarks>
 /// <seealso cref="TegCirculatorComponent"/>
-public sealed class TegSystem : EntitySystem
+public sealed partial class TegSystem : EntitySystem
 {
     [ValidatePrototypeId<EntityPrototype>]
     private const string ArrowPrototype = "TegCirculatorArrow";

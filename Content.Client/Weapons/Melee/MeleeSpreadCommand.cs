@@ -15,7 +15,7 @@ using Robust.Shared.Map;
 namespace Content.Client.Weapons.Melee;
 
 
-public sealed class MeleeSpreadCommand : IConsoleCommand
+public sealed partial class MeleeSpreadCommand : IConsoleCommand
 {
     public string Command => "showmeleespread";
     public string Description => "Shows the current weapon's range and arc for debugging";

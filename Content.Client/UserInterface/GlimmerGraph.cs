@@ -13,7 +13,7 @@ using Robust.Client.UserInterface;
 
 namespace Content.Client.UserInterface;
 
-public sealed class GlimmerGraph : Control
+public sealed partial class GlimmerGraph : Control
 {
     private readonly IResourceCache _resourceCache;
     private readonly List<int> _glimmer;

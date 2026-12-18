@@ -15,7 +15,7 @@ public enum NewsWriterUiKey : byte
 }
 
 [Serializable, NetSerializable]
-public sealed class NewsWriterBoundUserInterfaceState : BoundUserInterfaceState
+public sealed partial class NewsWriterBoundUserInterfaceState : BoundUserInterfaceState
 {
     public readonly NewsArticle[] Articles;
     public readonly bool PublishEnabled;
@@ -30,7 +30,7 @@ public sealed class NewsWriterBoundUserInterfaceState : BoundUserInterfaceState
 }
 
 [Serializable, NetSerializable]
-public sealed class NewsWriterPublishMessage : BoundUserInterfaceMessage
+public sealed partial class NewsWriterPublishMessage : BoundUserInterfaceMessage
 {
     public readonly string Title;
     public readonly string Content;
@@ -44,7 +44,7 @@ public sealed class NewsWriterPublishMessage : BoundUserInterfaceMessage
 }
 
 [Serializable, NetSerializable]
-public sealed class NewsWriterDeleteMessage : BoundUserInterfaceMessage
+public sealed partial class NewsWriterDeleteMessage : BoundUserInterfaceMessage
 {
     public readonly int ArticleNum;
 
@@ -55,6 +55,6 @@ public sealed class NewsWriterDeleteMessage : BoundUserInterfaceMessage
 }
 
 [Serializable, NetSerializable]
-public sealed class NewsWriterArticlesRequestMessage : BoundUserInterfaceMessage
+public sealed partial class NewsWriterArticlesRequestMessage : BoundUserInterfaceMessage
 {
 }

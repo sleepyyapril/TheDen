@@ -11,7 +11,7 @@ using Robust.Client.UserInterface;
 namespace Content.Client.Stack
 {
     [UsedImplicitly]
-    public sealed class StackCustomSplitBoundUserInterface : BoundUserInterface
+    public sealed partial class StackCustomSplitBoundUserInterface : BoundUserInterface
     {
         private IEntityManager _entManager;
         private EntityUid _owner;

@@ -7,7 +7,7 @@ using Robust.Shared.Analyzers;
 
 namespace Content.Client._DV.SmartFridge;
 
-public sealed class SmartFridgeUISystem : EntitySystem
+public sealed partial class SmartFridgeUISystem : EntitySystem
 {
     [Dependency] private readonly SharedUserInterfaceSystem _uiSystem = default!;
 

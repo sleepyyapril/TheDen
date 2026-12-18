@@ -9,7 +9,7 @@ using Robust.Client.UserInterface;
 
 namespace Content.Client._Funkystation.Atmos.UI;
 
-public sealed class HFRConsoleBoundUserInterface : BoundUserInterface
+public sealed partial class HFRConsoleBoundUserInterface : BoundUserInterface
 {
     [ViewVariables]
     private HFRConsoleWindow? _menu;

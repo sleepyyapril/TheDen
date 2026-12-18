@@ -19,7 +19,7 @@ public enum AACTabletKey : byte
 }
 
 [Serializable, NetSerializable]
-public sealed class AACTabletSendPhraseMessage(List<ProtoId<QuickPhrasePrototype>> phraseIds, string prefix) : BoundUserInterfaceMessage // starcup: added prefix
+public sealed partial class AACTabletSendPhraseMessage(List<ProtoId<QuickPhrasePrototype>> phraseIds, string prefix) : BoundUserInterfaceMessage // starcup: added prefix
 {
     public List<ProtoId<QuickPhrasePrototype>> PhraseIds = phraseIds;
     public string Prefix = prefix; // starcup: radio-enabled aac

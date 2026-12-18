@@ -31,7 +31,7 @@ public enum NetworkConfiguratorButtonKey
 /// Message sent when the remove button for one device on the list was pressed
 /// </summary>
 [Serializable, NetSerializable]
-public sealed class NetworkConfiguratorRemoveDeviceMessage : BoundUserInterfaceMessage
+public sealed partial class NetworkConfiguratorRemoveDeviceMessage : BoundUserInterfaceMessage
 {
     public readonly string Address;
 
@@ -45,12 +45,12 @@ public sealed class NetworkConfiguratorRemoveDeviceMessage : BoundUserInterfaceM
 /// Message sent when the clear button was pressed
 /// </summary>
 [Serializable, NetSerializable]
-public sealed class NetworkConfiguratorClearDevicesMessage : BoundUserInterfaceMessage
+public sealed partial class NetworkConfiguratorClearDevicesMessage : BoundUserInterfaceMessage
 {
 }
 
 [Serializable, NetSerializable]
-public sealed class NetworkConfiguratorButtonPressedMessage : BoundUserInterfaceMessage
+public sealed partial class NetworkConfiguratorButtonPressedMessage : BoundUserInterfaceMessage
 {
     public readonly NetworkConfiguratorButtonKey ButtonKey;
 
@@ -61,13 +61,13 @@ public sealed class NetworkConfiguratorButtonPressedMessage : BoundUserInterface
 }
 
 [Serializable, NetSerializable]
-public sealed class NetworkConfiguratorClearLinksMessage : BoundUserInterfaceMessage
+public sealed partial class NetworkConfiguratorClearLinksMessage : BoundUserInterfaceMessage
 {
 
 }
 
 [Serializable, NetSerializable]
-public sealed class NetworkConfiguratorToggleLinkMessage : BoundUserInterfaceMessage
+public sealed partial class NetworkConfiguratorToggleLinkMessage : BoundUserInterfaceMessage
 {
     public readonly string Source;
     public readonly string Sink;
@@ -80,7 +80,7 @@ public sealed class NetworkConfiguratorToggleLinkMessage : BoundUserInterfaceMes
 }
 
 [Serializable, NetSerializable]
-public sealed class NetworkConfiguratorLinksSaveMessage : BoundUserInterfaceMessage
+public sealed partial class NetworkConfiguratorLinksSaveMessage : BoundUserInterfaceMessage
 {
     public readonly List<(string source, string sink)> Links;
 

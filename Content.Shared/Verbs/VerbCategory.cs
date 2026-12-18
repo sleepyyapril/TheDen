@@ -33,7 +33,7 @@ namespace Content.Shared.Verbs
     ///     Contains combined name and icon information for a verb category.
     /// </summary>
     [Serializable, NetSerializable]
-    public sealed class VerbCategory
+    public sealed partial class VerbCategory
     {
         public readonly string Text;
 

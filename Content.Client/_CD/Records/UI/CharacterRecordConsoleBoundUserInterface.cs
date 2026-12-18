@@ -12,7 +12,7 @@ using JetBrains.Annotations;
 namespace Content.Client._CD.Records.UI;
 
 [UsedImplicitly]
-public sealed class CharacterRecordConsoleBoundUserInterface(EntityUid owner, Enum key) : BoundUserInterface(owner, key)
+public sealed partial class CharacterRecordConsoleBoundUserInterface(EntityUid owner, Enum key) : BoundUserInterface(owner, key)
 {
     [ViewVariables] private CharacterRecordViewer? _window;
 

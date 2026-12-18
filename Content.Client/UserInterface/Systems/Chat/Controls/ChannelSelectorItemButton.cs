@@ -11,7 +11,7 @@ using Robust.Client.UserInterface.Controls;
 
 namespace Content.Client.UserInterface.Systems.Chat.Controls;
 
-public sealed class ChannelSelectorItemButton : Button
+public sealed partial class ChannelSelectorItemButton : Button
 {
     public readonly ChatSelectChannel Channel;
 

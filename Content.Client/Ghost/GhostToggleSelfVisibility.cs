@@ -9,7 +9,7 @@ using Robust.Shared.Console;
 
 namespace Content.Client.Ghost;
 
-public sealed class GhostToggleSelfVisibility : IConsoleCommand
+public sealed partial class GhostToggleSelfVisibility : IConsoleCommand
 {
     public string Command => "toggleselfghost";
     public string Description => "Toggles seeing your own ghost.";

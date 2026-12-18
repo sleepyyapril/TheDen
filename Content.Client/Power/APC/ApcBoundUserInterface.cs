@@ -28,7 +28,7 @@ using Robust.Client.UserInterface;
 namespace Content.Client.Power.APC
 {
     [UsedImplicitly]
-    public sealed class ApcBoundUserInterface : BoundUserInterface
+    public sealed partial class ApcBoundUserInterface : BoundUserInterface
     {
         [ViewVariables]
         private ApcMenu? _menu;

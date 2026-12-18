@@ -13,7 +13,7 @@ using Robust.Client.GameObjects;
 namespace Content.Client.Nutrition.EntitySystems;
 
 [UsedImplicitly]
-public sealed class CreamPiedSystem : SharedCreamPieSystem
+public sealed partial class CreamPiedSystem : SharedCreamPieSystem
 {
     [Dependency] private readonly SpriteSystem _spriteSystem = default!;
 

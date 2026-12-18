@@ -4,7 +4,7 @@ using Robust.Client.GameObjects;
 
 namespace Content.Client._EE.Supermatter.Systems;
 
-public sealed class SupermatterVisualizerSystem : VisualizerSystem<SupermatterVisualsComponent>
+public sealed partial class SupermatterVisualizerSystem : VisualizerSystem<SupermatterVisualsComponent>
 {
     protected override void OnAppearanceChange(EntityUid uid, SupermatterVisualsComponent component, ref AppearanceChangeEvent args)
     {

@@ -12,7 +12,7 @@ using Robust.Client.UserInterface.Controls;
 
 namespace Content.Client.Administration.UI.CustomControls;
 
-public sealed class AdminLogImpactButton : Button
+public sealed partial class AdminLogImpactButton : Button
 {
     public AdminLogImpactButton(LogImpact impact)
     {

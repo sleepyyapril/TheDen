@@ -13,7 +13,7 @@ namespace Content.Client.UserInterface.Controls;
 /// <summary>
 ///     A split container that performs an action when the split resizing is finished.
 /// </summary>
-public sealed class RecordedSplitContainer : SplitContainer
+public sealed partial class RecordedSplitContainer : SplitContainer
 {
     public double? DesiredSplitCenter;
 

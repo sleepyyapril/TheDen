@@ -9,7 +9,7 @@ using Robust.Shared.Configuration;
 namespace Content.Shared._DEN.CCVars;
 
 [CVarDefs]
-public sealed class DenCCVars
+public sealed partial class DenCCVars
 {
     /// <summary>
     /// The maximum width of the examine tooltip.

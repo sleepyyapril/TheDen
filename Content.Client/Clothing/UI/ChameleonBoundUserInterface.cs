@@ -16,7 +16,7 @@ using Robust.Client.UserInterface;
 namespace Content.Client.Clothing.UI;
 
 [UsedImplicitly]
-public sealed class ChameleonBoundUserInterface : BoundUserInterface
+public sealed partial class ChameleonBoundUserInterface : BoundUserInterface
 {
     private readonly ChameleonClothingSystem _chameleon;
 

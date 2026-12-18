@@ -13,7 +13,7 @@ namespace Content.Client._CD.Records.UI;
 /// too long. This should only be used if you know the length may be long enough to break things when
 /// using a normal Label.
 /// </summary>
-public sealed class RecordLongItemDisplay : BoxContainer
+public sealed partial class RecordLongItemDisplay : BoxContainer
 {
     private const int MaxShortLength = 32;
 

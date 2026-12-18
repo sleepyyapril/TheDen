@@ -20,7 +20,7 @@ namespace Content.Shared.Cloning
     }
 
     [Serializable, NetSerializable]
-    public sealed class AcceptCloningChoiceMessage : EuiMessageBase
+    public sealed partial class AcceptCloningChoiceMessage : EuiMessageBase
     {
         public readonly AcceptCloningUiButton Button;
 

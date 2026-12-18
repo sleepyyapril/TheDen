@@ -14,7 +14,7 @@ namespace Content.Shared.Inventory.Events;
 /// This event is used to tell the server-inventorysystem someone wants to equip something
 /// </summary>
 [NetSerializable, Serializable]
-public sealed class InventoryEquipActEvent : EntityEventArgs
+public sealed partial class InventoryEquipActEvent : EntityEventArgs
 {
     public readonly NetEntity Uid;
     public readonly NetEntity ItemUid;

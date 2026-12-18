@@ -9,7 +9,7 @@ using static Content.Client.Inventory.ClientInventorySystem;
 
 namespace Content.Client.UserInterface.Controls
 {
-    public sealed class SlotButton : SlotControl
+    public sealed partial class SlotButton : SlotControl
     {
         public SlotButton() { }
 

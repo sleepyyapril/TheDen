@@ -24,7 +24,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Shared._Goobstation.Factory;
 
-public sealed class RoboticArmSystem : EntitySystem
+public sealed partial class RoboticArmSystem : EntitySystem
 {
     [Dependency] private readonly AutomationSystem _automation = default!;
     [Dependency] private readonly AutomationFilterSystem _filter = default!;

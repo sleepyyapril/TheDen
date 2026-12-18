@@ -8,7 +8,7 @@ using Robust.Client.Console;
 
 namespace Content.Client.Replay;
 
-public sealed class ReplayConGroup : IClientConGroupImplementation
+public sealed partial class ReplayConGroup : IClientConGroupImplementation
 {
     public event Action? ConGroupUpdated { add { } remove { } }
     public bool CanAdminMenu() => true;

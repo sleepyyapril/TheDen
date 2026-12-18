@@ -18,7 +18,7 @@ public enum MailingUnitUiKey : byte
 ///     Message data sent from client to server when a disposal unit ui button is pressed.
 /// </summary>
 [Serializable, NetSerializable]
-public sealed class TargetSelectedMessage : BoundUserInterfaceMessage
+public sealed partial class TargetSelectedMessage : BoundUserInterfaceMessage
 {
     public readonly string? Target;
 

@@ -26,7 +26,7 @@ public sealed partial class ActionsComponent : Component
 }
 
 [Serializable, NetSerializable]
-public sealed class ActionsComponentState : ComponentState
+public sealed partial class ActionsComponentState : ComponentState
 {
     public readonly HashSet<NetEntity> Actions;
 

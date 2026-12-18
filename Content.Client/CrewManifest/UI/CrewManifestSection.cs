@@ -16,7 +16,7 @@ using Content.Shared.Roles;
 
 namespace Content.Client.CrewManifest.UI;
 
-public sealed class CrewManifestSection : BoxContainer
+public sealed partial class CrewManifestSection : BoxContainer
 {
     public CrewManifestSection(
         IPrototypeManager prototypeManager,

@@ -17,7 +17,7 @@ namespace Content.Shared.Cybereye;
 /// <summary>
 /// Adds an action to toggle the HUD given by cybereyes.
 /// </summary>
-public sealed class SharedCybereyeControlSystem : EntitySystem
+public sealed partial class SharedCybereyeControlSystem : EntitySystem
 {
     [Dependency] private readonly SharedActionsSystem _actions = default!;
     [Dependency] private readonly ILogManager _logManager = default!;

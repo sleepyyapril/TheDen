@@ -8,7 +8,7 @@ using Robust.Shared.Serialization;
 namespace Content.Shared.CartridgeLoader.Cartridges;
 
 [Serializable, NetSerializable]
-public sealed class NetProbeUiState : BoundUserInterfaceState
+public sealed partial class NetProbeUiState : BoundUserInterfaceState
 {
     /// <summary>
     /// The list of probed network devices
@@ -22,7 +22,7 @@ public sealed class NetProbeUiState : BoundUserInterfaceState
 }
 
 [Serializable, NetSerializable, DataRecord]
-public sealed class ProbedNetworkDevice
+public sealed partial class ProbedNetworkDevice
 {
     public readonly string Name;
     public readonly string Address;

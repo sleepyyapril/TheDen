@@ -12,7 +12,7 @@ namespace Content.Client.UserInterface.XamlExtensions;
 
 
 [PublicAPI]
-public sealed class TexExtension
+public sealed partial class TexExtension
 {
     private IResourceCache _resourceCache;
     public string Path { get; }

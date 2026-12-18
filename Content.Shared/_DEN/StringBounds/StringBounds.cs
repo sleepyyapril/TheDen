@@ -7,7 +7,7 @@ using System.Linq;
 namespace Content.Shared._DEN.StringBounds;
 
 // listen. i needed to make something, okay?
-public sealed class StringBounds(string key)
+public sealed partial class StringBounds(string key)
 {
     public const string EscapeCharacter = "\\";
     public string Key => key;

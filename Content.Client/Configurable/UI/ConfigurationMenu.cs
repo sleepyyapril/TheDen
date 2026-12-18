@@ -26,7 +26,7 @@ using static Robust.Client.UserInterface.Controls.BoxContainer;
 
 namespace Content.Client.Configurable.UI
 {
-    public sealed class ConfigurationMenu : DefaultWindow
+    public sealed partial class ConfigurationMenu : DefaultWindow
     {
         private readonly BoxContainer _column;
         private readonly BoxContainer _row;

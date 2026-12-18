@@ -23,13 +23,13 @@ public enum ThermomachineUiKey : byte
 
 [Serializable]
 [NetSerializable]
-public sealed class GasThermomachineToggleMessage : BoundUserInterfaceMessage
+public sealed partial class GasThermomachineToggleMessage : BoundUserInterfaceMessage
 {
 }
 
 [Serializable]
 [NetSerializable]
-public sealed class GasThermomachineChangeTemperatureMessage : BoundUserInterfaceMessage
+public sealed partial class GasThermomachineChangeTemperatureMessage : BoundUserInterfaceMessage
 {
     public float Temperature { get; }
 

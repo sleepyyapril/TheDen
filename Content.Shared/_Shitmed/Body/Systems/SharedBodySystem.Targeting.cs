@@ -47,7 +47,7 @@ public partial class SharedBodySystem
     private readonly string[] _severingDamageTypes = { "Slash", "Piercing", "Blunt" };
     private const double IntegrityJobTime = 0.005;
     private readonly JobQueue _integrityJobQueue = new(IntegrityJobTime);
-    public sealed class IntegrityJob : Job<object>
+    public sealed partial class IntegrityJob : Job<object>
     {
         private readonly SharedBodySystem _self;
         private readonly Entity<BodyPartComponent> _ent;

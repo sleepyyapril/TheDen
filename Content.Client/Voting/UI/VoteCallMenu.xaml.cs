@@ -170,7 +170,7 @@ namespace Content.Client.Voting.UI
     }
 
     [UsedImplicitly, AnyCommand]
-    public sealed class VoteMenuCommand : IConsoleCommand
+    public sealed partial class VoteMenuCommand : IConsoleCommand
     {
         public string Command => "votemenu";
         public string Description => Loc.GetString("ui-vote-menu-command-description");

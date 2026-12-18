@@ -12,7 +12,7 @@ namespace Content.Shared.Players.PlayTimeTracking;
 /// <summary>
 /// Sent server -> client to inform the client of their whitelist status.
 /// </summary>
-public sealed class MsgWhitelist : NetMessage
+public sealed partial class MsgWhitelist : NetMessage
 {
     public override MsgGroups MsgGroup => MsgGroups.EntityEvent;
 

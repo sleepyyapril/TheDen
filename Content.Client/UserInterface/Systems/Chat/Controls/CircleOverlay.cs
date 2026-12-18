@@ -12,7 +12,7 @@ using Robust.Shared.Timing;
 namespace Content.Client.UserInterface.Systems.Chat.Controls;
 
 
-public sealed class CircleOverlay : Overlay
+public sealed partial class CircleOverlay : Overlay
 {
     [Dependency] private readonly IGameTiming _timing = default!;
 

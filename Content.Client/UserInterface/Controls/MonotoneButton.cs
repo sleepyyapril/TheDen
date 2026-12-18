@@ -10,7 +10,7 @@ using Robust.Client.UserInterface.Controls;
 
 namespace Content.Client.UserInterface.Controls;
 
-public sealed class MonotoneButton : Button
+public sealed partial class MonotoneButton : Button
 {
     /// <summary>
     /// Specifies the color of the button's background element

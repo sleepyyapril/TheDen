@@ -16,7 +16,7 @@ using System.Numerics;
 namespace Content.Client.Commands;
 
 [UsedImplicitly]
-public sealed class ZoomCommand : LocalizedCommands
+public sealed partial class ZoomCommand : LocalizedCommands
 {
     [Dependency] private readonly IEntityManager _entityManager = default!;
     [Dependency] private readonly IEyeManager _eyeManager = default!;

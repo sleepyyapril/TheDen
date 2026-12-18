@@ -10,7 +10,7 @@ using Robust.Client.GameObjects;
 namespace Content.Client.Nyanotrasen.ReverseEngineering;
 
 [UsedImplicitly]
-public sealed class ReverseEngineeringMachineBoundUserInterface : BoundUserInterface
+public sealed partial class ReverseEngineeringMachineBoundUserInterface : BoundUserInterface
 {
     private ReverseEngineeringMachineMenu? _revMenu;
 

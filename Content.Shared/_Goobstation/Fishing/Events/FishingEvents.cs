@@ -12,7 +12,7 @@ public sealed partial class ThrowFishingLureActionEvent : WorldTargetActionEvent
 public sealed partial class PullFishingLureActionEvent : InstantActionEvent;
 
 [Serializable, NetSerializable]
-public sealed class ActiveFishingSpotComponentState : ComponentState
+public sealed partial class ActiveFishingSpotComponentState : ComponentState
 {
     public readonly float FishDifficulty;
     public bool IsActive;

@@ -14,7 +14,7 @@ public enum NameSelectorUiKey
 }
 
 [Serializable, NetSerializable]
-public sealed class NameSelectedMessage(string name)
+public sealed partial class NameSelectedMessage(string name)
     : BoundUserInterfaceMessage
 {
     public string Name { get; } = name;

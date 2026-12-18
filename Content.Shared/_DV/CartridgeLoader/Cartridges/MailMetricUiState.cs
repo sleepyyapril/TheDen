@@ -10,7 +10,7 @@ using Robust.Shared.Serialization;
 namespace Content.Shared.CartridgeLoader.Cartridges;
 
 [Serializable, NetSerializable]
-public sealed class MailMetricUiState : BoundUserInterfaceState
+public sealed partial class MailMetricUiState : BoundUserInterfaceState
 {
     public readonly MailStats Metrics;
     public int UnopenedMailCount { get; }

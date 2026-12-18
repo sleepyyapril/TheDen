@@ -10,7 +10,7 @@ using Robust.Client.UserInterface.Controls;
 
 namespace Content.Client.UserInterface.Controls
 {
-    public sealed class Placeholder : PanelContainer
+    public sealed partial class Placeholder : PanelContainer
     {
         public const string StyleClassPlaceholderText = "PlaceholderText";
 

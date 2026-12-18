@@ -44,7 +44,7 @@ public sealed partial class LanguageSpeakerComponent : Component
     public List<ProtoId<LanguagePrototype>> UnderstoodLanguages = [];
 
     [Serializable, NetSerializable]
-    public sealed class State : ComponentState
+    public sealed partial class State : ComponentState
     {
         public string CurrentLanguage = default!;
         public List<ProtoId<LanguagePrototype>> SpokenLanguages = default!;

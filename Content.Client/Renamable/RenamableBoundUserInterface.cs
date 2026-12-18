@@ -11,7 +11,7 @@ using Robust.Client.UserInterface;
 
 namespace Content.Client.Renamable;
 
-public sealed class RenamableBoundUserInterface : BoundUserInterface
+public sealed partial class RenamableBoundUserInterface : BoundUserInterface
 {
     [Dependency] private readonly IEntityManager _entManager = default!;
     private EntityQuery<MetaDataComponent> _metaQuery;

@@ -12,7 +12,7 @@ namespace Content.Shared._Impstation.Examine;
 /// Like, that's it. It's basic -- all it does is add the line to the attached entity.
 /// This is particularly used for assigning players unique examine text.
 /// </summary>
-public sealed class ExtraExamineTextSystem : EntitySystem
+public sealed partial class ExtraExamineTextSystem : EntitySystem
 {
     public override void Initialize()
     {

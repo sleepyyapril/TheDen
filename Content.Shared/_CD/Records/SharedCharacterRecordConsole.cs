@@ -28,7 +28,7 @@ public enum RecordConsoleType : byte
 }
 
 [Serializable, NetSerializable]
-public sealed class CharacterRecordConsoleState : BoundUserInterfaceState
+public sealed partial class CharacterRecordConsoleState : BoundUserInterfaceState
 {
     [Serializable, NetSerializable]
     public struct CharacterInfo
@@ -63,7 +63,7 @@ public sealed class CharacterRecordConsoleState : BoundUserInterfaceState
 }
 
 [Serializable, NetSerializable]
-public sealed class CharacterRecordsConsoleFilterMsg : BoundUserInterfaceMessage
+public sealed partial class CharacterRecordsConsoleFilterMsg : BoundUserInterfaceMessage
 {
     public readonly StationRecordsFilter? Filter;
 
@@ -74,7 +74,7 @@ public sealed class CharacterRecordsConsoleFilterMsg : BoundUserInterfaceMessage
 }
 
 [Serializable, NetSerializable]
-public sealed class CharacterRecordConsoleSelectMsg : BoundUserInterfaceMessage
+public sealed partial class CharacterRecordConsoleSelectMsg : BoundUserInterfaceMessage
 {
     public readonly uint? CharacterRecordKey;
 

@@ -19,7 +19,7 @@ using Robust.Shared.Serialization;
 namespace Content.Shared._DV.CartridgeLoader.Cartridges;
 
 [Serializable, NetSerializable]
-public sealed class NanoChatUiMessageEvent : CartridgeMessageEvent
+public sealed partial class NanoChatUiMessageEvent : CartridgeMessageEvent
 {
     /// <summary>
     ///     The type of UI message being sent.

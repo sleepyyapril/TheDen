@@ -13,7 +13,7 @@ namespace Content.Client.Mapping;
 /// <summary>
 ///     Used to represent a button's data in the mapping editor.
 /// </summary>
-public sealed class MappingPrototype
+public sealed partial class MappingPrototype
 {
     /// <summary>
     ///     The prototype instance, if any.

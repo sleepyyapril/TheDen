@@ -10,7 +10,7 @@ namespace Content.Client._NC.Radio.UI;
 
 
 [UsedImplicitly]
-public sealed class HandheldRadioBoundUserInterface : BoundUserInterface
+public sealed partial class HandheldRadioBoundUserInterface : BoundUserInterface
 {
     [ViewVariables]
     private HandheldRadioMenu? _menu;

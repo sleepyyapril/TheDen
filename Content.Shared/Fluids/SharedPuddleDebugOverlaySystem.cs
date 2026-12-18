@@ -20,7 +20,7 @@ public abstract class SharedPuddleDebugOverlaySystem : EntitySystem
 /// Message for disable puddle overlay
 /// </summary>
 [Serializable, NetSerializable]
-public sealed class PuddleOverlayDisableMessage : EntityEventArgs
+public sealed partial class PuddleOverlayDisableMessage : EntityEventArgs
 {
 }
 
@@ -28,7 +28,7 @@ public sealed class PuddleOverlayDisableMessage : EntityEventArgs
 /// Message for puddle overlay display data
 /// </summary>
 [Serializable, NetSerializable]
-public sealed class PuddleOverlayDebugMessage : EntityEventArgs
+public sealed partial class PuddleOverlayDebugMessage : EntityEventArgs
 {
     public PuddleDebugOverlayData[] OverlayData { get; }
 

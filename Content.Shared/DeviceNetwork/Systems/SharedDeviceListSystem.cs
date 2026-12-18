@@ -27,7 +27,7 @@ public abstract class SharedDeviceListSystem : EntitySystem
     }
 }
 
-public sealed class DeviceListUpdateEvent : EntityEventArgs
+public sealed partial class DeviceListUpdateEvent : EntityEventArgs
 {
     public DeviceListUpdateEvent(List<EntityUid> oldDevices, List<EntityUid> devices)
     {

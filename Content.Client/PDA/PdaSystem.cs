@@ -12,7 +12,7 @@ using Robust.Client.GameObjects;
 
 namespace Content.Client.PDA;
 
-public sealed class PdaSystem : SharedPdaSystem
+public sealed partial class PdaSystem : SharedPdaSystem
 {
     public override void Initialize()
     {

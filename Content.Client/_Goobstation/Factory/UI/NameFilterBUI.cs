@@ -10,7 +10,7 @@ using Robust.Client.UserInterface;
 
 namespace Content.Client._Goobstation.Factory.UI;
 
-public sealed class NameFilterBUI : BoundUserInterface
+public sealed partial class NameFilterBUI : BoundUserInterface
 {
     private NameFilterWindow? _window;
 

@@ -22,7 +22,7 @@ using Content.Shared._DEN.ReagentProduction.Prototypes;
 
 namespace Content.Shared._DEN.ReagentProduction.Systems;
 
-public sealed class ReagentProductionSystem : EntitySystem
+public sealed partial class ReagentProductionSystem : EntitySystem
 {
     [Dependency] private readonly IGameTiming _gameTiming = default!;
     [Dependency] private readonly IPrototypeManager _protoManager = default!;

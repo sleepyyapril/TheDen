@@ -11,12 +11,12 @@ public enum CrystallizerUiKey : byte
 
 [Serializable]
 [NetSerializable]
-public sealed class CrystallizerToggleMessage : BoundUserInterfaceMessage
+public sealed partial class CrystallizerToggleMessage : BoundUserInterfaceMessage
 {
 }
 
 [Serializable, NetSerializable]
-public sealed class CrystallizerSelectRecipeMessage : BoundUserInterfaceMessage
+public sealed partial class CrystallizerSelectRecipeMessage : BoundUserInterfaceMessage
 {
     public string? RecipeId { get; }
 
@@ -27,7 +27,7 @@ public sealed class CrystallizerSelectRecipeMessage : BoundUserInterfaceMessage
 }
 
 [Serializable, NetSerializable]
-public sealed class CrystallizerSetGasInputMessage : BoundUserInterfaceMessage
+public sealed partial class CrystallizerSetGasInputMessage : BoundUserInterfaceMessage
 {
     public float GasInput { get; }
 
@@ -39,7 +39,7 @@ public sealed class CrystallizerSetGasInputMessage : BoundUserInterfaceMessage
 
 [Serializable]
 [NetSerializable]
-public sealed class CrystallizerBoundUserInterfaceState : BoundUserInterfaceState
+public sealed partial class CrystallizerBoundUserInterfaceState : BoundUserInterfaceState
 {
     public bool Enabled { get; }
     public string? SelectedRecipeId { get; }
@@ -60,7 +60,7 @@ public sealed class CrystallizerBoundUserInterfaceState : BoundUserInterfaceStat
 }
 
 [Serializable, NetSerializable]
-public sealed class CrystallizerUpdateGasMixtureMessage : BoundUserInterfaceMessage
+public sealed partial class CrystallizerUpdateGasMixtureMessage : BoundUserInterfaceMessage
 {
     public GasMixture GasMixture { get; }
 
@@ -71,7 +71,7 @@ public sealed class CrystallizerUpdateGasMixtureMessage : BoundUserInterfaceMess
 }
 
 [Serializable, NetSerializable]
-public sealed class CrystallizerProgressBarMessage : BoundUserInterfaceMessage
+public sealed partial class CrystallizerProgressBarMessage : BoundUserInterfaceMessage
 {
     public float ProgressBar { get; }
 

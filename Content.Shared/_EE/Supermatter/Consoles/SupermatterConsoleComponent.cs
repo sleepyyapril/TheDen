@@ -57,7 +57,7 @@ public struct SupermatterFocusData(
 }
 
 [Serializable, NetSerializable]
-public sealed class SupermatterConsoleBoundInterfaceState(SupermatterConsoleEntry[] supermatters, SupermatterFocusData? focusData) : BoundUserInterfaceState
+public sealed partial class SupermatterConsoleBoundInterfaceState(SupermatterConsoleEntry[] supermatters, SupermatterFocusData? focusData) : BoundUserInterfaceState
 {
     /// <summary>
     /// A list of all supermatters
@@ -90,7 +90,7 @@ public struct SupermatterConsoleEntry(NetEntity entity, string entityName, Super
 }
 
 [Serializable, NetSerializable]
-public sealed class SupermatterConsoleFocusChangeMessage(NetEntity? focusSupermatter) : BoundUserInterfaceMessage
+public sealed partial class SupermatterConsoleFocusChangeMessage(NetEntity? focusSupermatter) : BoundUserInterfaceMessage
 {
     public NetEntity? FocusSupermatter = focusSupermatter;
 }

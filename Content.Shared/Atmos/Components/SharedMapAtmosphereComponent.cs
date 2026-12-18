@@ -17,7 +17,7 @@ public abstract partial class SharedMapAtmosphereComponent : Component
 }
 
 [Serializable, NetSerializable]
-public sealed class MapAtmosphereComponentState : ComponentState
+public sealed partial class MapAtmosphereComponentState : ComponentState
 {
     public SharedGasTileOverlaySystem.GasOverlayData Overlay;
 

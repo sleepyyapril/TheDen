@@ -18,7 +18,7 @@ namespace Content.Shared.Tabletop.Events
     /// <see cref="TabletopDraggableComponent"/> has been moved.
     /// </summary>
     [Serializable, NetSerializable]
-    public sealed class TabletopMoveEvent : EntityEventArgs
+    public sealed partial class TabletopMoveEvent : EntityEventArgs
     {
         /// <summary>
         /// The UID of the entity being moved.

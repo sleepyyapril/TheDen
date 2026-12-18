@@ -11,7 +11,7 @@ using Robust.Client.GameObjects;
 
 namespace Content.Client.Cabinet;
 
-public sealed class ItemCabinetSystem : SharedItemCabinetSystem
+public sealed partial class ItemCabinetSystem : SharedItemCabinetSystem
 {
     protected override void UpdateAppearance(EntityUid uid, ItemCabinetComponent? cabinet = null)
     {

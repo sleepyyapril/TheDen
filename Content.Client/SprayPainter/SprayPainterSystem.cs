@@ -15,7 +15,7 @@ using Robust.Shared.Graphics;
 
 namespace Content.Client.SprayPainter;
 
-public sealed class SprayPainterSystem : SharedSprayPainterSystem
+public sealed partial class SprayPainterSystem : SharedSprayPainterSystem
 {
     [Dependency] private readonly IResourceCache _resourceCache = default!;
 
@@ -50,7 +50,7 @@ public sealed class SprayPainterSystem : SharedSprayPainterSystem
     }
 }
 
-public sealed class SprayPainterEntry
+public sealed partial class SprayPainterEntry
 {
     public string Name;
     public Texture? Icon;

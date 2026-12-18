@@ -8,7 +8,7 @@ using Robust.Client.GameObjects;
 
 namespace Content.Client._Lavaland.Weapons;
 
-public sealed class WeaponAttachmentSystem : SharedWeaponAttachmentSystem
+public sealed partial class WeaponAttachmentSystem : SharedWeaponAttachmentSystem
 {
     public override void Initialize()
     {

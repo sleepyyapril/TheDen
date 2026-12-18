@@ -128,7 +128,7 @@ public sealed partial class RecordEditorEntrySelector : Control
         }
     }
 
-    public sealed class RecordEditorEntryUpdateArgs
+    public sealed partial class RecordEditorEntryUpdateArgs
     {
         public List<PlayerProvidedCharacterRecords.RecordEntry> Entries { get; private set; }
 

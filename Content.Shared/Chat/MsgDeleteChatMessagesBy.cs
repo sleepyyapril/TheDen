@@ -9,7 +9,7 @@ using Robust.Shared.Serialization;
 
 namespace Content.Shared.Chat;
 
-public sealed class MsgDeleteChatMessagesBy : NetMessage
+public sealed partial class MsgDeleteChatMessagesBy : NetMessage
 {
     public override MsgGroups MsgGroup => MsgGroups.Command;
 

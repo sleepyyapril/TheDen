@@ -12,7 +12,7 @@ namespace Content.Shared.NPC.Events;
 /// Raised from client to server to notify a faction was added to an NPC.
 /// </summary>
 [Serializable, NetSerializable]
-public sealed class NpcFactionAddedEvent : EntityEventArgs
+public sealed partial class NpcFactionAddedEvent : EntityEventArgs
 {
     public string FactionID;
 
@@ -23,7 +23,7 @@ public sealed class NpcFactionAddedEvent : EntityEventArgs
 /// Raised from client to server to notify a faction was removed from an NPC.
 /// </summary>
 [Serializable, NetSerializable]
-public sealed class NpcFactionRemovedEvent : EntityEventArgs
+public sealed partial class NpcFactionRemovedEvent : EntityEventArgs
 {
     public string FactionID;
 

@@ -19,7 +19,7 @@ namespace Content.Client.Chemistry.UI;
 /// Displays basic solution information for <see cref="SolutionItemStatusComponent"/>.
 /// </summary>
 /// <seealso cref="SolutionItemStatusSystem"/>
-public sealed class SolutionStatusControl : PollingItemStatusControl<SolutionStatusControl.Data>
+public sealed partial class SolutionStatusControl : PollingItemStatusControl<SolutionStatusControl.Data>
 {
     private readonly Entity<SolutionItemStatusComponent> _parent;
     private readonly IEntityManager _entityManager;

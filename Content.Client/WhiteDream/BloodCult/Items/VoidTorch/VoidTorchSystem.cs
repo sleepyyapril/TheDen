@@ -12,7 +12,7 @@ using Robust.Client.GameObjects;
 
 namespace Content.Client.WhiteDream.BloodCult.Items.VoidTorch;
 
-public sealed class VoidTorchSystem : VisualizerSystem<VoidTorchComponent>
+public sealed partial class VoidTorchSystem : VisualizerSystem<VoidTorchComponent>
 {
     [Dependency] private readonly LightBehaviorSystem _lightBehavior = default!;
 

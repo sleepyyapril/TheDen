@@ -23,7 +23,7 @@ using Color = Robust.Shared.Maths.Color;
 
 namespace Content.Client.Sprite;
 
-public sealed class ContentSpriteSystem : EntitySystem
+public sealed partial class ContentSpriteSystem : EntitySystem
 {
     [Dependency] private readonly IClientAdminManager _adminManager = default!;
     [Dependency] private readonly IClyde _clyde = default!;

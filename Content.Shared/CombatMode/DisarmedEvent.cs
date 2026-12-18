@@ -15,7 +15,7 @@
 
 namespace Content.Shared.CombatMode
 {
-    public sealed class DisarmedEvent : HandledEntityEventArgs
+    public sealed partial class DisarmedEvent : HandledEntityEventArgs
     {
         /// <summary>
         ///     The entity being disarmed.

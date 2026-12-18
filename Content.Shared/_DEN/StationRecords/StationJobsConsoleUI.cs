@@ -16,7 +16,7 @@ public enum StationJobsConsoleUiKey : byte
 }
 
 [Serializable, NetSerializable]
-public sealed class StationJobsConsoleState(IReadOnlyDictionary<string, uint?>? jobList, IReadOnlyDictionary<string, uint?>? jobSlots)
+public sealed partial class StationJobsConsoleState(IReadOnlyDictionary<string, uint?>? jobList, IReadOnlyDictionary<string, uint?>? jobSlots)
     : BoundUserInterfaceState
 {
     public IReadOnlyDictionary<string, uint?>? JobList { get; set; } = jobList;
@@ -27,7 +27,7 @@ public sealed class StationJobsConsoleState(IReadOnlyDictionary<string, uint?>? 
 }
 
 [Serializable, NetSerializable]
-public sealed class AdjustStationJobMsg(string jobProto, int amount) : BoundUserInterfaceMessage
+public sealed partial class AdjustStationJobMsg(string jobProto, int amount) : BoundUserInterfaceMessage
 {
     public string JobProto { get; } = jobProto;
     public int Amount { get; } = amount;

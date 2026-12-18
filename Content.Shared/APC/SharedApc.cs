@@ -193,7 +193,7 @@ namespace Content.Shared.APC
     }
 
     [Serializable, NetSerializable]
-    public sealed class ApcBoundInterfaceState : BoundUserInterfaceState
+    public sealed partial class ApcBoundInterfaceState : BoundUserInterfaceState
     {
         public readonly bool MainBreaker;
         public readonly bool HasAccess;
@@ -212,7 +212,7 @@ namespace Content.Shared.APC
     }
 
     [Serializable, NetSerializable]
-    public sealed class ApcToggleMainBreakerMessage : BoundUserInterfaceMessage
+    public sealed partial class ApcToggleMainBreakerMessage : BoundUserInterfaceMessage
     {
     }
 

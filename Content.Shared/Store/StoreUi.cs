@@ -21,7 +21,7 @@ public enum StoreUiKey : byte
 }
 
 [Serializable, NetSerializable]
-public sealed class StoreUpdateState : BoundUserInterfaceState
+public sealed partial class StoreUpdateState : BoundUserInterfaceState
 {
     public readonly HashSet<ListingDataWithCostModifiers> Listings;
 
@@ -41,19 +41,19 @@ public sealed class StoreUpdateState : BoundUserInterfaceState
 }
 
 [Serializable, NetSerializable]
-public sealed class StoreRequestUpdateInterfaceMessage : BoundUserInterfaceMessage
+public sealed partial class StoreRequestUpdateInterfaceMessage : BoundUserInterfaceMessage
 {
 
 }
 
 [Serializable, NetSerializable]
-public sealed class StoreBuyListingMessage(ProtoId<ListingPrototype> listing) : BoundUserInterfaceMessage
+public sealed partial class StoreBuyListingMessage(ProtoId<ListingPrototype> listing) : BoundUserInterfaceMessage
 {
     public ProtoId<ListingPrototype> Listing = listing;
 }
 
 [Serializable, NetSerializable]
-public sealed class StoreRequestWithdrawMessage : BoundUserInterfaceMessage
+public sealed partial class StoreRequestWithdrawMessage : BoundUserInterfaceMessage
 {
     public string Currency;
 
@@ -70,7 +70,7 @@ public sealed class StoreRequestWithdrawMessage : BoundUserInterfaceMessage
 ///     Used when the refund button is pressed
 /// </summary>
 [Serializable, NetSerializable]
-public sealed class StoreRequestRefundMessage : BoundUserInterfaceMessage
+public sealed partial class StoreRequestRefundMessage : BoundUserInterfaceMessage
 {
 
 }

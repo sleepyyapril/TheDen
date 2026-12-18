@@ -8,7 +8,7 @@ using Content.Shared._DEN.Hub;
 namespace Content.Client._DEN.Hub;
 
 
-public sealed class HubSystem : EntitySystem
+public sealed partial class HubSystem : EntitySystem
 {
     public event Action<HubServersUpdatedEvent>? OnHubServersUpdated;
 

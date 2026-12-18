@@ -28,7 +28,7 @@ using Robust.Shared.Serialization;
 
 namespace Content.Shared.Clothing.Loadouts.Systems;
 
-public sealed class SharedLoadoutSystem : EntitySystem
+public sealed partial class SharedLoadoutSystem : EntitySystem
 {
     [Dependency] private readonly SharedStationSpawningSystem _station = default!;
     [Dependency] private readonly IPrototypeManager _prototype = default!;
@@ -272,7 +272,7 @@ public sealed partial class LoadoutPreference : Loadout
 ///     Most useful to delay actions that should happen on spawn for when the loadouts have been handled.
 /// </summary>
 [PublicAPI]
-public sealed class PlayerLoadoutAppliedEvent : EntityEventArgs
+public sealed partial class PlayerLoadoutAppliedEvent : EntityEventArgs
 {
     public EntityUid Mob { get; }
     public ICommonSession Player { get; }

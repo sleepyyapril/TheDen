@@ -13,7 +13,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Client.OfferItem;
 
-public sealed class OfferItemIndicatorsOverlay : Overlay
+public sealed partial class OfferItemIndicatorsOverlay : Overlay
 {
     private readonly IInputManager _inputManager;
     private readonly IEntityManager _entMan;

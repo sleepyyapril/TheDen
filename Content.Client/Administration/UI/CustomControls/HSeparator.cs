@@ -12,7 +12,7 @@ using Robust.Shared.Maths;
 
 namespace Content.Client.Administration.UI.CustomControls;
 
-public sealed class HSeparator : Control
+public sealed partial class HSeparator : Control
 {
     private static readonly Color SeparatorColor = Color.FromHex("#3D4059");
 

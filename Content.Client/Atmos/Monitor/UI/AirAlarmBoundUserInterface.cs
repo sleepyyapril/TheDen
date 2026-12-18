@@ -24,7 +24,7 @@ using Robust.Shared.Log;
 
 namespace Content.Client.Atmos.Monitor.UI;
 
-public sealed class AirAlarmBoundUserInterface : BoundUserInterface
+public sealed partial class AirAlarmBoundUserInterface : BoundUserInterface
 {
     private AirAlarmWindow? _window;
 

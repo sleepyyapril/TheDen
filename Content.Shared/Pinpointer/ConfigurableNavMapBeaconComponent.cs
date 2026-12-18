@@ -19,7 +19,7 @@ public sealed partial class ConfigurableNavMapBeaconComponent : Component
 }
 
 [Serializable, NetSerializable]
-public sealed class NavMapBeaconConfigureBuiMessage : BoundUserInterfaceMessage
+public sealed partial class NavMapBeaconConfigureBuiMessage : BoundUserInterfaceMessage
 {
     public string? Text;
     public bool Enabled;

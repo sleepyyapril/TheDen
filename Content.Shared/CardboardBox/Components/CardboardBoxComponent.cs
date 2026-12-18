@@ -68,7 +68,7 @@ public sealed partial class CardboardBoxComponent : Component
 }
 
 [Serializable, NetSerializable]
-public sealed class PlayBoxEffectMessage : EntityEventArgs
+public sealed partial class PlayBoxEffectMessage : EntityEventArgs
 {
     public NetEntity Source;
     public NetEntity Mover;

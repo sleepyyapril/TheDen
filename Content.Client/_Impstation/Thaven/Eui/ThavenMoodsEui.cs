@@ -8,7 +8,7 @@ using Content.Shared._Impstation.Thaven;
 
 namespace Content.Client._Impstation.Thaven.Eui;
 
-public sealed class ThavenMoodsEui : BaseEui
+public sealed partial class ThavenMoodsEui : BaseEui
 {
     private ThavenMoodUi _thavenMoodUi;
     private NetEntity _target;

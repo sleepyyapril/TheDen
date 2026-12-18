@@ -8,7 +8,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Client._DEN.Paint.UI;
 
-public sealed class MagicPaintBoundUserInterface : BoundUserInterface
+public sealed partial class MagicPaintBoundUserInterface : BoundUserInterface
 {
     [Dependency] private readonly IPrototypeManager _protoManager = default!;
 

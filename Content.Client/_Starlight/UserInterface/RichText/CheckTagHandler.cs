@@ -15,7 +15,7 @@ namespace Content.Client.UserInterface.RichText;
 /// <summary>
 /// Converts [check] tags into clickable buttons that toggle between ✔ and ✖.
 /// </summary>
-public sealed class CheckTagHandler : IMarkupTagHandler
+public sealed partial class CheckTagHandler : IMarkupTagHandler
 {
     public string Name => "check";
     private static int _checkCounter = 0;

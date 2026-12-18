@@ -11,7 +11,7 @@ namespace Content.Client._DV.Abilities.Borgs;
 /// <summary>
 /// Responsible for coloring randomized candy.
 /// </summary>
-public sealed class RandomizedCandyVisualizer : VisualizerSystem<RandomizedCandyComponent>
+public sealed partial class RandomizedCandyVisualizer : VisualizerSystem<RandomizedCandyComponent>
 {
     protected override void OnAppearanceChange(EntityUid uid, RandomizedCandyComponent component, ref AppearanceChangeEvent args)
     {

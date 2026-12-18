@@ -11,7 +11,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Client.Changeling;
 
-public sealed class ChangelingSystem : SharedChangelingSystem
+public sealed partial class ChangelingSystem : SharedChangelingSystem
 {
 
     private const int MaxChemicalsNormalizer = 18;

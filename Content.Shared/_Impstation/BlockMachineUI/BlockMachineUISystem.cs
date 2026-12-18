@@ -10,7 +10,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Shared._Impstation.BlockMachineUI;
 
-public sealed class SharedBlockMachineUISystem : EntitySystem
+public sealed partial class SharedBlockMachineUISystem : EntitySystem
 {
     [Dependency] private readonly IGameTiming _timing = default!;
     [Dependency] private readonly INetManager _net = default!;

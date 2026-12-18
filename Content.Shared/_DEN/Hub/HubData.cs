@@ -20,7 +20,7 @@ public sealed record HubServer(
     bool CanConnect);
 
 [Serializable, NetSerializable]
-public sealed class HubServersUpdatedEvent(Dictionary<string, HubServer> servers) : EntityEventArgs
+public sealed partial class HubServersUpdatedEvent(Dictionary<string, HubServer> servers) : EntityEventArgs
 {
     public Dictionary<string, HubServer> Servers { get; init; } = servers;
 }

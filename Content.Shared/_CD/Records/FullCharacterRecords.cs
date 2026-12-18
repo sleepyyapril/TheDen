@@ -17,7 +17,7 @@ namespace Content.Shared._CD.Records;
 /// Contains the full records information, not just stuff that is in the database.
 /// </summary>
 [Serializable, NetSerializable]
-public sealed class FullCharacterRecords(
+public sealed partial class FullCharacterRecords(
     PlayerProvidedCharacterRecords pRecords,
     uint? stationRecordsKey,
     string name,

@@ -148,7 +148,7 @@ namespace Content.Client.Changelog
     }
 
     [UsedImplicitly, AnyCommand]
-    public sealed class ChangelogCommand : IConsoleCommand
+    public sealed partial class ChangelogCommand : IConsoleCommand
     {
         public string Command => "changelog";
         public string Description => "Opens the changelog";

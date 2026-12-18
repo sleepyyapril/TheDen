@@ -15,7 +15,7 @@ using Robust.Shared.Prototypes;
 using Robust.Shared.Timing;
 namespace Content.Shared._Shitmed.Body.Vascular;
 
-public sealed class VascularSystem : EntitySystem
+public sealed partial class VascularSystem : EntitySystem
 {
     [Dependency] private readonly IPrototypeManager _proto = default!;
     [Dependency] private readonly SharedBodySystem _body = default!;

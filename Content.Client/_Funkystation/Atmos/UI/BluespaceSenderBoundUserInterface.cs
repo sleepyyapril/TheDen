@@ -15,7 +15,7 @@ namespace Content.Client._Funkystation.Atmos.UI
     /// Initializes a <see cref="BluespaceSenderWindow"/> and updates it when new server messages are received.
     /// </summary>
     [UsedImplicitly]
-    public sealed class BluespaceSenderBoundUserInterface : BoundUserInterface
+    public sealed partial class BluespaceSenderBoundUserInterface : BoundUserInterface
     {
         [ViewVariables]
         private BluespaceSenderWindow? _window;

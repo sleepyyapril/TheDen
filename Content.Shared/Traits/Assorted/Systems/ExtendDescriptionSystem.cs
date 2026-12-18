@@ -11,7 +11,7 @@ using Content.Shared.Traits.Assorted.Components;
 
 namespace Content.Shared.Traits.Assorted.Systems;
 
-public sealed class ExtendDescriptionSystem : EntitySystem
+public sealed partial class ExtendDescriptionSystem : EntitySystem
 {
     [Dependency] private readonly SharedCharacterRequirementsSystem _characterRequirements = default!;
 

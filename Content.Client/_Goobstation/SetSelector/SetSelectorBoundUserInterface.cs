@@ -8,7 +8,7 @@ using Robust.Client.UserInterface;
 
 namespace Content.Client._Goobstation.SetSelector;
 
-public sealed class SetSelectorBoundUserInterface(EntityUid owner, Enum uiKey) : BoundUserInterface(owner, uiKey)
+public sealed partial class SetSelectorBoundUserInterface(EntityUid owner, Enum uiKey) : BoundUserInterface(owner, uiKey)
 {
     private SetSelectorMenu? _window;
 

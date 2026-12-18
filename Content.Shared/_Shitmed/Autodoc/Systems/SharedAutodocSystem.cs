@@ -495,7 +495,7 @@ public abstract class SharedAutodocSystem : EntitySystem
 /// <summary>
 /// Error autodoc steps can use to abort the program execution and shout an error message.
 /// </summary>
-public sealed class AutodocError : Exception
+public sealed partial class AutodocError : Exception
 {
     /// <summary>
     /// Message has "autodoc-error-" prepended to it, then it gets localized.

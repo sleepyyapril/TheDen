@@ -21,7 +21,7 @@ namespace Content.Shared._Funkystation.Atmos.Components
     /// Represents a <see cref="BluespaceSenderComponent"/> state that can be sent to the client
     /// </summary>
     [Serializable, NetSerializable]
-    public sealed class BluespaceSenderBoundUserInterfaceState : BoundUserInterfaceState
+    public sealed partial class BluespaceSenderBoundUserInterfaceState : BoundUserInterfaceState
     {
         public string BluespaceSenderLabel { get; }
         public GasMixture BluespaceGasMixture { get; }
@@ -40,7 +40,7 @@ namespace Content.Shared._Funkystation.Atmos.Components
     }
 
     [Serializable, NetSerializable]
-    public sealed class BluespaceSenderChangeRetrieveMessage : BoundUserInterfaceMessage
+    public sealed partial class BluespaceSenderChangeRetrieveMessage : BoundUserInterfaceMessage
     {
         public int Index { get; }
         public BluespaceSenderChangeRetrieveMessage(int index)
@@ -50,7 +50,7 @@ namespace Content.Shared._Funkystation.Atmos.Components
     }
 
     [Serializable, NetSerializable]
-    public sealed class BluespaceSenderToggleMessage : BoundUserInterfaceMessage
+    public sealed partial class BluespaceSenderToggleMessage : BoundUserInterfaceMessage
     {
         public BluespaceSenderToggleMessage()
         {
@@ -58,7 +58,7 @@ namespace Content.Shared._Funkystation.Atmos.Components
     }
 
     [Serializable, NetSerializable]
-    public sealed class BluespaceSenderToggleRetrieveModeMessage : BoundUserInterfaceMessage
+    public sealed partial class BluespaceSenderToggleRetrieveModeMessage : BoundUserInterfaceMessage
     {
         public BluespaceSenderToggleRetrieveModeMessage()
         {

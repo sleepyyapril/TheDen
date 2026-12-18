@@ -11,7 +11,7 @@ using Robust.Client.GameObjects;
 
 namespace Content.Client.Singularity.Systems;
 
-public sealed class EmitterSystem : SharedEmitterSystem
+public sealed partial class EmitterSystem : SharedEmitterSystem
 {
     [Dependency] private readonly SharedAppearanceSystem _appearance = default!;
 

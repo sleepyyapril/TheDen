@@ -13,7 +13,7 @@ namespace Content.Client._Goobstation.Bingle;
 /// <summary>
 ///   Handles the appearance of bingles.
 /// </summary>
-public sealed class BingleSystem : EntitySystem
+public sealed partial class BingleSystem : EntitySystem
 {
     [Dependency] private readonly AppearanceSystem _appearance = default!;
 

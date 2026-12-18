@@ -12,7 +12,7 @@ using Robust.Client.GameObjects;
 namespace Content.Client._DEN.Holosign.Systems;
 
 
-public sealed class LabelableHolosignProjectorSystem : SharedLabelableHolosignProjectorSystem
+public sealed partial class LabelableHolosignProjectorSystem : SharedLabelableHolosignProjectorSystem
 {
     protected override void UpdateUI(Entity<LabelableHolosignProjectorComponent> ent)
     {

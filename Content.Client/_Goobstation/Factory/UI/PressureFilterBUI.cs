@@ -10,7 +10,7 @@ using Robust.Client.UserInterface;
 
 namespace Content.Client._Goobstation.Factory.UI;
 
-public sealed class PressureFilterBUI : BoundUserInterface
+public sealed partial class PressureFilterBUI : BoundUserInterface
 {
     private PressureFilterWindow? _window;
 

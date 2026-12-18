@@ -35,7 +35,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Client.Physics.Controllers
 {
-    public sealed class MoverController : SharedMoverController
+    public sealed partial class MoverController : SharedMoverController
     {
         [Dependency] private readonly IConfigurationManager _config = default!;
         [Dependency] private readonly IGameTiming _timing = default!;

@@ -9,7 +9,7 @@ using Content.Shared.Medical;
 
 namespace Content.Shared._Shitmed.Body.Organ;
 
-public sealed class HeartSystem : EntitySystem
+public sealed partial class HeartSystem : EntitySystem
 {
     [Dependency] private readonly MovementSpeedModifierSystem _speedModifier = default!;
     public override void Initialize()

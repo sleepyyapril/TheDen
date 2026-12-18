@@ -9,7 +9,7 @@ using Content.Shared.Eui;
 
 namespace Content.Client.Administration.UI;
 
-public sealed class JobWhitelistsEui : BaseEui
+public sealed partial class JobWhitelistsEui : BaseEui
 {
     private JobWhitelistsWindow Window;
 

@@ -11,7 +11,7 @@ using Robust.Shared.Prototypes;
 namespace Content.Shared._Lavaland.Weather;
 
 [Prototype("lavalandWeather")]
-public sealed class LavalandWeatherPrototype : IPrototype
+public sealed partial class LavalandWeatherPrototype : IPrototype
 {
     [IdDataField] public string ID { get; private set; } = default!;
 

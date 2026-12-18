@@ -13,7 +13,7 @@ using Robust.Shared.Utility;
 namespace Content.Client.UserInterface.Systems.Chat.Controls.Denu.Components;
 
 
-public sealed class FormattedTextDisplay : PanelContainer
+public sealed partial class FormattedTextDisplay : PanelContainer
 {
     private readonly OutputPanel _outputPanel;
     private IResourceManager? _resourceManager;

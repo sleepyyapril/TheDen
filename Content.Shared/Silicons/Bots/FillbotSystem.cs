@@ -9,7 +9,7 @@ using Content.Shared.Hands.EntitySystems;
 
 namespace Content.Shared.Silicons.Bots;
 
-public sealed class FillbotSystem : EntitySystem
+public sealed partial class FillbotSystem : EntitySystem
 {
     [Dependency] private readonly IEntityManager _entityManager = default!;
     [Dependency] private readonly SharedDeviceLinkSystem _deviceLink = default!;

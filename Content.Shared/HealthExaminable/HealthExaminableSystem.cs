@@ -27,7 +27,7 @@ using Content.Shared.Traits.Assorted.Components;
 
 namespace Content.Shared.HealthExaminable;
 
-public sealed class HealthExaminableSystem : EntitySystem
+public sealed partial class HealthExaminableSystem : EntitySystem
 {
     [Dependency] private readonly ExamineSystemShared _examineSystem = default!;
     [Dependency] private readonly MobThresholdSystem _threshold = default!;
@@ -241,7 +241,7 @@ public sealed class HealthExaminableSystem : EntitySystem
 ///     in order to add special text that is not handled by the
 ///     damage thresholds.
 /// </summary>
-public sealed class HealthBeingExaminedEvent
+public sealed partial class HealthBeingExaminedEvent
 {
     public FormattedMessage Message;
     public bool IsSelfAware;

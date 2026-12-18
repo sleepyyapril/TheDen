@@ -12,7 +12,7 @@ namespace Content.Client._EstacaoPirata.Cards;
 /// <summary>
 /// This handles...
 /// </summary>
-public sealed class CardSpriteSystem : EntitySystem
+public sealed partial class CardSpriteSystem : EntitySystem
 {
     /// <inheritdoc/>
     public override void Initialize() { }

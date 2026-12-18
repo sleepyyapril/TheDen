@@ -9,7 +9,7 @@ using Robust.Shared.Serialization;
 namespace Content.Shared.CartridgeLoader.Cartridges;
 
 [Serializable, NetSerializable]
-public sealed class GlimmerMonitorUiState : BoundUserInterfaceState
+public sealed partial class GlimmerMonitorUiState : BoundUserInterfaceState
 {
     public List<int> GlimmerValues;
 
@@ -20,7 +20,7 @@ public sealed class GlimmerMonitorUiState : BoundUserInterfaceState
 }
 
 [Serializable, NetSerializable]
-public sealed class GlimmerMonitorSyncMessageEvent : CartridgeMessageEvent
+public sealed partial class GlimmerMonitorSyncMessageEvent : CartridgeMessageEvent
 {
     public GlimmerMonitorSyncMessageEvent()
     {}

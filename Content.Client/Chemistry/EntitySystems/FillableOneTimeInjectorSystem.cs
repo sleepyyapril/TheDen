@@ -14,7 +14,7 @@ using Robust.Shared.GameStates;
 
 namespace Content.Client.Chemistry.EntitySystems;
 
-public sealed class FillableOneTimeInjectorSystem : SharedFillableOneTimeInjectorSystem
+public sealed partial class FillableOneTimeInjectorSystem : SharedFillableOneTimeInjectorSystem
 {
     public override void Initialize()
     {

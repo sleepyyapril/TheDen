@@ -40,7 +40,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Client.Popups
 {
-    public sealed class PopupSystem : SharedPopupSystem
+    public sealed partial class PopupSystem : SharedPopupSystem
     {
         [Dependency] private readonly IConfigurationManager _configManager = default!;
         [Dependency] private readonly IInputManager _inputManager = default!;
@@ -305,7 +305,7 @@ namespace Content.Client.Popups
             public float TotalTime { get; set; }
         }
 
-        public sealed class CursorPopupLabel : PopupLabel
+        public sealed partial class CursorPopupLabel : PopupLabel
         {
             public ScreenCoordinates InitialPos;
 
@@ -315,7 +315,7 @@ namespace Content.Client.Popups
             }
         }
 
-        public sealed class WorldPopupLabel : PopupLabel
+        public sealed partial class WorldPopupLabel : PopupLabel
         {
             /// <summary>
             /// The original EntityCoordinates of the label.

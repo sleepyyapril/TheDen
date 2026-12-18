@@ -9,7 +9,7 @@ using Robust.Shared.Serialization;
 namespace Content.Shared.Tips;
 
 [Serializable, NetSerializable]
-public sealed class TippyEvent : EntityEventArgs
+public sealed partial class TippyEvent : EntityEventArgs
 {
     public TippyEvent(string msg)
     {

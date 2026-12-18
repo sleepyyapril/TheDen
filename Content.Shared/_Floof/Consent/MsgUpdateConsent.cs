@@ -15,7 +15,7 @@ namespace Content.Shared._Floof.Consent;
 /// <summary>
 /// Sent client -> server to update consent settings, or server -> client to receive consent settings.
 /// </summary>
-public sealed class MsgUpdateConsent : NetMessage
+public sealed partial class MsgUpdateConsent : NetMessage
 {
     public override MsgGroups MsgGroup => MsgGroups.Command;
 

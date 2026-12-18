@@ -8,7 +8,7 @@ using Robust.Shared.Player;
 
 namespace Content.Client._Shitcode.UserActions;
 
-public sealed class UserActionUISystem : EntitySystem
+public sealed partial class UserActionUISystem : EntitySystem
 {
     public event Action? PlayerAttachedEvent;
     public event Action? PlayerDetachedEvent;

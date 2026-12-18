@@ -16,7 +16,7 @@ namespace Content.Shared.ProximityDetection.Systems;
 
 
 //This handles generic proximity detector logic
-public sealed class ProximityDetectionSystem : EntitySystem
+public sealed partial class ProximityDetectionSystem : EntitySystem
 {
     [Dependency] private readonly EntityLookupSystem _entityLookup = default!;
     [Dependency] private readonly ItemToggleSystem _toggle = default!;

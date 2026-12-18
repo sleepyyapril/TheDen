@@ -12,7 +12,7 @@ using Robust.Shared.IoC;
 
 namespace Content.Client.NodeContainer
 {
-    public sealed class NodeVisCommand : IConsoleCommand
+    public sealed partial class NodeVisCommand : IConsoleCommand
     {
         public string Command => "nodevis";
         public string Description => "Toggles node group visualization";
@@ -32,7 +32,7 @@ namespace Content.Client.NodeContainer
         }
     }
 
-    public sealed class NodeVisFilterCommand : IConsoleCommand
+    public sealed partial class NodeVisFilterCommand : IConsoleCommand
     {
         public string Command => "nodevisfilter";
         public string Description => "Toggles showing a specific group on nodevis";

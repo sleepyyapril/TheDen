@@ -13,7 +13,7 @@ using Robust.Client.UserInterface.Controls;
 
 namespace Content.Client.UserInterface.Systems.Inventory.Controls;
 
-public sealed class InventoryDisplay : LayoutContainer
+public sealed partial class InventoryDisplay : LayoutContainer
 {
     private int Columns = 0;
     private int Rows = 0;

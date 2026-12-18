@@ -21,7 +21,7 @@ using Robust.Client.UserInterface.CustomControls;
 
 namespace Content.Client.Arcade
 {
-    public sealed class SpaceVillainArcadeMenu : DefaultWindow
+    public sealed partial class SpaceVillainArcadeMenu : DefaultWindow
     {
         private readonly Label _enemyNameLabel;
         private readonly Label _playerInfoLabel;

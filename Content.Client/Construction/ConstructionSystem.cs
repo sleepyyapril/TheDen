@@ -48,7 +48,7 @@ namespace Content.Client.Construction
     /// The client-side implementation of the construction system, which is used for constructing entities in game.
     /// </summary>
     [UsedImplicitly]
-    public sealed class ConstructionSystem : SharedConstructionSystem
+    public sealed partial class ConstructionSystem : SharedConstructionSystem
     {
         [Dependency] private readonly IPlayerManager _playerManager = default!;
         [Dependency] private readonly IPrototypeManager _prototypeManager = default!;
@@ -338,7 +338,7 @@ namespace Content.Client.Construction
         }
     }
 
-    public sealed class CraftingAvailabilityChangedArgs : EventArgs
+    public sealed partial class CraftingAvailabilityChangedArgs : EventArgs
     {
         public bool Available { get; }
 

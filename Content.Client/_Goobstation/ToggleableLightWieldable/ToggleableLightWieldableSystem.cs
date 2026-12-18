@@ -12,7 +12,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Client._Goobstation.ToggleableLightWieldable;
 
-public sealed class ToggleableLightWieldableSystem : EntitySystem
+public sealed partial class ToggleableLightWieldableSystem : EntitySystem
 {
     public override void Initialize()
     {

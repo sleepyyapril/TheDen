@@ -19,7 +19,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Client.Parallax;
 
-public sealed class ParallaxSystem : SharedParallaxSystem
+public sealed partial class ParallaxSystem : SharedParallaxSystem
 {
     [Dependency] private readonly IMapManager _map = default!;
     [Dependency] private readonly IOverlayManager _overlay = default!;

@@ -62,7 +62,7 @@ public sealed partial class BorgToggleSelectTypeEvent : InstantActionEvent;
 /// </summary>
 /// <param name="prototype">The borg type prototype that the user selected.</param>
 [Serializable, NetSerializable]
-public sealed class BorgSelectTypeMessage(ProtoId<BorgTypePrototype> prototype) : BoundUserInterfaceMessage
+public sealed partial class BorgSelectTypeMessage(ProtoId<BorgTypePrototype> prototype) : BoundUserInterfaceMessage
 {
     public ProtoId<BorgTypePrototype> Prototype = prototype;
 }

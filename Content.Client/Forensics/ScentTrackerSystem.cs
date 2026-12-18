@@ -10,7 +10,7 @@ using Robust.Client.Player;
 
 namespace Content.Client.Forensics
 {
-    public sealed class ScentTrackerSystem : EntitySystem
+    public sealed partial class ScentTrackerSystem : EntitySystem
     {
         [Dependency] private readonly IGameTiming _timing = default!;
         [Dependency] private readonly IRobustRandom _random = default!;

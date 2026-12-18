@@ -12,7 +12,7 @@ namespace Content.Client._CorvaxNext.CrewMedal.UI;
 /// A wrapper class for the Crew Medal user interface.
 /// Initializes the <see cref="CrewMedalWindow"/> and updates it when new data is received from the server.
 /// </summary>
-public sealed class CrewMedalBoundUserInterface : BoundUserInterface
+public sealed partial class CrewMedalBoundUserInterface : BoundUserInterface
 {
     [Dependency] private readonly IEntityManager _entityManager = default!;
 

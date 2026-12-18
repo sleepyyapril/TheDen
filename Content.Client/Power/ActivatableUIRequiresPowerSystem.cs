@@ -9,7 +9,7 @@ using Content.Shared.Wires;
 
 namespace Content.Client.Power;
 
-public sealed class ActivatableUIRequiresPowerSystem : EntitySystem
+public sealed partial class ActivatableUIRequiresPowerSystem : EntitySystem
 {
     public override void Initialize()
     {

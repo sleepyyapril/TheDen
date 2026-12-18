@@ -8,7 +8,7 @@
 
 namespace Content.Shared.Emoting
 {
-    public sealed class EmoteAttemptEvent : CancellableEntityEventArgs
+    public sealed partial class EmoteAttemptEvent : CancellableEntityEventArgs
     {
         public EmoteAttemptEvent(EntityUid uid)
         {

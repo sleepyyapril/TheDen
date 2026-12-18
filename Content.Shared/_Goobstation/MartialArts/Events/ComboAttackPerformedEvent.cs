@@ -11,7 +11,7 @@ namespace Content.Shared._Goobstation.MartialArts.Events;
 ///     Raised when a martial arts combo attack is performed. Contains information about
 ///     the performer, target, weapon used, and the type of combo attack.
 /// </summary>
-public sealed class ComboAttackPerformedEvent(
+public sealed partial class ComboAttackPerformedEvent(
     EntityUid performer,
     EntityUid target,
     EntityUid weapon,

@@ -28,7 +28,7 @@ public sealed partial class EarthDiggingDoAfterEvent : DoAfterEvent
 }
 
 [Serializable, NetSerializable]
-public sealed class EarthDiggingCancelledEvent : EntityEventArgs
+public sealed partial class EarthDiggingCancelledEvent : EntityEventArgs
 {
     public NetEntity Shovel;
 }

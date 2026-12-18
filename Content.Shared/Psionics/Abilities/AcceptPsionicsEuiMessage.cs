@@ -18,7 +18,7 @@ namespace Content.Shared.Psionics
     }
 
     [Serializable, NetSerializable]
-    public sealed class AcceptPsionicsChoiceMessage : EuiMessageBase
+    public sealed partial class AcceptPsionicsChoiceMessage : EuiMessageBase
     {
         public readonly AcceptPsionicsUiButton Button;
 

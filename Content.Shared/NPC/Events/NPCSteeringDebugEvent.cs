@@ -12,7 +12,7 @@ namespace Content.Shared.NPC.Events;
 /// Client debug data for NPC steering
 /// </summary>
 [Serializable, NetSerializable]
-public sealed class NPCSteeringDebugEvent : EntityEventArgs
+public sealed partial class NPCSteeringDebugEvent : EntityEventArgs
 {
     public List<NPCSteeringDebugData> Data;
 

@@ -12,7 +12,7 @@ namespace Content.Shared._DV.Salvage;
 /// Message for a mining voucher kit to be selected.
 /// </summary>
 [Serializable, NetSerializable]
-public sealed class MiningVoucherSelectMessage(int index) : BoundUserInterfaceMessage
+public sealed partial class MiningVoucherSelectMessage(int index) : BoundUserInterfaceMessage
 {
     public readonly int Index = index;
 }

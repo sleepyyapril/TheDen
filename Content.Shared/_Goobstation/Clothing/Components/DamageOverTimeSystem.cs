@@ -9,7 +9,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Shared._Goobstation.Clothing.Systems;
 
-public sealed class DamageOverTimeSystem : EntitySystem
+public sealed partial class DamageOverTimeSystem : EntitySystem
 {
     [Dependency] private readonly IGameTiming _timing = default!;
     [Dependency] private readonly DamageableSystem _damageSys = default!;
