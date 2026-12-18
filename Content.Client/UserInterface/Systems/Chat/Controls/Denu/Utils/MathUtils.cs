@@ -6,7 +6,7 @@
 using System.Runtime.CompilerServices;
 
 
-public  MathUtils
+public sealed class MathUtils
 {
     [MethodImpl(MethodImplOptions.AggressiveInlining)]
     public static float CubicBezier(float controlPoint1X, float controlPoint1Y, float controlPoint2X, float controlPoint2Y, float progress)

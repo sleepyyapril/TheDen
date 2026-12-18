@@ -20,7 +20,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Client.WhiteDream.BloodCult;
 
-public  BloodCultistSystem : EntitySystem
+public sealed class BloodCultistSystem : EntitySystem
 {
     [Dependency] private readonly IRobustRandom _random = default!;
     [Dependency] private readonly IPrototypeManager _prototype = default!;

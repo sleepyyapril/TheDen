@@ -17,7 +17,7 @@ public sealed partial class SleepingCarpKneeHaulPerformedEvent : EntityEventArgs
 public sealed partial class SleepingCarpCrashingWavesPerformedEvent : EntityEventArgs;
 
 [Serializable,NetSerializable]
-public sealed partial class SleepingCarpSaying(LocId saying) : EntityEventArgs
+public sealed class SleepingCarpSaying(LocId saying) : EntityEventArgs
 {
     public LocId Saying = saying;
 };

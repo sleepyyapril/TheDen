@@ -18,7 +18,7 @@ using Robust.Shared.Serialization.TypeSerializers.Implementations.Custom;
 namespace Content.Shared.Salvage.Expeditions;
 
 [Serializable, NetSerializable]
-public sealed partial class SalvageExpeditionConsoleState : BoundUserInterfaceState
+public sealed class SalvageExpeditionConsoleState : BoundUserInterfaceState
 {
     public TimeSpan NextOffer;
     public bool Claimed;
@@ -50,7 +50,7 @@ public sealed partial class SalvageExpeditionConsoleComponent : Component
 }
 
 [Serializable, NetSerializable]
-public sealed partial class ClaimSalvageMessage : BoundUserInterfaceMessage
+public sealed class ClaimSalvageMessage : BoundUserInterfaceMessage
 {
     public ushort Index;
 }
@@ -89,7 +89,7 @@ public sealed partial class SalvageExpeditionDataComponent : Component
 }
 
 [Serializable, NetSerializable]
-public sealed partial record SalvageMissionParams
+public sealed record SalvageMissionParams
 {
     [ViewVariables]
     public ushort Index;
@@ -103,7 +103,7 @@ public sealed partial record SalvageMissionParams
 /// Created from <see cref="SalvageMissionParams"/>. Only needed for data the client also needs for mission
 /// display.
 /// </summary>
-public sealed partial record SalvageMission(
+public sealed record SalvageMission(
     int Seed,
     string Dungeon,
     string Faction,

@@ -12,7 +12,7 @@ namespace Content.Server.Laundry;
 
 // I just wanted the sprite to change states when it broke.
 
-public sealed partial class LaundrySystem : EntitySystem
+public sealed class LaundrySystem : EntitySystem
 {
     [Dependency] private readonly SharedAppearanceSystem _appearanceSystem = default!;
     [Dependency] private readonly SharedContainerSystem _containerSystem = default!;

@@ -13,7 +13,7 @@ namespace Content.Shared.Administration
     /// <summary>
     ///     Represents data for a single server admin.
     /// </summary>
-    public sealed partial class AdminData
+    public sealed class AdminData
     {
         // Can be false if they're de-adminned with the ability to re-admin.
         /// <summary>

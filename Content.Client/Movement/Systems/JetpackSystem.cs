@@ -21,7 +21,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Client.Movement.Systems;
 
-public  JetpackSystem : SharedJetpackSystem
+public sealed class JetpackSystem : SharedJetpackSystem
 {
     [Dependency] private readonly IGameTiming _timing = default!;
     [Dependency] private readonly ClothingSystem _clothing = default!;

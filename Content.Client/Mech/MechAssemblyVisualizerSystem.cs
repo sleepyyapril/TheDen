@@ -13,7 +13,7 @@ namespace Content.Client.Mech;
 /// Handles the sprite state changes while
 /// constructing mech assemblies.
 /// </summary>
-public  MechAssemblyVisualizerSystem : VisualizerSystem<MechAssemblyVisualsComponent>
+public sealed class MechAssemblyVisualizerSystem : VisualizerSystem<MechAssemblyVisualsComponent>
 {
     protected override void OnAppearanceChange(EntityUid uid, MechAssemblyVisualsComponent component,
         ref AppearanceChangeEvent args)

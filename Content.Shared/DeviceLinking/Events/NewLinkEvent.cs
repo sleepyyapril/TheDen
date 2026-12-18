@@ -6,7 +6,7 @@
 
 namespace Content.Shared.DeviceLinking.Events;
 
-public sealed partial class NewLinkEvent : EntityEventArgs
+public sealed class NewLinkEvent : EntityEventArgs
 {
     public readonly EntityUid Source;
     public readonly EntityUid Sink;

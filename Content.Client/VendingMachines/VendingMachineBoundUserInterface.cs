@@ -28,7 +28,7 @@ using Robust.Client.UserInterface;
 
 namespace Content.Client.VendingMachines
 {
-    public  VendingMachineBoundUserInterface : BoundUserInterface
+    public sealed class VendingMachineBoundUserInterface : BoundUserInterface
     {
         [ViewVariables]
         private VendingMachineMenu? _menu;

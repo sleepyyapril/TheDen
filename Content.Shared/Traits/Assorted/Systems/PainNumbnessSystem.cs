@@ -11,7 +11,7 @@ using Content.Shared.Traits.Assorted.Components;
 
 namespace Content.Shared.Traits.Assorted.Systems;
 
-public sealed partial class PainNumbnessSystem : EntitySystem
+public sealed class PainNumbnessSystem : EntitySystem
 {
     [Dependency] private readonly MobThresholdSystem _mobThresholdSystem = default!;
 

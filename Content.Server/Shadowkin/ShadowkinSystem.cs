@@ -28,7 +28,7 @@ using System.Linq; // Floofstation Edit
 
 namespace Content.Server.Shadowkin;
 
-public sealed partial class ShadowkinSystem : EntitySystem
+public sealed class ShadowkinSystem : EntitySystem
 {
     [Dependency] private readonly SharedStaminaSystem _stamina = default!;
     [Dependency] private readonly PsionicAbilitiesSystem _psionicAbilitiesSystem = default!;

@@ -100,7 +100,7 @@ public sealed partial class GroupMembersPopup : DefaultWindow
         }
     }
 
-    private  MemberContainer : PanelContainer
+    private sealed class MemberContainer : PanelContainer
     {
         public MemberContainer(NanoChatRecipient contact, bool isEvenRow, bool isCreator, bool isAdmin, bool isSelf, bool canKick, bool canMakeAdmin, bool canDeadmin, Action<uint>? onKick, Action<uint>? onAdmin, Action<uint>? onDeadmin)
         {

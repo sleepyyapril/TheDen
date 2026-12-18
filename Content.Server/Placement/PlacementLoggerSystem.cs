@@ -12,7 +12,7 @@ using Robust.Shared.Player;
 
 namespace Content.Server.Placement;
 
-public sealed partial class PlacementLoggerSystem : EntitySystem
+public sealed class PlacementLoggerSystem : EntitySystem
 {
     [Dependency] private readonly IAdminLogManager _adminLogger = default!;
     [Dependency] private readonly ITileDefinitionManager _tileDefinitionManager = default!;

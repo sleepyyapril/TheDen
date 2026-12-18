@@ -11,7 +11,7 @@ using Robust.Shared.Utility;
 namespace Content.Client.Guidebook.Richtext;
 
 [UsedImplicitly]
-public  KeyBindTag : IMarkupTag
+public sealed class KeyBindTag : IMarkupTag
 {
     [Dependency] private readonly IInputManager _inputManager = default!;
 

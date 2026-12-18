@@ -16,7 +16,7 @@ using Robust.Shared.Prototypes;
 namespace Content.Server.Chemistry.EntitySystems;
 
 
-public sealed partial class ChemistryGuideDataSystem : SharedChemistryGuideDataSystem
+public sealed class ChemistryGuideDataSystem : SharedChemistryGuideDataSystem
 {
     [Dependency] private readonly IPlayerManager _player = default!;
 

@@ -17,7 +17,7 @@ using Content.Shared.GameTicking.Components;
 
 namespace Content.Server.GameTicking.Rules;
 
-public sealed partial class SandboxRuleSystem : GameRuleSystem<SandboxRuleComponent>
+public sealed class SandboxRuleSystem : GameRuleSystem<SandboxRuleComponent>
 {
     [Dependency] private readonly SandboxSystem _sandbox = default!;
 

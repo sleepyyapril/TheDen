@@ -16,7 +16,7 @@ namespace Content.Server.NPC.Commands;
 /// Lists out the domain of a particular HTN compound task.
 /// </summary>
 [AdminCommand(AdminFlags.Debug)]
-public sealed partial class NPCDomainCommand : IConsoleCommand
+public sealed class NPCDomainCommand : IConsoleCommand
 {
     [Dependency] private readonly IEntitySystemManager _sysManager = default!;
     [Dependency] private readonly IPrototypeManager _protoManager = default!;

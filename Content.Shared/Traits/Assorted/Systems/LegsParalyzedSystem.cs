@@ -14,7 +14,7 @@ using Content.Shared.Throwing;
 
 namespace Content.Shared.Traits.Assorted.Systems;
 
-public sealed partial class LegsParalyzedSystem : EntitySystem
+public sealed class LegsParalyzedSystem : EntitySystem
 {
     [Dependency] private readonly MovementSpeedModifierSystem _movementSpeedModifierSystem = default!;
     [Dependency] private readonly StandingStateSystem _standingSystem = default!;

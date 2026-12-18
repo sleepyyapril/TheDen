@@ -10,7 +10,7 @@ using Robust.Client.UserInterface;
 namespace Content.Client.Botany.PlantAnalyzer;
 
 [UsedImplicitly]
-public  PlantAnalyzerBoundUserInterface : BoundUserInterface
+public sealed class PlantAnalyzerBoundUserInterface : BoundUserInterface
 {
     [ViewVariables]
     private PlantAnalyzerWindow? _window;

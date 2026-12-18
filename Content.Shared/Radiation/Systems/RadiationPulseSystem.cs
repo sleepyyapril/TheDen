@@ -11,7 +11,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Shared.Radiation.Systems;
 
-public sealed partial class RadiationPulseSystem : EntitySystem
+public sealed class RadiationPulseSystem : EntitySystem
 {
     [Dependency] private readonly IGameTiming _timing = default!;
 

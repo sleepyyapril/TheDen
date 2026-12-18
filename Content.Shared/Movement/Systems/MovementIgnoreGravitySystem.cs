@@ -10,7 +10,7 @@ using Robust.Shared.GameStates;
 
 namespace Content.Shared.Movement.Systems;
 
-public sealed partial class MovementIgnoreGravitySystem : EntitySystem
+public sealed class MovementIgnoreGravitySystem : EntitySystem
 {
     public override void Initialize()
     {

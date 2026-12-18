@@ -28,7 +28,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Server.Maps;
 
-public sealed partial class GameMapManager : IGameMapManager
+public sealed class GameMapManager : IGameMapManager
 {
     [Dependency] private readonly IEntityManager _entityManager = default!;
     [Dependency] private readonly IPrototypeManager _prototypeManager = default!;

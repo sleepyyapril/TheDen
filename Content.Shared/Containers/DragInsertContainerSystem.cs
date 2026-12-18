@@ -13,7 +13,7 @@ using Robust.Shared.Containers;
 
 namespace Content.Shared.Containers;
 
-public sealed partial class DragInsertContainerSystem : EntitySystem
+public sealed class DragInsertContainerSystem : EntitySystem
 {
     [Dependency] private readonly ISharedAdminLogManager _adminLog = default!;
     [Dependency] private readonly ActionBlockerSystem _actionBlocker = default!;

@@ -20,7 +20,7 @@ namespace Content.Client.Singularity.EntitySystems;
 /// The client-side version of <see cref="SharedSingularitySystem"/>.
 /// Primarily manages <see cref="SingularityComponent"/>s.
 /// </summary>
-public  SingularitySystem : SharedSingularitySystem
+public sealed class SingularitySystem : SharedSingularitySystem
 {
     public override void Initialize()
     {

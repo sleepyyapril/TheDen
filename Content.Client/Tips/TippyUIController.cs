@@ -25,7 +25,7 @@ using static Content.Client.Tips.TippyUI;
 
 namespace Content.Client.Tips;
 
-public  TippyUIController : UIController
+public sealed class TippyUIController : UIController
 {
     [Dependency] private readonly IConfigurationManager _cfg = default!;
     [Dependency] private readonly IResourceCache _resCache = default!;

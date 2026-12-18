@@ -33,7 +33,7 @@ namespace Content.Shared.Configurable
         public Regex Validation = new("^[a-zA-Z0-9 ]*$", RegexOptions.Compiled);
 
         [Serializable, NetSerializable]
-        public sealed partial class ConfigurationBoundUserInterfaceState : BoundUserInterfaceState
+        public sealed class ConfigurationBoundUserInterfaceState : BoundUserInterfaceState
         {
             public Dictionary<string, string?> Config { get; }
 
@@ -47,7 +47,7 @@ namespace Content.Shared.Configurable
         ///     Message data sent from client to server when the device configuration is updated.
         /// </summary>
         [Serializable, NetSerializable]
-        public sealed partial class ConfigurationUpdatedMessage : BoundUserInterfaceMessage
+        public sealed class ConfigurationUpdatedMessage : BoundUserInterfaceMessage
         {
             public Dictionary<string, string> Config { get; }
 
@@ -58,7 +58,7 @@ namespace Content.Shared.Configurable
         }
 
         [Serializable, NetSerializable]
-        public sealed partial class ValidationUpdateMessage : BoundUserInterfaceMessage
+        public sealed class ValidationUpdateMessage : BoundUserInterfaceMessage
         {
             public string ValidationString { get; }
 

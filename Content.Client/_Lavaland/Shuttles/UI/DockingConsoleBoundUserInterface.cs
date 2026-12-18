@@ -7,7 +7,7 @@ using Content.Shared._Lavaland.Shuttles;
 
 namespace Content.Client._Lavaland.Shuttles.UI;
 
-public  DockingConsoleBoundUserInterface : BoundUserInterface
+public sealed class DockingConsoleBoundUserInterface : BoundUserInterface
 {
     [ViewVariables]
     private DockingConsoleWindow? _window;

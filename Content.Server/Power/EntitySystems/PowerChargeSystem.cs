@@ -14,7 +14,7 @@ using Robust.Shared.Player;
 
 namespace Content.Server.Power.EntitySystems;
 
-public sealed partial class PowerChargeSystem : EntitySystem
+public sealed class PowerChargeSystem : EntitySystem
 {
     [Dependency] private readonly IAdminLogManager _adminLogger = default!;
     [Dependency] private readonly UserInterfaceSystem _uiSystem = default!;

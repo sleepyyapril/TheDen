@@ -30,7 +30,7 @@ using Robust.Shared.Timing;
 namespace Content.Server.Xenoarchaeology.Equipment.Systems;
 
 /// <inheritdoc/>
-public sealed partial class ArtifactCrusherSystem : SharedArtifactCrusherSystem
+public sealed class ArtifactCrusherSystem : SharedArtifactCrusherSystem
 {
     [Dependency] private readonly IGameTiming _timing = default!;
     [Dependency] private readonly IRobustRandom _random = default!;

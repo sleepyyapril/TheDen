@@ -13,7 +13,7 @@ namespace Content.Server.Anomaly.Effects;
 /// <summary>
 /// This handles <see cref="ExplosionAnomalyComponent"/>
 /// </summary>
-public sealed partial class ExplosionAnomalySystem : EntitySystem
+public sealed class ExplosionAnomalySystem : EntitySystem
 {
     [Dependency] private readonly ExplosionSystem _boom = default!;
 

@@ -12,7 +12,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Client._Goobstation.TapeRecorder.UI;
 
-public  TapeRecorderBoundUserInterface(EntityUid owner, Enum uiKey) : BoundUserInterface(owner, uiKey)
+public sealed class TapeRecorderBoundUserInterface(EntityUid owner, Enum uiKey) : BoundUserInterface(owner, uiKey)
 {
     [ViewVariables]
     private TapeRecorderWindow? _window;

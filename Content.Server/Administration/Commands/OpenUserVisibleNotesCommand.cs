@@ -15,7 +15,7 @@ using Robust.Shared.Console;
 namespace Content.Server.Administration.Commands;
 
 [AnyCommand]
-public sealed partial class OpenUserVisibleNotesCommand : IConsoleCommand
+public sealed class OpenUserVisibleNotesCommand : IConsoleCommand
 {
     [Dependency] private readonly IConfigurationManager _configuration = default!;
     [Dependency] private readonly IAdminNotesManager _notes = default!;

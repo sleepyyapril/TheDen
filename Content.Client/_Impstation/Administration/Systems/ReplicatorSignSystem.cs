@@ -9,7 +9,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Client._Impstation.Administration.Components;
 
-public  ReplicatorSignSystem : EntitySystem
+public sealed class ReplicatorSignSystem : EntitySystem
 {
     [Dependency] private readonly SpriteSystem _sprite = default!;
 

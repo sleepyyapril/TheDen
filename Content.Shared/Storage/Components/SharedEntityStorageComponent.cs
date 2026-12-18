@@ -179,7 +179,7 @@ public abstract partial class SharedEntityStorageComponent : Component
 }
 
 [Serializable, NetSerializable]
-public sealed partial class EntityStorageComponentState : ComponentState
+public sealed class EntityStorageComponentState : ComponentState
 {
     public bool Open;
 

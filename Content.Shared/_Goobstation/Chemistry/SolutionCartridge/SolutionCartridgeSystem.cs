@@ -13,7 +13,7 @@ using Robust.Shared.Network;
 
 namespace Content.Shared._Goobstation.Chemistry.SolutionCartridge;
 
-public sealed partial class SolutionCartridgeSystem : EntitySystem
+public sealed class SolutionCartridgeSystem : EntitySystem
 {
     [Dependency] private readonly SharedSolutionContainerSystem _container = default!;
     [Dependency] private readonly TagSystem _tag = default!;

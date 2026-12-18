@@ -16,7 +16,7 @@ using Robust.Shared.Player;
 
 namespace Content.Server.StationEvents.Events;
 
-public sealed partial class BluespaceArtifactRule : StationEventSystem<BluespaceArtifactRuleComponent>
+public sealed class BluespaceArtifactRule : StationEventSystem<BluespaceArtifactRuleComponent>
 {
     [Dependency] private readonly AnnouncerSystem _announcer = default!;
 

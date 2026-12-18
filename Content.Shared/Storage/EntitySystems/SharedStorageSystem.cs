@@ -1673,7 +1673,7 @@ public abstract class SharedStorageSystem : EntitySystem
     }
 
     [Serializable, NetSerializable]
-    protected sealed partial class StorageComponentState : ComponentState
+    protected sealed class StorageComponentState : ComponentState
     {
         public Dictionary<NetEntity, ItemStorageLocation> StoredItems = new();
 

@@ -34,7 +34,7 @@ namespace Content.Server.StationEvents.Events;
 /// <summary>
 /// Fries tinfoil hats and cages
 /// </summary>
-internal sealed partial class NoosphericFryRule : StationEventSystem<NoosphericFryRuleComponent>
+internal sealed class NoosphericFryRule : StationEventSystem<NoosphericFryRuleComponent>
 {
     [Dependency] private readonly SharedMapSystem _sharedMapSystem = default!;
     [Dependency] private readonly MobStateSystem _mobStateSystem = default!;

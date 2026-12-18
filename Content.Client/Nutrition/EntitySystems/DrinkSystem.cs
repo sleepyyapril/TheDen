@@ -7,6 +7,6 @@ using Content.Shared.Nutrition.EntitySystems;
 
 namespace Content.Client.Nutrition.EntitySystems;
 
-public  DrinkSystem : SharedDrinkSystem
+public sealed class DrinkSystem : SharedDrinkSystem
 {
 }

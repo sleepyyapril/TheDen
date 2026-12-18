@@ -14,7 +14,7 @@ using Robust.Shared.Configuration;
 using Robust.Shared.Player;
 
 namespace Content.Client.Fullscreen;
-public  FullscreenHook
+public sealed class FullscreenHook
 {
     [Dependency] private readonly IInputManager _inputManager = default!;
     [Dependency] private readonly IConfigurationManager _cfg = default!;

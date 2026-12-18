@@ -24,7 +24,7 @@ namespace Content.Server.PsionicsRecords.Systems;
 ///         - See cataloguers' actions in Psionics Records in the radio
 ///         - See reasons for any action with no need to ask the officer personally
 /// </summary>
-public sealed partial class PsionicsRecordsSystem : EntitySystem
+public sealed class PsionicsRecordsSystem : EntitySystem
 {
     [Dependency] private readonly GameTicker _ticker = default!;
     [Dependency] private readonly StationRecordsSystem _stationRecords = default!;

@@ -11,7 +11,7 @@ using Content.Shared.Traits.Assorted.Systems;
 
 namespace Content.Client.Traits;
 
-public  SingerSystem : SharedSingerSystem
+public sealed class SingerSystem : SharedSingerSystem
 {
     protected override SharedInstrumentComponent EnsureInstrumentComp(EntityUid uid, SingerInstrumentPrototype singer)
     {

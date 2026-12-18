@@ -14,7 +14,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Client.VoiceMask;
 
-public  VoiceMaskBoundUserInterface : BoundUserInterface
+public sealed class VoiceMaskBoundUserInterface : BoundUserInterface
 {
     [Dependency] private readonly IPrototypeManager _protomanager = default!;
 

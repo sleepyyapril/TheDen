@@ -14,7 +14,7 @@ using Content.Shared.Interaction;
 
 namespace Content.Server.Damage.Systems;
 
-public sealed partial class DamagePopupSystem : EntitySystem
+public sealed class DamagePopupSystem : EntitySystem
 {
     [Dependency] private readonly PopupSystem _popupSystem = default!;
 

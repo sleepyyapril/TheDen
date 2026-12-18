@@ -23,7 +23,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Client.Crayon.UI
 {
-    public  CrayonBoundUserInterface : BoundUserInterface
+    public sealed class CrayonBoundUserInterface : BoundUserInterface
     {
         [Dependency] private readonly IPrototypeManager _protoManager = default!;
 

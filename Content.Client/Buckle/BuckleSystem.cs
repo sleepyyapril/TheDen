@@ -26,7 +26,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Client.Buckle;
 
-internal  BuckleSystem : SharedBuckleSystem
+internal sealed class BuckleSystem : SharedBuckleSystem
 {
     [Dependency] private readonly RotationVisualizerSystem _rotationVisualizerSystem = default!;
     [Dependency] private readonly IPlayerManager _player = default!; // Floof

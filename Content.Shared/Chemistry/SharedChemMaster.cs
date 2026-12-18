@@ -17,7 +17,7 @@ namespace Content.Shared.Chemistry
     /// <summary>
     /// This class holds constants that are shared between client and server.
     /// </summary>
-    public sealed partial class SharedChemMaster
+    public sealed class SharedChemMaster
     {
         public const uint PillTypes = 20;
         public const string BufferSolutionName = "buffer";
@@ -30,7 +30,7 @@ namespace Content.Shared.Chemistry
     }
 
     [Serializable, NetSerializable]
-    public sealed partial class ChemMasterSetModeMessage : BoundUserInterfaceMessage
+    public sealed class ChemMasterSetModeMessage : BoundUserInterfaceMessage
     {
         public readonly ChemMasterMode ChemMasterMode;
 
@@ -41,7 +41,7 @@ namespace Content.Shared.Chemistry
     }
 
     [Serializable, NetSerializable]
-    public sealed partial class ChemMasterSetPillTypeMessage : BoundUserInterfaceMessage
+    public sealed class ChemMasterSetPillTypeMessage : BoundUserInterfaceMessage
     {
         public readonly uint PillType;
 
@@ -52,7 +52,7 @@ namespace Content.Shared.Chemistry
     }
 
     [Serializable, NetSerializable]
-    public sealed partial class ChemMasterReagentAmountButtonMessage : BoundUserInterfaceMessage
+    public sealed class ChemMasterReagentAmountButtonMessage : BoundUserInterfaceMessage
     {
         public readonly ReagentId ReagentId;
         public readonly int Amount;
@@ -69,7 +69,7 @@ namespace Content.Shared.Chemistry
     }
 
     [Serializable, NetSerializable]
-    public sealed partial class ChemMasterCreatePillsMessage : BoundUserInterfaceMessage
+    public sealed class ChemMasterCreatePillsMessage : BoundUserInterfaceMessage
     {
         public readonly uint Dosage;
         public readonly uint Number;
@@ -84,7 +84,7 @@ namespace Content.Shared.Chemistry
     }
 
     [Serializable, NetSerializable]
-    public sealed partial class ChemMasterOutputToBottleMessage : BoundUserInterfaceMessage
+    public sealed class ChemMasterOutputToBottleMessage : BoundUserInterfaceMessage
     {
         public readonly uint Dosage;
         public readonly string Label;
@@ -97,19 +97,19 @@ namespace Content.Shared.Chemistry
     }
 
     [Serializable, NetSerializable]
-    public sealed partial class ChemMasterSortMethodUpdated(int sortMethod) : BoundUserInterfaceMessage
+    public sealed class ChemMasterSortMethodUpdated(int sortMethod) : BoundUserInterfaceMessage
     {
         public readonly int SortMethod = sortMethod;
     }
 
     [Serializable, NetSerializable]
-    public sealed partial class ChemMasterTransferringAmountUpdated(int transferringAmount) : BoundUserInterfaceMessage
+    public sealed class ChemMasterTransferringAmountUpdated(int transferringAmount) : BoundUserInterfaceMessage
     {
         public readonly int TransferringAmount = transferringAmount;
     }
 
     [Serializable, NetSerializable]
-    public sealed partial class ChemMasterAmountsUpdated(List<int> amounts) : BoundUserInterfaceMessage
+    public sealed class ChemMasterAmountsUpdated(List<int> amounts) : BoundUserInterfaceMessage
     {
         public readonly List<int> Amounts = amounts;
     }
@@ -124,7 +124,7 @@ namespace Content.Shared.Chemistry
     /// Information about the capacity and contents of a container for display in the UI
     /// </summary>
     [Serializable, NetSerializable]
-    public sealed partial class ContainerInfo
+    public sealed class ContainerInfo
     {
         /// <summary>
         /// The container name to show to the player
@@ -157,7 +157,7 @@ namespace Content.Shared.Chemistry
     }
 
     [Serializable, NetSerializable]
-    public sealed partial class ChemMasterBoundUserInterfaceState(
+    public sealed class ChemMasterBoundUserInterfaceState(
         ChemMasterMode mode,
         ContainerInfo? containerInfo,
         IReadOnlyList<ReagentQuantity> bufferReagents,

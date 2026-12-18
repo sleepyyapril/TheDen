@@ -13,7 +13,7 @@ using Robust.Shared.Console;
 namespace Content.Server.Afk
 {
     [AdminCommand(AdminFlags.Admin)]
-    public sealed partial class IsAfkCommand : IConsoleCommand
+    public sealed class IsAfkCommand : IConsoleCommand
     {
         [Dependency] private readonly IPlayerManager _players = default!;
 

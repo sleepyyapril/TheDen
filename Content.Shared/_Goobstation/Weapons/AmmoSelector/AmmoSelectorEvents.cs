@@ -9,7 +9,7 @@ using Robust.Shared.Serialization;
 namespace Content.Shared._Goobstation.Weapons.AmmoSelector;
 
 [Serializable, NetSerializable]
-public sealed partial class AmmoSelectedMessage(ProtoId<SelectableAmmoPrototype> protoId) : BoundUserInterfaceMessage
+public sealed class AmmoSelectedMessage(ProtoId<SelectableAmmoPrototype> protoId) : BoundUserInterfaceMessage
 {
     public ProtoId<SelectableAmmoPrototype> ProtoId { get; } = protoId;
 }

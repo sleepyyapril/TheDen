@@ -24,7 +24,7 @@ namespace Content.Client.Lamiae;
 /// This will be overcommented because I know you haven't seen code like this before and you might want to copy it.
 /// This is an expansion on some techniques I discovered in (https://github.com/Elijahrane/Delta-v/blob/49d76c437740eab79fc622ab50d628b926e6ddcb/Content.Client/_DV/Arcade/S3D/Renderer/S3DRenderer.cs)
 /// </summary>
-public  SnakeOverlay : Overlay
+public sealed class SnakeOverlay : Overlay
 {
     private readonly IResourceCache _resourceCache;
     private readonly IEntityManager _entManager;

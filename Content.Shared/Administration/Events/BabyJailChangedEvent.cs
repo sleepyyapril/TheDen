@@ -13,7 +13,7 @@ using Robust.Shared.Serialization;
 namespace Content.Shared.Administration.Events;
 
 [Serializable, NetSerializable]
-public sealed partial class BabyJailStatus
+public sealed class BabyJailStatus
 {
     public bool Enabled;
     public bool ShowReason;
@@ -22,7 +22,7 @@ public sealed partial class BabyJailStatus
 }
 
 [Serializable, NetSerializable]
-public sealed partial class BabyJailChangedEvent(BabyJailStatus status) : EntityEventArgs
+public sealed class BabyJailChangedEvent(BabyJailStatus status) : EntityEventArgs
 {
     public BabyJailStatus Status = status;
 }

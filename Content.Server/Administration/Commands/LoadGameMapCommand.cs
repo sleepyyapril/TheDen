@@ -20,7 +20,7 @@ using Robust.Shared.Prototypes;
 namespace Content.Server.Administration.Commands
 {
     [AdminCommand(AdminFlags.Round | AdminFlags.Spawn)]
-    public sealed partial class LoadGameMapCommand : IConsoleCommand
+    public sealed class LoadGameMapCommand : IConsoleCommand
     {
         public string Command => "loadgamemap";
 
@@ -89,7 +89,7 @@ namespace Content.Server.Administration.Commands
     }
 
     [AdminCommand(AdminFlags.Round | AdminFlags.Spawn)]
-    public sealed partial class ListGameMaps : IConsoleCommand
+    public sealed class ListGameMaps : IConsoleCommand
     {
         public string Command => "listgamemaps";
 

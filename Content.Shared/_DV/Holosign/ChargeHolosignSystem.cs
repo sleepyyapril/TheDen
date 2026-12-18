@@ -26,7 +26,7 @@ using Robust.Shared.Serialization;
 
 namespace Content.Shared._DV.Holosign;
 
-public sealed partial class ChargeHolosignSystem : EntitySystem
+public sealed class ChargeHolosignSystem : EntitySystem
 {
     [Dependency] private readonly EntityLookupSystem _lookup = default!;
     [Dependency] private readonly SharedChargesSystem _charges = default!;

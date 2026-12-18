@@ -4,7 +4,7 @@ using Robust.Client.GameObjects;
 
 namespace Content.Client.Sprite;
 
-public  ScaleVisualsSystem : SharedScaleVisualsSystem
+public sealed class ScaleVisualsSystem : SharedScaleVisualsSystem
 {
     [Dependency] private readonly SpriteSystem _sprite = default!;
 

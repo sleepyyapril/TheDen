@@ -14,7 +14,7 @@ using Content.Shared.StatusIcon.Components;
 
 namespace Content.Client.Overlays;
 
-public  ShowThirstIconsSystem : EquipmentHudSystem<ShowThirstIconsComponent>
+public sealed class ShowThirstIconsSystem : EquipmentHudSystem<ShowThirstIconsComponent>
 {
     [Dependency] private readonly ThirstSystem _thirst = default!;
 

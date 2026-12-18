@@ -17,7 +17,7 @@ public enum DockingConsoleUiKey : byte
 }
 
 [Serializable, NetSerializable]
-public sealed partial class DockingConsoleState(FTLState ftlState, StartEndTime ftlTime, List<DockingDestination> destinations) : BoundUserInterfaceState
+public sealed class DockingConsoleState(FTLState ftlState, StartEndTime ftlTime, List<DockingDestination> destinations) : BoundUserInterfaceState
 {
     public FTLState FTLState = ftlState;
     public StartEndTime FTLTime = ftlTime;
@@ -25,10 +25,10 @@ public sealed partial class DockingConsoleState(FTLState ftlState, StartEndTime 
 }
 
 [Serializable, NetSerializable]
-public sealed partial class DockingConsoleFTLMessage(int index) : BoundUserInterfaceMessage
+public sealed class DockingConsoleFTLMessage(int index) : BoundUserInterfaceMessage
 {
     public int Index = index;
 }
 
 [Serializable, NetSerializable]
-public sealed partial class DockingConsoleShuttleCheckMessage : BoundUserInterfaceMessage;
+public sealed class DockingConsoleShuttleCheckMessage : BoundUserInterfaceMessage;

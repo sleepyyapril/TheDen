@@ -7,4 +7,4 @@ using Content.Shared.WhiteDream.BloodCult.Constructs.PhaseShift;
 
 namespace Content.Client.WhiteDream.BloodCult.PhaseShift;
 
-public  PhaseShiftSystem : SharedPhaseShiftSystem;
+public sealed class PhaseShiftSystem : SharedPhaseShiftSystem;

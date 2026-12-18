@@ -14,7 +14,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Client.Anomaly;
 
-public  AnomalySystem : SharedAnomalySystem
+public sealed class AnomalySystem : SharedAnomalySystem
 {
     [Dependency] private readonly IGameTiming _timing = default!;
     [Dependency] private readonly FloatingVisualizerSystem _floating = default!;

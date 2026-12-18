@@ -19,7 +19,7 @@ using JetBrains.Annotations;
 namespace Content.Server.DeviceNetwork.Systems
 {
     [UsedImplicitly]
-    public sealed partial class WiredNetworkSystem : EntitySystem
+    public sealed class WiredNetworkSystem : EntitySystem
     {
         public override void Initialize()
         {

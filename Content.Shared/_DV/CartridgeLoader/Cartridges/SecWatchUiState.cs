@@ -16,7 +16,7 @@ namespace Content.Shared.CartridgeLoader.Cartridges;
 /// Show a list of wanted and suspected people from criminal records.
 /// </summary>
 [Serializable, NetSerializable]
-public sealed partial class SecWatchUiState : BoundUserInterfaceState
+public sealed class SecWatchUiState : BoundUserInterfaceState
 {
     public readonly List<SecWatchEntry> Entries;
 

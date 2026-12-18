@@ -29,7 +29,7 @@ public enum GatewayUiKey : byte
 }
 
 [Serializable, NetSerializable]
-public sealed partial class GatewayBoundUserInterfaceState : BoundUserInterfaceState
+public sealed class GatewayBoundUserInterfaceState : BoundUserInterfaceState
 {
     /// <summary>
     /// List of enabled destinations and information about them.
@@ -89,7 +89,7 @@ public partial record struct GatewayDestinationData
 }
 
 [Serializable, NetSerializable]
-public sealed partial class GatewayOpenPortalMessage : BoundUserInterfaceMessage
+public sealed class GatewayOpenPortalMessage : BoundUserInterfaceMessage
 {
     public NetEntity Destination;
 

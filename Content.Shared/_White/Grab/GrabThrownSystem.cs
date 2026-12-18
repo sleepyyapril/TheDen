@@ -19,7 +19,7 @@ using Robust.Shared.Physics.Components;
 
 namespace Content.Shared._White.Grab;
 
-public sealed partial class GrabThrownSystem : EntitySystem
+public sealed class GrabThrownSystem : EntitySystem
 {
     [Dependency] private readonly DamageableSystem _damageable = default!;
     [Dependency] private readonly SharedColorFlashEffectSystem _color = default!;

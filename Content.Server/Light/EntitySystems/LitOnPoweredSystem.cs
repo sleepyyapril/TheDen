@@ -13,7 +13,7 @@ using Content.Shared.Power;
 
 namespace Content.Server.Light.EntitySystems
 {
-    public sealed partial class LitOnPoweredSystem : EntitySystem
+    public sealed class LitOnPoweredSystem : EntitySystem
     {
         [Dependency] private readonly SharedPointLightSystem _lights = default!;
 

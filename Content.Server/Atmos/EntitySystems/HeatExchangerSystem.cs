@@ -25,7 +25,7 @@ using Robust.Shared.Configuration;
 
 namespace Content.Server.Atmos.EntitySystems;
 
-public sealed partial class HeatExchangerSystem : EntitySystem
+public sealed class HeatExchangerSystem : EntitySystem
 {
     [Dependency] private readonly AtmosphereSystem _atmosphereSystem = default!;
     [Dependency] private readonly IConfigurationManager _cfg = default!;

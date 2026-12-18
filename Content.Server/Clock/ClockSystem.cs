@@ -10,7 +10,7 @@ using Robust.Shared.Random;
 
 namespace Content.Server.Clock;
 
-public sealed partial class ClockSystem : SharedClockSystem
+public sealed class ClockSystem : SharedClockSystem
 {
     [Dependency] private readonly PvsOverrideSystem _pvsOverride = default!;
     [Dependency] private readonly IRobustRandom _robustRandom = default!;

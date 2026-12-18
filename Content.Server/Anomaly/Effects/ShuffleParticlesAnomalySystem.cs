@@ -9,7 +9,7 @@ using Robust.Shared.Physics.Events;
 using Robust.Shared.Random;
 
 namespace Content.Server.Anomaly.Effects;
-public sealed partial class ShuffleParticlesAnomalySystem : EntitySystem
+public sealed class ShuffleParticlesAnomalySystem : EntitySystem
 {
     [Dependency] private readonly AnomalySystem _anomaly = default!;
     [Dependency] private readonly IRobustRandom _random = default!;

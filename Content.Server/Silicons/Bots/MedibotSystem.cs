@@ -26,7 +26,7 @@ using Content.Shared.Silicons.Bots;
 
 namespace Content.Server.Silicons.Bots;
 
-public sealed partial class MedibotSystem : SharedMedibotSystem
+public sealed class MedibotSystem : SharedMedibotSystem
 {
     [Dependency] private readonly ChatSystem _chat = default!;
     [Dependency] private readonly InteractionSystem _interaction = default!;

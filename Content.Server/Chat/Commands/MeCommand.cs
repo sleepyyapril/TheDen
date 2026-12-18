@@ -26,7 +26,7 @@ using Robust.Shared.Enums;
 
 namespace Content.Server.Chat.Commands
 {
-    internal sealed partial class MeUtilities
+    internal sealed class MeUtilities
     {
         public static void RunMe(IConsoleShell shell, string[] args, bool separate = false)
         {
@@ -69,7 +69,7 @@ namespace Content.Server.Chat.Commands
     }
 
     [AnyCommand]
-    internal sealed partial class MeCommand : IConsoleCommand
+    internal sealed class MeCommand : IConsoleCommand
     {
         public string Command => "me";
         public string Description => "Perform an action.";
@@ -79,7 +79,7 @@ namespace Content.Server.Chat.Commands
     }
 
     [AnyCommand]
-    internal sealed partial class MeDetailedCommand : IConsoleCommand
+    internal sealed class MeDetailedCommand : IConsoleCommand
     {
         public string Command => "medetailed";
         public string Description => "Perform an action. If separate is true, your emote will display as (Name) Message instead of Name Message.";

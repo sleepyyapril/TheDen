@@ -18,7 +18,7 @@ namespace Content.Server.Temperature.Systems;
 /// <summary>
 /// Handles <see cref="EntityHeaterComponent"/> updating and events.
 /// </summary>
-public sealed partial class EntityHeaterSystem : EntitySystem
+public sealed class EntityHeaterSystem : EntitySystem
 {
     [Dependency] private readonly SharedAppearanceSystem _appearance = default!;
     [Dependency] private readonly SharedPopupSystem _popup = default!;

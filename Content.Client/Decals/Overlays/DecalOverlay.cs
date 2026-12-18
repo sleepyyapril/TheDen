@@ -26,7 +26,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Client.Decals.Overlays
 {
-    public  DecalOverlay : GridOverlay
+    public sealed class DecalOverlay : GridOverlay
     {
         private readonly SpriteSystem _sprites;
         private readonly IEntityManager _entManager;

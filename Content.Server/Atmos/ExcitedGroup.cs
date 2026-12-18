@@ -10,7 +10,7 @@
 
 namespace Content.Server.Atmos
 {
-    public sealed partial class ExcitedGroup
+    public sealed class ExcitedGroup
     {
         [ViewVariables] public bool Disposed = false;
 

@@ -47,14 +47,14 @@ public abstract class UnequippedEventBase : EntityEventArgs
     }
 }
 
-public sealed partial class DidUnequipEvent : UnequippedEventBase
+public sealed class DidUnequipEvent : UnequippedEventBase
 {
     public DidUnequipEvent(EntityUid equipee, EntityUid equipment, SlotDefinition slotDefinition) : base(equipee, equipment, slotDefinition)
     {
     }
 }
 
-public sealed partial class GotUnequippedEvent : UnequippedEventBase
+public sealed class GotUnequippedEvent : UnequippedEventBase
 {
     public GotUnequippedEvent(EntityUid equipee, EntityUid equipment, SlotDefinition slotDefinition) : base(equipee, equipment, slotDefinition)
     {

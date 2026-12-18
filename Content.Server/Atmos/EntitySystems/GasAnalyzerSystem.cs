@@ -40,7 +40,7 @@ using static Content.Shared.Atmos.Components.GasAnalyzerComponent;
 namespace Content.Server.Atmos.EntitySystems
 {
     [UsedImplicitly]
-    public sealed partial class GasAnalyzerSystem : EntitySystem
+    public sealed class GasAnalyzerSystem : EntitySystem
     {
         [Dependency] private readonly PopupSystem _popup = default!;
         [Dependency] private readonly AtmosphereSystem _atmo = default!;
@@ -311,7 +311,7 @@ namespace Content.Server.Atmos.EntitySystems
 /// should subscribe to this and return the GasMixtures as desired. A device that is flippable should subscribe
 /// to this event to report if it is flipped or not. See GasFilterSystem or GasMixerSystem for an example.
 /// </summary>
-public sealed partial class GasAnalyzerScanEvent : EntityEventArgs
+public sealed class GasAnalyzerScanEvent : EntityEventArgs
 {
     /// <summary>
     /// The string is for the name (ex "pipe", "inlet", "filter"), GasMixture for the corresponding gas mix. Add all mixes that should be reported when scanned.

@@ -10,7 +10,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Goobstation.UIKit.UserInterface.Controls;
 
-public  CustomRingBufferList<T> : IList<T>
+public sealed class CustomRingBufferList<T> : IList<T>
 {
     private T[] _items;
     private int _read;

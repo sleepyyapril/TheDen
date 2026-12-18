@@ -8,7 +8,7 @@ using Content.Shared.Chemistry.EntitySystems;
 namespace Content.Client.Chemistry.EntitySystems;
 
 /// <inheritdoc/>
-public  SolutionContainerMixerSystem : SharedSolutionContainerMixerSystem
+public sealed class SolutionContainerMixerSystem : SharedSolutionContainerMixerSystem
 {
 
 }

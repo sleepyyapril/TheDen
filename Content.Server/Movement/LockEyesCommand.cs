@@ -11,7 +11,7 @@ using Robust.Shared.Console;
 namespace Content.Server.Movement;
 
 [AdminCommand(AdminFlags.Fun)]
-public sealed partial class LockEyesCommand : IConsoleCommand
+public sealed class LockEyesCommand : IConsoleCommand
 {
     public string Command => $"lockeyes";
     public string Description => Loc.GetString("lockeyes-command-description");

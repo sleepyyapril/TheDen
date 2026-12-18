@@ -19,7 +19,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Client.Stealth;
 
-public  StealthSystem : SharedStealthSystem
+public sealed class StealthSystem : SharedStealthSystem
 {
     [Dependency] private readonly IPrototypeManager _protoMan = default!;
 

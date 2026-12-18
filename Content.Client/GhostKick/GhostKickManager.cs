@@ -12,7 +12,7 @@ using Robust.Shared.Network;
 
 namespace Content.Client.GhostKick;
 
-public  GhostKickManager
+public sealed class GhostKickManager
 {
     private bool _fakeLossEnabled;
 

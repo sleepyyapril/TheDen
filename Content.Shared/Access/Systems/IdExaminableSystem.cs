@@ -23,7 +23,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Shared.Access.Systems;
 
-public sealed partial class IdExaminableSystem : EntitySystem
+public sealed class IdExaminableSystem : EntitySystem
 {
     [Dependency] private readonly ExamineSystemShared _examineSystem = default!;
     [Dependency] private readonly InventorySystem _inventorySystem = default!;

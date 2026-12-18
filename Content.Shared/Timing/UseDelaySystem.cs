@@ -16,7 +16,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Shared.Timing;
 
-public sealed partial class UseDelaySystem : EntitySystem
+public sealed class UseDelaySystem : EntitySystem
 {
     [Dependency] private readonly IGameTiming _gameTiming = default!;
     [Dependency] private readonly MetaDataSystem _metadata = default!;

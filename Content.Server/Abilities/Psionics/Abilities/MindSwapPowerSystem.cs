@@ -30,7 +30,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Server.Abilities.Psionics
 {
-    public sealed partial class MindSwapPowerSystem : EntitySystem
+    public sealed class MindSwapPowerSystem : EntitySystem
     {
         [Dependency] private readonly SharedActionsSystem _actions = default!;
         [Dependency] private readonly MobStateSystem _mobStateSystem = default!;

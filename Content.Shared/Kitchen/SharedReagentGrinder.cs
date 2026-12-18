@@ -12,7 +12,7 @@ using Robust.Shared.Serialization;
 
 namespace Content.Shared.Kitchen
 {
-    public sealed partial class SharedReagentGrinder
+    public sealed class SharedReagentGrinder
     {
         public static string BeakerSlotId = "beakerSlot";
 
@@ -20,13 +20,13 @@ namespace Content.Shared.Kitchen
     }
 
     [Serializable, NetSerializable]
-    public sealed partial class ReagentGrinderToggleAutoModeMessage : BoundUserInterfaceMessage
+    public sealed class ReagentGrinderToggleAutoModeMessage : BoundUserInterfaceMessage
     {
         public ReagentGrinderToggleAutoModeMessage() { }
     }
 
     [Serializable, NetSerializable]
-    public sealed partial class ReagentGrinderStartMessage : BoundUserInterfaceMessage
+    public sealed class ReagentGrinderStartMessage : BoundUserInterfaceMessage
     {
         public readonly GrinderProgram Program;
         public ReagentGrinderStartMessage(GrinderProgram program)
@@ -36,7 +36,7 @@ namespace Content.Shared.Kitchen
     }
 
     [Serializable, NetSerializable]
-    public sealed partial class ReagentGrinderEjectChamberAllMessage : BoundUserInterfaceMessage
+    public sealed class ReagentGrinderEjectChamberAllMessage : BoundUserInterfaceMessage
     {
         public ReagentGrinderEjectChamberAllMessage()
         {
@@ -44,7 +44,7 @@ namespace Content.Shared.Kitchen
     }
 
     [Serializable, NetSerializable]
-    public sealed partial class ReagentGrinderEjectChamberContentMessage : BoundUserInterfaceMessage
+    public sealed class ReagentGrinderEjectChamberContentMessage : BoundUserInterfaceMessage
     {
         public NetEntity EntityId;
         public ReagentGrinderEjectChamberContentMessage(NetEntity entityId)
@@ -54,7 +54,7 @@ namespace Content.Shared.Kitchen
     }
 
     [Serializable, NetSerializable]
-    public sealed partial class ReagentGrinderWorkStartedMessage : BoundUserInterfaceMessage
+    public sealed class ReagentGrinderWorkStartedMessage : BoundUserInterfaceMessage
     {
         public GrinderProgram GrinderProgram;
         public ReagentGrinderWorkStartedMessage(GrinderProgram grinderProgram)
@@ -64,7 +64,7 @@ namespace Content.Shared.Kitchen
     }
 
     [Serializable, NetSerializable]
-    public sealed partial class ReagentGrinderWorkCompleteMessage : BoundUserInterfaceMessage
+    public sealed class ReagentGrinderWorkCompleteMessage : BoundUserInterfaceMessage
     {
         public ReagentGrinderWorkCompleteMessage()
         {
@@ -98,7 +98,7 @@ namespace Content.Shared.Kitchen
     }
 
     [NetSerializable, Serializable]
-    public sealed partial class ReagentGrinderInterfaceState : BoundUserInterfaceState
+    public sealed class ReagentGrinderInterfaceState : BoundUserInterfaceState
     {
         public bool IsBusy;
         public bool HasBeakerIn;

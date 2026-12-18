@@ -9,6 +9,6 @@ using Content.Shared.Access.Systems;
 
 namespace Content.Client.Access;
 
-public  AccessSystem : SharedAccessSystem
+public sealed class AccessSystem : SharedAccessSystem
 {
 }

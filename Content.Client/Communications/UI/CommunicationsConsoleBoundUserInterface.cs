@@ -27,7 +27,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Client.Communications.UI
 {
-    public  CommunicationsConsoleBoundUserInterface : BoundUserInterface
+    public sealed class CommunicationsConsoleBoundUserInterface : BoundUserInterface
     {
         [Dependency] private readonly IConfigurationManager _cfg = default!;
 

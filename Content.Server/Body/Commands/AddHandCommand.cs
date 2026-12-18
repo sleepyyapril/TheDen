@@ -36,7 +36,7 @@ using Robust.Shared.Random;
 namespace Content.Server.Body.Commands
 {
     [AdminCommand(AdminFlags.Fun)]
-    sealed partial class AddHandCommand : IConsoleCommand
+    sealed class AddHandCommand : IConsoleCommand
     {
         [Dependency] private readonly IEntityManager _entManager = default!;
         [Dependency] private readonly IPrototypeManager _protoManager = default!;

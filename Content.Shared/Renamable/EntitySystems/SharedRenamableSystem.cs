@@ -69,7 +69,7 @@ public partial class SharedRenamableSystem : EntitySystem
 }
 
 [Serializable, NetSerializable]
-public sealed partial class RenamableBuiMessage(string name) : BoundUserInterfaceMessage
+public sealed class RenamableBuiMessage(string name) : BoundUserInterfaceMessage
 {
     public string Name = name;
 }

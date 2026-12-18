@@ -85,7 +85,7 @@ namespace Content.Client.Kitchen.UI
             }
         }
 
-        public  MicrowaveCookTimeButton : Button
+        public sealed class MicrowaveCookTimeButton : Button
         {
             public uint CookTime;
         }

@@ -11,7 +11,7 @@ using Content.Shared.Item;
 
 namespace Content.Server.Item;
 
-public sealed partial class MultiHandedItemSystem : SharedMultiHandedItemSystem
+public sealed class MultiHandedItemSystem : SharedMultiHandedItemSystem
 {
     [Dependency] private readonly VirtualItemSystem _virtualItem = default!;
 

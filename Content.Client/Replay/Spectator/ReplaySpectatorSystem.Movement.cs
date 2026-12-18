@@ -109,7 +109,7 @@ public sealed partial class ReplaySpectatorSystem
         _transform.SetWorldPositionRotation(player, pos + delta, delta.ToWorldAngle(), xform);
     }
 
-    private  MoverHandler : InputCmdHandler
+    private sealed class MoverHandler : InputCmdHandler
     {
         private readonly ReplaySpectatorSystem _sys;
         private readonly DirectionFlag _dir;

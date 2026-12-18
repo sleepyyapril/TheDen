@@ -13,7 +13,7 @@ using Robust.Shared.Maths;
 
 namespace Content.Server._Funkystation.Atmos.Systems;
 
-public sealed partial class HFRSidePartSystem : EntitySystem
+public sealed class HFRSidePartSystem : EntitySystem
 {
     [Dependency] private readonly SharedMapSystem _mapSystem = default!;
     [Dependency] private readonly SharedTransformSystem _transformSystem = default!;

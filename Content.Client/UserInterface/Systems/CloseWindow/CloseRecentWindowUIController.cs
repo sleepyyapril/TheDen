@@ -15,7 +15,7 @@ using Robust.Shared.Input.Binding;
 
 namespace Content.Client.UserInterface.Systems.Info;
 
-public  CloseRecentWindowUIController : UIController
+public sealed class CloseRecentWindowUIController : UIController
 {
     [Dependency] private readonly IInputManager _inputManager = default!;
     [Dependency] private readonly IUserInterfaceManager _uiManager = default!;

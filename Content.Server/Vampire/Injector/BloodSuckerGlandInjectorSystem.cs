@@ -8,7 +8,7 @@ using Content.Shared.Interaction;
 
 namespace Content.Server.Vampiric
 {
-    public sealed partial class BloodSuckerGlandInjectorSystem : EntitySystem
+    public sealed class BloodSuckerGlandInjectorSystem : EntitySystem
     {
         [Dependency] private readonly PopupSystem _popupSystem = default!;
         public override void Initialize()

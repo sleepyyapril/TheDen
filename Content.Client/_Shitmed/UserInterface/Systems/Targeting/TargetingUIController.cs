@@ -14,7 +14,7 @@ using Robust.Client.Player;
 
 namespace Content.Client._Shitmed.UserInterface.Systems.Targeting;
 
-public  TargetingUIController : UIController, IOnStateEntered<GameplayState>, IOnSystemChanged<TargetingSystem>
+public sealed class TargetingUIController : UIController, IOnStateEntered<GameplayState>, IOnSystemChanged<TargetingSystem>
 {
     [Dependency] private readonly IEntityManager _entManager = default!;
     [Dependency] private readonly IEntityNetworkManager _net = default!;

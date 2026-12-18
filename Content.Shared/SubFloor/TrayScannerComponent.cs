@@ -32,7 +32,7 @@ public sealed partial class TrayScannerComponent : Component
 }
 
 [Serializable, NetSerializable]
-public sealed partial class TrayScannerState : ComponentState
+public sealed class TrayScannerState : ComponentState
 {
     public bool Enabled;
     public float Range;

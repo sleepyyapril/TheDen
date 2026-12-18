@@ -20,7 +20,7 @@ using Content.Server.Announcements.Systems;
 namespace Content.Server.StationEvents.Events;
 
 [UsedImplicitly]
-public sealed partial class FalseAlarmRule : StationEventSystem<FalseAlarmRuleComponent>
+public sealed class FalseAlarmRule : StationEventSystem<FalseAlarmRuleComponent>
 {
     [Dependency] private readonly EventManagerSystem _event = default!;
     [Dependency] private readonly AnnouncerSystem _announcer = default!;

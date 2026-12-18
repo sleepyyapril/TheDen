@@ -11,7 +11,7 @@ namespace Content.Shared.Announcements.Events;
 
 
 [Serializable, NetSerializable]
-public sealed partial class AnnouncementSendEvent : EntityEventArgs
+public sealed class AnnouncementSendEvent : EntityEventArgs
 {
     public string AnnouncerId { get; }
     public string AnnouncementId { get; }

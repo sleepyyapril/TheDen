@@ -14,7 +14,7 @@ using Content.Shared.Atmos.Reactions;
 
 namespace Content.Server._Funkystation.Atmos.Systems
 {
-    public sealed partial class SharedBluespaceGasSystem : EntitySystem
+    public sealed class SharedBluespaceGasSystem : EntitySystem
     {
         [Dependency] private readonly IConfigurationManager _cfg = default!;
         [Dependency] protected readonly SharedDeviceLinkSystem DeviceLink = default!;

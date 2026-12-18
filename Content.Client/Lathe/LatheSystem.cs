@@ -19,7 +19,7 @@ using Content.Shared.Research.Prototypes;
 
 namespace Content.Client.Lathe;
 
-public  LatheSystem : SharedLatheSystem
+public sealed class LatheSystem : SharedLatheSystem
 {
     [Dependency] private readonly SharedAppearanceSystem _appearance = default!;
 

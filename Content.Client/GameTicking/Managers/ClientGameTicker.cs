@@ -51,7 +51,7 @@ using Robust.Client.UserInterface;
 namespace Content.Client.GameTicking.Managers
 {
     [UsedImplicitly]
-    public  ClientGameTicker : SharedGameTicker
+    public sealed class ClientGameTicker : SharedGameTicker
     {
         [Dependency] private readonly IStateManager _stateManager = default!;
         [Dependency] private readonly IEntityManager _entityManager = default!;

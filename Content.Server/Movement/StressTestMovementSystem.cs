@@ -16,7 +16,7 @@ using Content.Server.Movement.Components;
 
 namespace Content.Server.Movement;
 
-public sealed partial class StressTestMovementSystem : EntitySystem
+public sealed class StressTestMovementSystem : EntitySystem
 {
     [Dependency] private readonly SharedTransformSystem _transform = default!;
 

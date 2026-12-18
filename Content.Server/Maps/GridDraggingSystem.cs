@@ -17,7 +17,7 @@ using Robust.Shared.Player;
 namespace Content.Server.Maps;
 
 /// <inheritdoc />
-public sealed partial class GridDraggingSystem : SharedGridDraggingSystem
+public sealed class GridDraggingSystem : SharedGridDraggingSystem
 {
     [Dependency] private readonly IConGroupController _admin = default!;
     [Dependency] private readonly SharedPhysicsSystem _physics = default!;

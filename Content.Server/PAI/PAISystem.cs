@@ -37,7 +37,7 @@ using System.Text;
 
 namespace Content.Server.PAI;
 
-public sealed partial class PAISystem : SharedPAISystem
+public sealed class PAISystem : SharedPAISystem
 {
     [Dependency] private readonly InstrumentSystem _instrumentSystem = default!;
     [Dependency] private readonly IRobustRandom _random = default!;

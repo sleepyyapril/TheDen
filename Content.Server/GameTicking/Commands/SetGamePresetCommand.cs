@@ -21,7 +21,7 @@ using Robust.Shared.Prototypes;
 namespace Content.Server.GameTicking.Commands
 {
     [AdminCommand(AdminFlags.Round)]
-    public sealed partial class SetGamePresetCommand : IConsoleCommand
+    public sealed class SetGamePresetCommand : IConsoleCommand
     {
         [Dependency] private readonly IEntityManager _entity = default!;
         [Dependency] private readonly IPrototypeManager _prototype = default!;

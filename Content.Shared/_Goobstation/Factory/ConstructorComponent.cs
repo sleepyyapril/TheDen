@@ -34,7 +34,7 @@ public enum ConstructorUiKey : byte
 }
 
 [Serializable, NetSerializable]
-public sealed partial class ConstructorSetProtoMessage(ProtoId<ConstructionPrototype>? id) : BoundUserInterfaceMessage
+public sealed class ConstructorSetProtoMessage(ProtoId<ConstructionPrototype>? id) : BoundUserInterfaceMessage
 {
     public ProtoId<ConstructionPrototype>? Id = id;
 }

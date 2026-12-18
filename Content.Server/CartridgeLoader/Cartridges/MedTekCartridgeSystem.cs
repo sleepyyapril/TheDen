@@ -8,7 +8,7 @@ using Content.Shared.CartridgeLoader;
 
 namespace Content.Server.CartridgeLoader.Cartridges;
 
-public sealed partial class MedTekCartridgeSystem : EntitySystem
+public sealed class MedTekCartridgeSystem : EntitySystem
 {
     [Dependency] private readonly CartridgeLoaderSystem _cartridgeLoaderSystem = default!;
 

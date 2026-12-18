@@ -71,7 +71,7 @@ public partial struct EntitySpawnEntry
 
 public static class EntitySpawnCollection
 {
-    public sealed partial class OrGroup
+    public sealed class OrGroup
     {
         public List<EntitySpawnEntry> Entries { get; set; } = new();
         public float CumulativeProbability { get; set; } = 0f;

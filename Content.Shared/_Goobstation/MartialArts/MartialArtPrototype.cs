@@ -10,7 +10,7 @@ using Robust.Shared.Prototypes;
 namespace Content.Shared._Goobstation.MartialArts;
 
 [Prototype("martialArt")]
-public sealed partial class MartialArtPrototype : IPrototype
+public sealed class MartialArtPrototype : IPrototype
 {
     [IdDataField]
     public string ID { get; private set; } = default!;

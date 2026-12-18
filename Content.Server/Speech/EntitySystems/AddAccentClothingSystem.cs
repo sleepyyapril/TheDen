@@ -19,7 +19,7 @@ using Content.Shared.Verbs; // Frontier
 
 namespace Content.Server.Speech.EntitySystems;
 
-public sealed partial class AddAccentClothingSystem : EntitySystem
+public sealed class AddAccentClothingSystem : EntitySystem
 {
     [Dependency] private readonly IComponentFactory _componentFactory = default!;
 

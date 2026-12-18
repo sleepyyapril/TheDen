@@ -11,7 +11,7 @@ using Robust.Shared.Maths;
 
 namespace Content.Client.UserInterface.Controls;
 
-public  HSpacer : Control
+public sealed class HSpacer : Control
 {
     public float Spacing { get => MinHeight; set => MinHeight = value; }
     public HSpacer()

@@ -16,7 +16,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Client.Info
 {
-    public  DevInfoBanner : BoxContainer
+    public sealed class DevInfoBanner : BoxContainer
     {
         public DevInfoBanner() {
             var buttons = new BoxContainer

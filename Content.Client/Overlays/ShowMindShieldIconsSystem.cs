@@ -12,7 +12,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Client.Overlays;
 
-public  ShowMindShieldIconsSystem : EquipmentHudSystem<ShowMindShieldIconsComponent>
+public sealed class ShowMindShieldIconsSystem : EquipmentHudSystem<ShowMindShieldIconsComponent>
 {
     [Dependency] private readonly IPrototypeManager _prototype = default!;
 

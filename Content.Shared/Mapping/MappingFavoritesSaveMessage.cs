@@ -12,7 +12,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Shared.Mapping;
 
-public sealed partial class MappingFavoritesSaveMessage : NetMessage
+public sealed class MappingFavoritesSaveMessage : NetMessage
 {
     public override MsgGroups MsgGroup => MsgGroups.Command;
     public override NetDeliveryMethod DeliveryMethod => NetDeliveryMethod.ReliableUnordered;

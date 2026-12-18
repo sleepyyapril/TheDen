@@ -11,7 +11,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Shared.Botany.PlantAnalyzer;
 
-public sealed partial class PlantAnalyzerLocalizationHelper
+public sealed class PlantAnalyzerLocalizationHelper
 {
     public static string GasesToLocalizedStrings(List<Gas> gases, IPrototypeManager protMan)
     {

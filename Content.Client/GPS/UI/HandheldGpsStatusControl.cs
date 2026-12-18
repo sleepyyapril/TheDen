@@ -16,7 +16,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Client.GPS.UI;
 
-public  HandheldGpsStatusControl : Control
+public sealed class HandheldGpsStatusControl : Control
 {
     private readonly Entity<HandheldGPSComponent> _parent;
     private readonly RichTextLabel _label;

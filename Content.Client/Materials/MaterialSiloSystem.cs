@@ -7,4 +7,4 @@ using Content.Shared.Materials;
 
 namespace Content.Client.Materials;
 
-public  MaterialSiloSystem : SharedMaterialSiloSystem;
+public sealed class MaterialSiloSystem : SharedMaterialSiloSystem;

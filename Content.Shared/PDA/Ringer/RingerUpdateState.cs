@@ -10,7 +10,7 @@ using Robust.Shared.Serialization;
 namespace Content.Shared.PDA.Ringer
 {
     [Serializable, NetSerializable]
-    public sealed partial class RingerUpdateState : BoundUserInterfaceState
+    public sealed class RingerUpdateState : BoundUserInterfaceState
     {
         public bool IsPlaying;
         public Note[] Ringtone;

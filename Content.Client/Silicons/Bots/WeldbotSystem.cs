@@ -6,5 +6,5 @@ using Content.Shared.Silicons.Bots;
 
 namespace Content.Client.Silicons.Bots;
 
-public  WeldbotSystem : SharedWeldbotSystem
+public sealed class WeldbotSystem : SharedWeldbotSystem
 { }

@@ -17,7 +17,7 @@ using Robust.Shared.Player;
 
 namespace Content.Client.SubFloor;
 
-public  SubFloorHideSystem : SharedSubFloorHideSystem
+public sealed class SubFloorHideSystem : SharedSubFloorHideSystem
 {
     [Dependency] private readonly SharedAppearanceSystem _appearance = default!;
     [Dependency] private readonly IUserInterfaceManager _ui = default!;

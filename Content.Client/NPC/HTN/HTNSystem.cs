@@ -10,7 +10,7 @@ using Robust.Client.ResourceManagement;
 
 namespace Content.Client.NPC.HTN;
 
-public  HTNSystem : EntitySystem
+public sealed class HTNSystem : EntitySystem
 {
     /*
      * Mainly handles clientside debugging for HTN NPCs.

@@ -8,7 +8,7 @@
 
 namespace Content.Shared.Speech
 {
-    public sealed partial class SpeakAttemptEvent : CancellableEntityEventArgs
+    public sealed class SpeakAttemptEvent : CancellableEntityEventArgs
     {
         public SpeakAttemptEvent(EntityUid uid)
         {

@@ -15,7 +15,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Client.Language.Systems;
 
-public  LanguageSystem : SharedLanguageSystem
+public sealed class LanguageSystem : SharedLanguageSystem
 {
     [Dependency] private readonly IPlayerManager _playerManager = default!;
 

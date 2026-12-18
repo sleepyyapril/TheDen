@@ -12,7 +12,7 @@ namespace Content.Server.Worldgen.Systems.Debris;
 /// <summary>
 ///     This handles selecting debris with probability decided by a noise channel.
 /// </summary>
-public sealed partial class NoiseDrivenDebrisSelectorSystem : BaseWorldSystem
+public sealed class NoiseDrivenDebrisSelectorSystem : BaseWorldSystem
 {
     [Dependency] private readonly NoiseIndexSystem _index = default!;
     [Dependency] private readonly TransformSystem _xformSys = default!;

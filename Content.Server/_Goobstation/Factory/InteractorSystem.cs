@@ -11,7 +11,7 @@ using Content.Server.Construction.Components;
 
 namespace Content.Goobstation.Server.Factory;
 
-public sealed partial class InteractorSystem : SharedInteractorSystem
+public sealed class InteractorSystem : SharedInteractorSystem
 {
     private EntityQuery<ConstructionComponent> _constructionQuery;
 

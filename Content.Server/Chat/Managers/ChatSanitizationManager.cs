@@ -25,7 +25,7 @@ using Robust.Shared.Configuration;
 
 namespace Content.Server.Chat.Managers;
 
-public sealed partial class ChatSanitizationManager : IChatSanitizationManager
+public sealed class ChatSanitizationManager : IChatSanitizationManager
 {
     [Dependency] private readonly IConfigurationManager _configurationManager = default!;
 

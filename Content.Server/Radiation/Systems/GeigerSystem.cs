@@ -24,7 +24,7 @@ using Robust.Shared.Player;
 
 namespace Content.Server.Radiation.Systems;
 
-public sealed partial class GeigerSystem : SharedGeigerSystem
+public sealed class GeigerSystem : SharedGeigerSystem
 {
     [Dependency] private readonly SharedAppearanceSystem _appearance = default!;
     [Dependency] private readonly RadiationSystem _radiation = default!;

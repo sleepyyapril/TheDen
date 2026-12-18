@@ -15,7 +15,7 @@ using Robust.Shared.Physics.Components;
 
 namespace Content.Shared.Random;
 
-public sealed partial class RulesSystem : EntitySystem
+public sealed class RulesSystem : EntitySystem
 {
     [Dependency] private readonly IMapManager _mapManager = default!;
     [Dependency] private readonly ITileDefinitionManager _tileDef = default!;

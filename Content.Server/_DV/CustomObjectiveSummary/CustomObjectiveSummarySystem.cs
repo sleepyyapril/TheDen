@@ -10,7 +10,7 @@ using Robust.Shared.Network;
 
 namespace Content.Server._DV.CustomObjectiveSummary;
 
-public sealed partial class CustomObjectiveSummarySystem : EntitySystem
+public sealed class CustomObjectiveSummarySystem : EntitySystem
 {
     [Dependency] private readonly IServerNetManager _net = default!;
     [Dependency] private readonly SharedMindSystem _mind = default!;

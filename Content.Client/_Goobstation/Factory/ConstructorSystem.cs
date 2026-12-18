@@ -9,4 +9,4 @@ using Content.Goobstation.Shared.Factory;
 
 namespace Content.Goobstation.Client.Factory;
 
-public  ConstructorSystem : SharedConstructorSystem;
+public sealed class ConstructorSystem : SharedConstructorSystem;

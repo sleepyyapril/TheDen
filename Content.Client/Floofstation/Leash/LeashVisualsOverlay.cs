@@ -11,7 +11,7 @@ using Robust.Shared.Enums;
 
 namespace Content.Client.Floofstation.Leash;
 
-public  LeashVisualsOverlay : Overlay
+public sealed class LeashVisualsOverlay : Overlay
 {
     public override OverlaySpace Space => OverlaySpace.WorldSpaceBelowFOV;
 

@@ -18,7 +18,7 @@ namespace Content.Shared.MedicalScanner;
 ///     On interacting with an entity retrieves the entity UID for use with getting the current damage of the mob.
 /// </summary>
 [Serializable, NetSerializable]
-public sealed partial class HealthAnalyzerScannedUserMessage : BoundUserInterfaceMessage
+public sealed class HealthAnalyzerScannedUserMessage : BoundUserInterfaceMessage
 {
     public readonly NetEntity? TargetEntity;
     public float Temperature;
@@ -43,7 +43,7 @@ public sealed partial class HealthAnalyzerScannedUserMessage : BoundUserInterfac
 
 // Shitmed Change Start
 [Serializable, NetSerializable]
-public sealed partial class HealthAnalyzerPartMessage(NetEntity? owner, TargetBodyPart? bodyPart) : BoundUserInterfaceMessage
+public sealed class HealthAnalyzerPartMessage(NetEntity? owner, TargetBodyPart? bodyPart) : BoundUserInterfaceMessage
 {
     public readonly NetEntity? Owner = owner;
     public readonly TargetBodyPart? BodyPart = bodyPart;

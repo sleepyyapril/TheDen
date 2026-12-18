@@ -12,7 +12,7 @@ using Content.Shared.Stunnable;
 
 namespace Content.Server._DV.Abilities.Kitsune;
 
-public sealed partial class KitsuneFoxSystem : EntitySystem
+public sealed class KitsuneFoxSystem : EntitySystem
 {
     [Dependency] private readonly PolymorphSystem _polymorph = default!;
     [Dependency] private readonly SharedStaminaSystem _stamina = default!;

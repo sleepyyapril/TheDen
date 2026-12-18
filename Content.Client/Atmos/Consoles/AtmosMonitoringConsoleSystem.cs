@@ -10,7 +10,7 @@ using Robust.Shared.GameStates;
 
 namespace Content.Client.Atmos.Consoles;
 
-public  AtmosMonitoringConsoleSystem : SharedAtmosMonitoringConsoleSystem
+public sealed class AtmosMonitoringConsoleSystem : SharedAtmosMonitoringConsoleSystem
 {
     public override void Initialize()
     {

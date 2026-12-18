@@ -8,7 +8,7 @@ using Content.Server.Speech.Components;
 
 namespace Content.Server.Speech.EntitySystems
 {
-    public sealed partial class UnblockableSpeechSystem : EntitySystem
+    public sealed class UnblockableSpeechSystem : EntitySystem
     {
         public override void Initialize()
         {

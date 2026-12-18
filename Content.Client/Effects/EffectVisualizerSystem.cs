@@ -9,7 +9,7 @@ using Robust.Client.GameObjects;
 
 namespace Content.Client.Effects;
 
-public  EffectVisualizerSystem : EntitySystem
+public sealed class EffectVisualizerSystem : EntitySystem
 {
     public override void Initialize()
     {

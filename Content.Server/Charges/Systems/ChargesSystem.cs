@@ -12,7 +12,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Server.Charges.Systems;
 
-public sealed partial class ChargesSystem : SharedChargesSystem
+public sealed class ChargesSystem : SharedChargesSystem
 {
     [Dependency] private readonly IGameTiming _timing = default!;
 

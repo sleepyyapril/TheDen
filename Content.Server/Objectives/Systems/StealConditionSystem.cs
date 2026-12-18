@@ -23,7 +23,7 @@ using Content.Shared.Movement.Pulling.Components;
 
 namespace Content.Server.Objectives.Systems;
 
-public sealed partial class StealConditionSystem : EntitySystem
+public sealed class StealConditionSystem : EntitySystem
 {
     [Dependency] private readonly IRobustRandom _random = default!;
     [Dependency] private readonly IPrototypeManager _proto = default!;

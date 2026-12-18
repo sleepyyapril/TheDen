@@ -7,4 +7,4 @@ using Content.Shared.Chapel;
 
 namespace Content.Client.Chapel;
 
-public  SacrificialAltarSystem : SharedSacrificialAltarSystem;
+public sealed class SacrificialAltarSystem : SharedSacrificialAltarSystem;

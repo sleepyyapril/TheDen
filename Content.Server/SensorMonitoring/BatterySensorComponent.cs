@@ -28,7 +28,7 @@ public sealed partial class BatterySensorComponent : Component
 /// <param name="MaxReceiving">The maximum amount of power that can be received by the battery, in watts (W).</param>
 /// <param name="Supplying">The current amount of power being supplied by the battery, in watts (W).</param>
 /// <param name="MaxSupplying">The maximum amount of power that can be received by the battery, in watts (W).</param>
-public sealed partial record BatterySensorData(
+public sealed record BatterySensorData(
     float Charge,
     float MaxCharge,
     float Receiving,

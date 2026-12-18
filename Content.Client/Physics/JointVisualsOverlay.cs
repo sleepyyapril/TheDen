@@ -18,7 +18,7 @@ namespace Content.Client.Physics;
 /// <summary>
 /// Draws a texture on top of a joint.
 /// </summary>
-public  JointVisualsOverlay : Overlay
+public sealed class JointVisualsOverlay : Overlay
 {
     public override OverlaySpace Space => OverlaySpace.WorldSpaceBelowFOV;
 

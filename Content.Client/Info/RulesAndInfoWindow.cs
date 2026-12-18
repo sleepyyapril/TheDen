@@ -29,7 +29,7 @@ using Robust.Shared.ContentPack;
 
 namespace Content.Client.Info
 {
-    public  RulesAndInfoWindow : DefaultWindow
+    public sealed class RulesAndInfoWindow : DefaultWindow
     {
         [Dependency] private readonly IResourceManager _resourceManager = default!;
 

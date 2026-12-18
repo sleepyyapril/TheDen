@@ -14,7 +14,7 @@ using Robust.Shared.Audio.Systems;
 
 namespace Content.Shared._EE.Items;
 
-public sealed partial class RestrictedMeleeSystem : EntitySystem
+public sealed class RestrictedMeleeSystem : EntitySystem
 {
     [Dependency] private readonly SharedStunSystem _stun = default!;
     [Dependency] private readonly SharedPopupSystem _popupSystem = default!;

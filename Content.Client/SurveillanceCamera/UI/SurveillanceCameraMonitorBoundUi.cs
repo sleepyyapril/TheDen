@@ -14,7 +14,7 @@ using Robust.Client.UserInterface;
 
 namespace Content.Client.SurveillanceCamera.UI;
 
-public  SurveillanceCameraMonitorBoundUserInterface : BoundUserInterface
+public sealed class SurveillanceCameraMonitorBoundUserInterface : BoundUserInterface
 {
     private readonly EyeLerpingSystem _eyeLerpingSystem;
     private readonly SurveillanceCameraMonitorSystem _surveillanceCameraMonitorSystem;

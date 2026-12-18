@@ -13,7 +13,7 @@ using Robust.Shared.Prototypes;
 namespace Content.Server.Chemistry.Commands;
 
 [AdminCommand(AdminFlags.Debug)]
-public sealed partial class DumpReagentGuideText : IConsoleCommand
+public sealed class DumpReagentGuideText : IConsoleCommand
 {
     [Dependency] private readonly IPrototypeManager _prototype = default!;
     [Dependency] private readonly IEntitySystemManager _entSys = default!;

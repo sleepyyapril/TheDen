@@ -13,7 +13,7 @@ using Content.Shared.Database;
 
 namespace Content.Server.Administration.Logs;
 
-public sealed partial class LogFilter
+public sealed class LogFilter
 {
     public CancellationToken CancellationToken { get; set; }
 

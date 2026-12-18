@@ -44,7 +44,7 @@ using Robust.Shared.Map.Components;
 
 namespace Content.Server.Implants;
 
-public sealed partial class SubdermalImplantSystem : SharedSubdermalImplantSystem
+public sealed class SubdermalImplantSystem : SharedSubdermalImplantSystem
 {
     [Dependency] private readonly CuffableSystem _cuffable = default!;
     [Dependency] private readonly HumanoidAppearanceSystem _humanoidAppearance = default!;

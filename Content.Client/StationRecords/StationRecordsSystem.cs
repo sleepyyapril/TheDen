@@ -7,6 +7,6 @@ using Content.Shared.StationRecords;
 
 namespace Content.Client.StationRecords;
 
-public  StationRecordsSystem : SharedStationRecordsSystem
+public sealed class StationRecordsSystem : SharedStationRecordsSystem
 {
 }

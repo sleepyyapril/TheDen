@@ -41,7 +41,7 @@ namespace Content.Server._Lavaland.Procedural.Systems;
 /// <summary>
 /// Basic system to create Lavaland planet.
 /// </summary>
-public sealed partial class LavalandPlanetSystem : EntitySystem
+public sealed class LavalandPlanetSystem : EntitySystem
 {
     [ViewVariables]
     private (EntityUid Uid, MapId Id)? _lavalandPreloader; // Global map for lavaland preloading

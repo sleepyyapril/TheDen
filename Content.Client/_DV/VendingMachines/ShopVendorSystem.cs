@@ -11,7 +11,7 @@ using Robust.Client.GameObjects;
 
 namespace Content.Client._DV.VendingMachines;
 
-public  ShopVendorSystem : SharedShopVendorSystem
+public sealed class ShopVendorSystem : SharedShopVendorSystem
 {
     [Dependency] private readonly AnimationPlayerSystem _animationPlayer = default!;
     [Dependency] private readonly AppearanceSystem _appearance = default!;

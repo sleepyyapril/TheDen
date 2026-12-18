@@ -14,7 +14,7 @@ using Robust.Shared.Console;
 namespace Content.Server._DEN.Administration.Commands;
 
 [AdminCommand(AdminFlags.Admin)]
-sealed partial class CreateParadoxAnomalyCommand : IConsoleCommand
+sealed class CreateParadoxAnomalyCommand : IConsoleCommand
 {
     [Dependency] private readonly IEntityManager _entManager = default!;
     [Dependency] private readonly IPlayerManager _playerManager = default!;

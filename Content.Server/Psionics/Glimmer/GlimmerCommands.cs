@@ -13,7 +13,7 @@ using Robust.Shared.Console;
 namespace Content.Server.Psionics.Glimmer;
 
 [AdminCommand(AdminFlags.Logs)]
-public sealed partial class GlimmerShowCommand : IConsoleCommand
+public sealed class GlimmerShowCommand : IConsoleCommand
 {
     public string Command => "glimmershow";
     public string Description => Loc.GetString("command-glimmershow-description");
@@ -26,7 +26,7 @@ public sealed partial class GlimmerShowCommand : IConsoleCommand
 }
 
 [AdminCommand(AdminFlags.Debug)]
-public sealed partial class GlimmerSetCommand : IConsoleCommand
+public sealed class GlimmerSetCommand : IConsoleCommand
 {
     // SetGlimmerOutput cannot accept inputs greater than or equal to this number. The equation spits out imaginary number solutions past this point.
     private const int MaxGlimmer = 1000;

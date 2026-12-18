@@ -74,7 +74,7 @@ public sealed partial class ServerApi
         await RespondOk(context);
     }
 
-    private sealed partial class WhitelistActionBody
+    private sealed class WhitelistActionBody
     {
         public required string Username { get; init; }
         public bool? IsAddingWhitelist { get; init; }

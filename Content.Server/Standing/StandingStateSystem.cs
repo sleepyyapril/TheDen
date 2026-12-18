@@ -24,7 +24,7 @@ using Robust.Shared.Random;
 
 namespace Content.Server.Standing;
 
-public sealed partial class StandingStateSystem : EntitySystem
+public sealed class StandingStateSystem : EntitySystem
 {
     [Dependency] private readonly IRobustRandom _random = default!;
     [Dependency] private readonly SharedHandsSystem _handsSystem = default!;
@@ -68,7 +68,7 @@ public sealed partial class StandingStateSystem : EntitySystem
     /// <summary>
     /// Raised after an entity falls down.
     /// </summary>
-    public sealed partial class FellDownEvent : EntityEventArgs
+    public sealed class FellDownEvent : EntityEventArgs
     {
         public EntityUid Uid { get; }
         public FellDownEvent(EntityUid uid)

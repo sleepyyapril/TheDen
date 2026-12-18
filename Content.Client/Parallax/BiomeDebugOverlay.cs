@@ -15,7 +15,7 @@ using Robust.Shared.Map.Components;
 
 namespace Content.Client.Parallax;
 
-public  BiomeDebugOverlay : Overlay
+public sealed class BiomeDebugOverlay : Overlay
 {
     public override OverlaySpace Space => OverlaySpace.ScreenSpace;
 

@@ -7,7 +7,7 @@ using Content.Shared.Roles.RoleCodeword;
 
 namespace Content.Client.Roles;
 
-public  RoleCodewordSystem : SharedRoleCodewordSystem
+public sealed class RoleCodewordSystem : SharedRoleCodewordSystem
 {
 
 }

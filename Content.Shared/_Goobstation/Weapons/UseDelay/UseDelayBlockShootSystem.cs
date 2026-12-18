@@ -7,7 +7,7 @@ using Content.Shared.Weapons.Ranged.Systems;
 
 namespace Content.Shared._Goobstation.Weapons.UseDelay;
 
-public sealed partial class UseDelayBlockShootSystem : EntitySystem
+public sealed class UseDelayBlockShootSystem : EntitySystem
 {
     [Dependency] private readonly UseDelaySystem _useDelay = default!;
 

@@ -16,7 +16,7 @@ using Robust.Shared.Map.Components;
 
 namespace Content.Server.Weather;
 
-public sealed partial class WeatherSystem : SharedWeatherSystem
+public sealed class WeatherSystem : SharedWeatherSystem
 {
     [Dependency] private readonly IConsoleHost _console = default!;
 

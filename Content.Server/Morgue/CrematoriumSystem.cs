@@ -37,7 +37,7 @@ using Robust.Shared.Player;
 
 namespace Content.Server.Morgue;
 
-public sealed partial class CrematoriumSystem : EntitySystem
+public sealed class CrematoriumSystem : EntitySystem
 {
     [Dependency] private readonly SharedAudioSystem _audio = default!;
     [Dependency] private readonly SharedAppearanceSystem _appearance = default!;

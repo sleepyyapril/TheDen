@@ -13,7 +13,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Client.CrewManifest;
 
-public  CrewManifestSystem : EntitySystem
+public sealed class CrewManifestSystem : EntitySystem
 {
     [Dependency] private readonly IPrototypeManager _prototypeManager = default!;
 

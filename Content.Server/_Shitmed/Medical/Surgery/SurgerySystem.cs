@@ -32,7 +32,7 @@ using Content.Shared.Verbs;
 
 namespace Content.Server._Shitmed.Medical.Surgery;
 
-public sealed partial class SurgerySystem : SharedSurgerySystem
+public sealed class SurgerySystem : SharedSurgerySystem
 {
     [Dependency] private readonly BodySystem _body = default!;
     [Dependency] private readonly ChatSystem _chat = default!;

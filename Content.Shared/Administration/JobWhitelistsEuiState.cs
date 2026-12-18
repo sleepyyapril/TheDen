@@ -11,7 +11,7 @@ using Robust.Shared.Serialization;
 namespace Content.Shared.Administration;
 
 [Serializable, NetSerializable]
-public sealed partial class JobWhitelistsEuiState : EuiStateBase
+public sealed class JobWhitelistsEuiState : EuiStateBase
 {
     public string PlayerName;
     public HashSet<ProtoId<JobPrototype>> Whitelists;
@@ -27,7 +27,7 @@ public sealed partial class JobWhitelistsEuiState : EuiStateBase
 /// Tries to add or remove a whitelist of a job for a player.
 /// </summary>
 [Serializable, NetSerializable]
-public sealed partial class SetJobWhitelistedMessage : EuiMessageBase
+public sealed class SetJobWhitelistedMessage : EuiMessageBase
 {
     public ProtoId<JobPrototype> Job;
     public bool Whitelisting;

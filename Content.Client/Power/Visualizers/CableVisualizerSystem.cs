@@ -11,7 +11,7 @@ using Robust.Client.GameObjects;
 
 namespace Content.Client.Power.Visualizers;
 
-public  CableVisualizerSystem : VisualizerSystem<CableVisualizerComponent>
+public sealed class CableVisualizerSystem : VisualizerSystem<CableVisualizerComponent>
 {
     public override void Initialize()
     {

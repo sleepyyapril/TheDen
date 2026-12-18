@@ -38,7 +38,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Server.Verbs
 {
-    public sealed partial class VerbSystem : SharedVerbSystem
+    public sealed class VerbSystem : SharedVerbSystem
     {
         [Dependency] private readonly ISharedAdminLogManager _adminLogger = default!;
         [Dependency] private readonly PopupSystem _popupSystem = default!;

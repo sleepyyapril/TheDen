@@ -10,7 +10,7 @@ using Content.Server.Power.EntitySystems;
 
 namespace Content.Server.DeviceNetwork.Systems;
 
-public sealed partial class DeviceNetworkRequiresPowerSystem : EntitySystem
+public sealed class DeviceNetworkRequiresPowerSystem : EntitySystem
 {
     public override void Initialize()
     {

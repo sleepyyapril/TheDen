@@ -11,7 +11,7 @@ using Robust.Client.GameObjects;
 
 namespace Content.Client.Beam;
 
-public  BeamSystem : SharedBeamSystem
+public sealed class BeamSystem : SharedBeamSystem
 {
     public override void Initialize()
     {

@@ -52,7 +52,7 @@ using Content.Client._DEN.Customization.Systems;
 
 namespace Content.Client.LateJoin
 {
-    public  LateJoinGui : DefaultWindow
+    public sealed class LateJoinGui : DefaultWindow
     {
         [Dependency] private readonly IPrototypeManager _prototypeManager = default!;
         [Dependency] private readonly IClientConsoleHost _consoleHost = default!;
@@ -401,7 +401,7 @@ namespace Content.Client.LateJoin
         }
     }
 
-     JobButton : ContainerButton
+    sealed class JobButton : ContainerButton
     {
         public Label JobLabel { get; }
         public string JobId { get; }

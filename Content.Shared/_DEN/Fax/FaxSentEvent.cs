@@ -3,7 +3,7 @@ using Robust.Shared.Serialization;
 
 namespace Content.Shared._DEN.Fax;
 
-public sealed partial class FaxSentEvent
+public sealed class FaxSentEvent
 {
     public string Content;
     public string? DestinationAddress;

@@ -12,7 +12,7 @@ namespace Content.Shared.CartridgeLoader.Cartridges;
 /// Show a list of wanted and suspected people from psionics records.
 /// </summary>
 [Serializable, NetSerializable]
-public sealed partial class PsiWatchUiState : BoundUserInterfaceState
+public sealed class PsiWatchUiState : BoundUserInterfaceState
 {
     public readonly List<PsiWatchEntry> Entries;
 

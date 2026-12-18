@@ -9,7 +9,7 @@ using Content.Shared.Armor;
 namespace Content.Client.Armor;
 
 /// <inheritdoc/>
-public  ArmorSystem : SharedArmorSystem
+public sealed class ArmorSystem : SharedArmorSystem
 {
 
 }

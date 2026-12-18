@@ -13,7 +13,7 @@ using Content.Shared.Overlays;
 
 namespace Content.Client.Overlays;
 
-public  SaturationScaleOverlay : Overlay
+public sealed class SaturationScaleOverlay : Overlay
 {
     [Dependency] private readonly IPrototypeManager _prototypeManager = default!;
     [Dependency] private readonly IPlayerManager _playerManager = default!;

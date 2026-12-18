@@ -8,7 +8,7 @@ using Content.Shared.PAI;
 
 namespace Content.Client.PAI
 {
-    public  PAISystem : SharedPAISystem
+    public sealed class PAISystem : SharedPAISystem
     {
     }
 }

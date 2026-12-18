@@ -25,7 +25,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Client.Kitchen.UI
 {
-    public  ReagentGrinderBoundUserInterface : BoundUserInterface
+    public sealed class ReagentGrinderBoundUserInterface : BoundUserInterface
     {
         [ViewVariables]
         private GrinderMenu? _menu;

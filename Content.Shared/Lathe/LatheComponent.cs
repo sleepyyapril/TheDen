@@ -137,7 +137,7 @@ namespace Content.Shared.Lathe
         #endregion
     }
 
-    public sealed partial class LatheGetRecipesEvent : EntityEventArgs
+    public sealed class LatheGetRecipesEvent : EntityEventArgs
     {
         public readonly EntityUid Lathe;
         public readonly LatheComponent Comp;

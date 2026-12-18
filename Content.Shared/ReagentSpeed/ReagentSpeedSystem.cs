@@ -7,7 +7,7 @@ using Content.Shared.Chemistry.EntitySystems;
 
 namespace Content.Shared.ReagentSpeed;
 
-public sealed partial class ReagentSpeedSystem : EntitySystem
+public sealed class ReagentSpeedSystem : EntitySystem
 {
     [Dependency] private readonly SharedSolutionContainerSystem _solution = default!;
 

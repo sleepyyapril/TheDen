@@ -8,7 +8,7 @@ using Content.Shared.Damage;
 
 namespace Content.Server.Traits.Assorted;
 
-public sealed partial class OniDamageModifierSystem : EntitySystem
+public sealed class OniDamageModifierSystem : EntitySystem
 {
     public override void Initialize()
     {

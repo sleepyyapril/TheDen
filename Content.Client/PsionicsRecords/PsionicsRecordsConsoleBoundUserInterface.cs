@@ -19,7 +19,7 @@ using Robust.Shared.Random;
 
 namespace Content.Client.PsionicsRecords;
 
-public  PsionicsRecordsConsoleBoundUserInterface : BoundUserInterface
+public sealed class PsionicsRecordsConsoleBoundUserInterface : BoundUserInterface
 {
     [Dependency] private readonly IPrototypeManager _proto = default!;
     [Dependency] private readonly IRobustRandom _random = default!;

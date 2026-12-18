@@ -21,7 +21,7 @@ using Content.Shared.Damage.Prototypes;
 namespace Content.Server.Armor;
 
 /// <inheritdoc/>
-public sealed partial class ArmorSystem : SharedArmorSystem
+public sealed class ArmorSystem : SharedArmorSystem
 {
     [Dependency] private readonly IPrototypeManager _protoManager = default!;
 

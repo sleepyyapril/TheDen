@@ -9,7 +9,7 @@ using Content.Shared.Inventory.Events;
 
 namespace Content.Shared.Inventory;
 
-public sealed partial class SelfEquipOnlySystem : EntitySystem
+public sealed class SelfEquipOnlySystem : EntitySystem
 {
     [Dependency] private readonly ActionBlockerSystem _actionBlocker = default!;
 

@@ -24,7 +24,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Client.Eye;
 
-public  EyeLerpingSystem : EntitySystem
+public sealed class EyeLerpingSystem : EntitySystem
 {
     [Dependency] private readonly IPlayerManager _playerManager = default!;
     [Dependency] private readonly IGameTiming _gameTiming = default!;

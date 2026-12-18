@@ -53,7 +53,7 @@ using Timer = Robust.Shared.Timing.Timer;
 
 namespace Content.Server.Mail.Systems
 {
-    public sealed partial class MailSystem : EntitySystem
+    public sealed class MailSystem : EntitySystem
     {
         [Dependency] private readonly AccessReaderSystem _accessSystem = default!;
         [Dependency] private readonly CargoSystem _cargoSystem = default!;

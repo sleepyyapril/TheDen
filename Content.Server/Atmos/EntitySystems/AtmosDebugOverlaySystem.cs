@@ -32,7 +32,7 @@ using Robust.Shared.Player;
 namespace Content.Server.Atmos.EntitySystems
 {
     [UsedImplicitly]
-    public sealed partial class AtmosDebugOverlaySystem : SharedAtmosDebugOverlaySystem
+    public sealed class AtmosDebugOverlaySystem : SharedAtmosDebugOverlaySystem
     {
         [Dependency] private readonly IPlayerManager _playerManager = default!;
         [Dependency] private readonly IMapManager _mapManager = default!;

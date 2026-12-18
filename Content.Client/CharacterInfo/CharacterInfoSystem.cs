@@ -20,7 +20,7 @@ using Robust.Client.UserInterface;
 
 namespace Content.Client.CharacterInfo;
 
-public  CharacterInfoSystem : EntitySystem
+public sealed class CharacterInfoSystem : EntitySystem
 {
     [Dependency] private readonly IPlayerManager _players = default!;
 

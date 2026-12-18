@@ -13,7 +13,7 @@ using Content.Shared.Timing;
 
 namespace Content.Shared.Friends.Systems;
 
-public sealed partial class PettableFriendSystem : EntitySystem
+public sealed class PettableFriendSystem : EntitySystem
 {
     [Dependency] private readonly NpcFactionSystem _factionException = default!;
     [Dependency] private readonly SharedPopupSystem _popup = default!;

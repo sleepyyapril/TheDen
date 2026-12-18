@@ -15,7 +15,7 @@ namespace Content.Server.Administration.Managers;
 /// <summary>
 /// Manages the control of CVars via the <see cref="Content.Shared.CCVar.CVarAccess.CVarControl"/> attribute.
 /// </summary>
-public sealed partial class CVarControlManager : IPostInjectInit
+public sealed class CVarControlManager : IPostInjectInit
 {
     [Dependency] private readonly IReflectionManager _reflectionManager = default!;
     [Dependency] private readonly IAdminManager _adminManager = default!;
@@ -93,7 +93,7 @@ public sealed partial class CVarControlManager : IPostInjectInit
     }
 }
 
-public sealed partial class ChangableCVar
+public sealed class ChangableCVar
 {
     private const string LocPrefix = "changecvar";
 

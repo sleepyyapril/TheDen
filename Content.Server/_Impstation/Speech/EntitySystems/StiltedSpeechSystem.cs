@@ -7,7 +7,7 @@ using Content.Server.Speech.Components;
 
 namespace Content.Server.Speech.EntitySystems;
 
-public sealed partial class StiltedSpeechSystem : EntitySystem
+public sealed class StiltedSpeechSystem : EntitySystem
 {
     // @formatter:off
     private static readonly Regex RegexStartOfWord = new(@"(?:^|\s)([a-z])");

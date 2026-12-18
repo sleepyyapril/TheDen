@@ -16,7 +16,7 @@ using Robust.Shared.Network;
 
 namespace Content.Server.Administration.BanList;
 
-public sealed partial class BanListEui : BaseEui
+public sealed class BanListEui : BaseEui
 {
     [Dependency] private readonly IAdminManager _admins = default!;
     [Dependency] private readonly IPlayerLocator _playerLocator = default!;

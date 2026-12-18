@@ -29,7 +29,7 @@ using Robust.Shared.Console;
 namespace Content.Server.Body.Commands
 {
     [AdminCommand(AdminFlags.Fun)]
-    public sealed partial class AttachBodyPartCommand : IConsoleCommand
+    public sealed class AttachBodyPartCommand : IConsoleCommand
     {
         [Dependency] private readonly IEntityManager _entManager = default!;
 

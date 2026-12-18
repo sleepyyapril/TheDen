@@ -18,7 +18,7 @@ using static Robust.Client.UserInterface.Controls.BaseButton;
 namespace Content.Client._Floof.Consent.UI;
 
 [UsedImplicitly]
-public  ConsentUiController : UIController, IOnStateChanged<GameplayState>
+public sealed class ConsentUiController : UIController, IOnStateChanged<GameplayState>
 {
     [Dependency] private readonly IInputManager _input = default!;
 

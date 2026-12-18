@@ -12,7 +12,7 @@ using Robust.Server.GameObjects;
 
 namespace Content.Server.WhiteDream.BloodCult.Constructs;
 
-public sealed partial class ConstructSystem : EntitySystem
+public sealed class ConstructSystem : EntitySystem
 {
     [Dependency] private readonly ActionsSystem _actions = default!;
     [Dependency] private readonly AppearanceSystem _appearanceSystem = default!;

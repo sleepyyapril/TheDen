@@ -13,7 +13,7 @@ using Robust.Shared.Player;
 
 namespace Content.Client.Overlays;
 
-public  SaturationScaleSystem : EntitySystem
+public sealed class SaturationScaleSystem : EntitySystem
 {
     [Dependency] private readonly IOverlayManager _overlayMan = default!;
     [Dependency] private readonly ISharedPlayerManager _playerMan = default!;

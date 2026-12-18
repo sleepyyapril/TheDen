@@ -16,7 +16,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Shared.Clothing.Systems;
 
-public sealed partial class EmitsSoundOnMoveSystem : EntitySystem
+public sealed class EmitsSoundOnMoveSystem : EntitySystem
 {
     [Dependency] private readonly SharedAudioSystem _audio = default!;
     [Dependency] private readonly SharedGravitySystem _gravity = default!;

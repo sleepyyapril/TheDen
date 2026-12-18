@@ -7,4 +7,4 @@ using Content.Shared.NodeContainer;
 
 namespace Content.Client.NodeContainer;
 
-public  NodeContainerSystem : SharedNodeContainerSystem;
+public sealed class NodeContainerSystem : SharedNodeContainerSystem;

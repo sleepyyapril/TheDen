@@ -28,7 +28,7 @@ public sealed partial class FootPrintComponent : Component
 }
 
 [Serializable, NetSerializable]
-public sealed partial class FootPrintState(NetEntity netEntity) : ComponentState
+public sealed class FootPrintState(NetEntity netEntity) : ComponentState
 {
     public NetEntity PrintOwner { get; private set; } = netEntity;
 }

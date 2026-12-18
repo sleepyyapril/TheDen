@@ -45,7 +45,7 @@ public sealed partial class CardStackComponent : Component
 }
 
 [Serializable, NetSerializable]
-public sealed partial class CardStackInitiatedEvent(NetEntity cardStack) : EntityEventArgs
+public sealed class CardStackInitiatedEvent(NetEntity cardStack) : EntityEventArgs
 {
     public NetEntity CardStack = cardStack;
 }
@@ -54,7 +54,7 @@ public sealed partial class CardStackInitiatedEvent(NetEntity cardStack) : Entit
 /// This gets Updated when new cards are added or removed from the stack
 /// </summary>
 [Serializable, NetSerializable]
-public sealed partial class CardStackQuantityChangeEvent(NetEntity stack, NetEntity? card, StackQuantityChangeType type) : EntityEventArgs
+public sealed class CardStackQuantityChangeEvent(NetEntity stack, NetEntity? card, StackQuantityChangeType type) : EntityEventArgs
 {
     public NetEntity Stack = stack;
     public NetEntity? Card = card;
@@ -73,13 +73,13 @@ public enum StackQuantityChangeType : sbyte
 
 
 [Serializable, NetSerializable]
-public sealed partial class CardStackReorderedEvent(NetEntity stack) : EntityEventArgs
+public sealed class CardStackReorderedEvent(NetEntity stack) : EntityEventArgs
 {
     public NetEntity Stack = stack;
 }
 
 [Serializable, NetSerializable]
-public sealed partial class CardStackFlippedEvent(NetEntity cardStack) : EntityEventArgs
+public sealed class CardStackFlippedEvent(NetEntity cardStack) : EntityEventArgs
 {
     public NetEntity CardStack = cardStack;
 }

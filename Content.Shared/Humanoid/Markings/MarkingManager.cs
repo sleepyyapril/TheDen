@@ -17,7 +17,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Shared.Humanoid.Markings
 {
-    public sealed partial class MarkingManager
+    public sealed class MarkingManager
     {
         [Dependency] private readonly IPrototypeManager _prototypeManager = default!;
 

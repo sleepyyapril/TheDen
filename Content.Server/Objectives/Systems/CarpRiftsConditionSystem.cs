@@ -11,7 +11,7 @@ using Content.Shared.Objectives.Components;
 
 namespace Content.Server.Objectives.Systems;
 
-public sealed partial class CarpRiftsConditionSystem : EntitySystem
+public sealed class CarpRiftsConditionSystem : EntitySystem
 {
     [Dependency] private readonly NumberObjectiveSystem _number = default!;
 

@@ -37,7 +37,7 @@ using Content.Shared.NPC.Systems;
 
 namespace Content.Server.Antag;
 
-public sealed partial class MobReplacementRuleSystem : GameRuleSystem<MobReplacementRuleComponent>
+public sealed class MobReplacementRuleSystem : GameRuleSystem<MobReplacementRuleComponent>
 {
     [Dependency] private readonly IRobustRandom _random = default!;
     [Dependency] private readonly StationSystem _station = default!;

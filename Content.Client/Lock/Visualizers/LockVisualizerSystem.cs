@@ -9,7 +9,7 @@ using Robust.Client.GameObjects;
 
 namespace Content.Client.Lock.Visualizers;
 
-public  LockVisualizerSystem : VisualizerSystem<LockVisualsComponent>
+public sealed class LockVisualizerSystem : VisualizerSystem<LockVisualsComponent>
 {
     protected override void OnAppearanceChange(EntityUid uid, LockVisualsComponent comp, ref AppearanceChangeEvent args)
     {

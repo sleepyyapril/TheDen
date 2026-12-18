@@ -17,7 +17,7 @@ namespace Content.Server.Administration.Commands;
 /// To use this ingame it's easiest to first open the player panel, then hit Job Whitelists.
 /// </summary>
 [AdminCommand(AdminFlags.Whitelist)]
-public sealed partial class JobWhitelistsCommand : LocalizedCommands
+public sealed class JobWhitelistsCommand : LocalizedCommands
 {
     [Dependency] private readonly EuiManager _eui = default!;
     [Dependency] private readonly IPlayerLocator _locator = default!;

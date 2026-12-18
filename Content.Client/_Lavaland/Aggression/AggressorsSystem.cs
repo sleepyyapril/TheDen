@@ -7,4 +7,4 @@ using Content.Shared._Lavaland.Aggression;
 
 namespace Content.Client._Lavaland.Aggression;
 
-public  AggressorsSystem : SharedAggressorsSystem;
+public sealed class AggressorsSystem : SharedAggressorsSystem;

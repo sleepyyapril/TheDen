@@ -18,7 +18,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Server._Lavaland.Mobs.Hierophant;
 
-public sealed partial class HierophandClubItemSystem : EntitySystem
+public sealed class HierophandClubItemSystem : EntitySystem
 {
     [Dependency] private readonly SharedAudioSystem _audio = default!;
     [Dependency] private readonly ActionsSystem _actions = default!;

@@ -20,7 +20,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Client.Cooldown
 {
-    public  CooldownGraphic : Control
+    public sealed class CooldownGraphic : Control
     {
         [Dependency] private readonly IGameTiming _gameTiming = default!;
         [Dependency] private readonly IPrototypeManager _protoMan = default!;

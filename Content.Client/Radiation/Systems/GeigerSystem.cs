@@ -16,7 +16,7 @@ using Content.Shared.Radiation.Systems;
 
 namespace Content.Client.Radiation.Systems;
 
-public  GeigerSystem : SharedGeigerSystem
+public sealed class GeigerSystem : SharedGeigerSystem
 {
     public override void Initialize()
     {

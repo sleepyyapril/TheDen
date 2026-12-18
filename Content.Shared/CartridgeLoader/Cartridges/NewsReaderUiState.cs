@@ -10,7 +10,7 @@ using Content.Shared.MassMedia.Systems;
 namespace Content.Shared.CartridgeLoader.Cartridges;
 
 [Serializable, NetSerializable]
-public sealed partial class NewsReaderBoundUserInterfaceState : BoundUserInterfaceState
+public sealed class NewsReaderBoundUserInterfaceState : BoundUserInterfaceState
 {
     public NewsArticle Article;
     public int TargetNum;
@@ -27,7 +27,7 @@ public sealed partial class NewsReaderBoundUserInterfaceState : BoundUserInterfa
 }
 
 [Serializable, NetSerializable]
-public sealed partial class NewsReaderEmptyBoundUserInterfaceState : BoundUserInterfaceState
+public sealed class NewsReaderEmptyBoundUserInterfaceState : BoundUserInterfaceState
 {
     public bool NotificationOn;
 

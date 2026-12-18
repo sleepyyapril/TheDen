@@ -109,7 +109,7 @@ public abstract class SharedTelescopeSystem : EntitySystem
 }
 
 [Serializable, NetSerializable]
-public sealed partial class EyeOffsetChangedEvent : EntityEventArgs
+public sealed class EyeOffsetChangedEvent : EntityEventArgs
 {
     public Vector2 Offset;
 }

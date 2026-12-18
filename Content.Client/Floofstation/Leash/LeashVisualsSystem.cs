@@ -9,7 +9,7 @@ using Robust.Client.Graphics;
 
 namespace Content.Client.Floofstation.Leash;
 
-public  LeashVisualsSystem : EntitySystem
+public sealed class LeashVisualsSystem : EntitySystem
 {
     [Dependency] private readonly IOverlayManager _overlay = default!;
 

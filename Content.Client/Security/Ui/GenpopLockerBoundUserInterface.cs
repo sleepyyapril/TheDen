@@ -8,7 +8,7 @@ using JetBrains.Annotations;
 namespace Content.Client.Security.Ui;
 
 [UsedImplicitly]
-public  GenpopLockerBoundUserInterface(EntityUid owner, Enum uiKey) : BoundUserInterface(owner, uiKey)
+public sealed class GenpopLockerBoundUserInterface(EntityUid owner, Enum uiKey) : BoundUserInterface(owner, uiKey)
 {
     private GenpopLockerMenu? _menu;
 

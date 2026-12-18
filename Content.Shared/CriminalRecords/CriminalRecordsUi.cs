@@ -34,7 +34,7 @@ public enum CriminalRecordsConsoleKey : byte
 ///     Other states are erroneous.
 /// </summary>
 [Serializable, NetSerializable]
-public sealed partial class CriminalRecordsConsoleState : BoundUserInterfaceState
+public sealed class CriminalRecordsConsoleState : BoundUserInterfaceState
 {
     /// <summary>
     /// Currently selected crewmember record key.
@@ -66,7 +66,7 @@ public sealed partial class CriminalRecordsConsoleState : BoundUserInterfaceStat
 /// Used to change status, respecting the wanted/reason nullability rules in <see cref="CriminalRecord"/>.
 /// </summary>
 [Serializable, NetSerializable]
-public sealed partial class CriminalRecordChangeStatus : BoundUserInterfaceMessage
+public sealed class CriminalRecordChangeStatus : BoundUserInterfaceMessage
 {
     public readonly SecurityStatus Status;
     public readonly string? Reason;
@@ -82,7 +82,7 @@ public sealed partial class CriminalRecordChangeStatus : BoundUserInterfaceMessa
 /// Used to add a single line to the record's crime history.
 /// </summary>
 [Serializable, NetSerializable]
-public sealed partial class CriminalRecordAddHistory : BoundUserInterfaceMessage
+public sealed class CriminalRecordAddHistory : BoundUserInterfaceMessage
 {
     public readonly string Line;
 
@@ -96,7 +96,7 @@ public sealed partial class CriminalRecordAddHistory : BoundUserInterfaceMessage
 /// Used to delete a single line from the crime history, by index.
 /// </summary>
 [Serializable, NetSerializable]
-public sealed partial class CriminalRecordDeleteHistory : BoundUserInterfaceMessage
+public sealed class CriminalRecordDeleteHistory : BoundUserInterfaceMessage
 {
     public readonly uint Index;
 

@@ -23,7 +23,7 @@ using Content.Shared.Objectives.Systems;
 
 namespace Content.Server.CharacterInfo;
 
-public sealed partial class CharacterInfoSystem : EntitySystem
+public sealed class CharacterInfoSystem : EntitySystem
 {
     [Dependency] private readonly JobSystem _jobs = default!;
     [Dependency] private readonly MindSystem _minds = default!;

@@ -15,7 +15,7 @@ public sealed partial class DashDoAfterEvent : SimpleDoAfterEvent { }
 public sealed partial class FlightDoAfterEvent : SimpleDoAfterEvent { }
 
 [Serializable, NetSerializable]
-public sealed partial class FlightEvent : EntityEventArgs
+public sealed class FlightEvent : EntityEventArgs
 {
     public NetEntity Uid { get; }
     public bool IsFlying { get; }

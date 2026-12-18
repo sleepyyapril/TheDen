@@ -82,5 +82,5 @@ public abstract class SharedSupportStandingSystem : EntitySystem
     }
 }
 
-public sealed partial class StandingSupportLostEvent : EntityEventArgs
+public sealed class StandingSupportLostEvent : EntityEventArgs
 { }

@@ -18,7 +18,7 @@ using Content.Server.Station.Systems;
 namespace Content.Server.StationEvents.Events;
 
 [UsedImplicitly]
-public sealed partial class AirlockVirusRule : StationEventSystem<AirlockVirusRuleComponent>
+public sealed class AirlockVirusRule : StationEventSystem<AirlockVirusRuleComponent>
 {
     [Dependency] private readonly AnnouncerSystem _announcer = default!;
     [Dependency] private readonly GameTicker _gameTicker = default!;

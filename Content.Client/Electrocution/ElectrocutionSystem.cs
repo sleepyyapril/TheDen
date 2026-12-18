@@ -8,6 +8,6 @@ using Content.Shared.Electrocution;
 
 namespace Content.Client.Electrocution
 {
-    public  ElectrocutionSystem : SharedElectrocutionSystem
+    public sealed class ElectrocutionSystem : SharedElectrocutionSystem
     { }
 }

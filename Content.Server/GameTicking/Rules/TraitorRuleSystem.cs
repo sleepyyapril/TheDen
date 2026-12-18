@@ -64,7 +64,7 @@ using Content.Shared.Mood;
 
 namespace Content.Server.GameTicking.Rules;
 
-public sealed partial class TraitorRuleSystem : GameRuleSystem<TraitorRuleComponent>
+public sealed class TraitorRuleSystem : GameRuleSystem<TraitorRuleComponent>
 {
     private static readonly Color TraitorCodewordColor = Color.FromHex("#cc3b3b");
     [Dependency] private readonly AntagSelectionSystem _antag = default!;

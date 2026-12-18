@@ -7,7 +7,7 @@ using Content.Shared.Radio.EntitySystems;
 
 namespace Content.Client.DeviceNetwork;
 
-public  JammerSystem : SharedJammerSystem
+public sealed class JammerSystem : SharedJammerSystem
 {
 
 }

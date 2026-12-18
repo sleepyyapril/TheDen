@@ -14,7 +14,7 @@ using Robust.Shared.Console;
 namespace Content.Server.Administration.Commands;
 
 [AdminCommand(AdminFlags.Server)]
-public sealed partial class PanicBunkerCommand : LocalizedCommands
+public sealed class PanicBunkerCommand : LocalizedCommands
 {
     [Dependency] private readonly IConfigurationManager _cfg = default!;
 
@@ -56,7 +56,7 @@ public sealed partial class PanicBunkerCommand : LocalizedCommands
 }
 
 [AdminCommand(AdminFlags.Server)]
-public sealed partial class PanicBunkerDisableWithAdminsCommand : LocalizedCommands
+public sealed class PanicBunkerDisableWithAdminsCommand : LocalizedCommands
 {
     [Dependency] private readonly IConfigurationManager _cfg = default!;
 
@@ -76,7 +76,7 @@ public sealed partial class PanicBunkerDisableWithAdminsCommand : LocalizedComma
 }
 
 [AdminCommand(AdminFlags.Server)]
-public sealed partial class PanicBunkerEnableWithoutAdminsCommand : LocalizedCommands
+public sealed class PanicBunkerEnableWithoutAdminsCommand : LocalizedCommands
 {
     [Dependency] private readonly IConfigurationManager _cfg = default!;
 
@@ -96,7 +96,7 @@ public sealed partial class PanicBunkerEnableWithoutAdminsCommand : LocalizedCom
 }
 
 [AdminCommand(AdminFlags.Server)]
-public sealed partial class PanicBunkerCountDeadminnedCommand : LocalizedCommands
+public sealed class PanicBunkerCountDeadminnedCommand : LocalizedCommands
 {
     [Dependency] private readonly IConfigurationManager _cfg = default!;
 
@@ -116,7 +116,7 @@ public sealed partial class PanicBunkerCountDeadminnedCommand : LocalizedCommand
 }
 
 [AdminCommand(AdminFlags.Server)]
-public sealed partial class PanicBunkerShowReasonCommand : LocalizedCommands
+public sealed class PanicBunkerShowReasonCommand : LocalizedCommands
 {
     [Dependency] private readonly IConfigurationManager _cfg = default!;
 
@@ -136,7 +136,7 @@ public sealed partial class PanicBunkerShowReasonCommand : LocalizedCommands
 }
 
 [AdminCommand(AdminFlags.Server)]
-public sealed partial class PanicBunkerMinAccountAgeCommand : LocalizedCommands
+public sealed class PanicBunkerMinAccountAgeCommand : LocalizedCommands
 {
     [Dependency] private readonly IConfigurationManager _cfg = default!;
 
@@ -168,7 +168,7 @@ public sealed partial class PanicBunkerMinAccountAgeCommand : LocalizedCommands
 }
 
 [AdminCommand(AdminFlags.Server)]
-public sealed partial class PanicBunkerMinOverallHoursCommand : LocalizedCommands
+public sealed class PanicBunkerMinOverallHoursCommand : LocalizedCommands
 {
     [Dependency] private readonly IConfigurationManager _cfg = default!;
 

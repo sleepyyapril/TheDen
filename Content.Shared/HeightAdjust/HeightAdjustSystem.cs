@@ -15,7 +15,7 @@ using Robust.Shared.Physics.Systems;
 
 namespace Content.Shared.HeightAdjust;
 
-public sealed partial class HeightAdjustSystem : EntitySystem
+public sealed class HeightAdjustSystem : EntitySystem
 {
     [Dependency] private readonly SharedPhysicsSystem _physics = default!;
     [Dependency] private readonly SharedContentEyeSystem _eye = default!;

@@ -15,7 +15,7 @@ using Robust.Shared.Player;
 namespace Content.Server.Abilities.Psionics;
 
 
-public sealed partial class AnoigoPowerSystem : EntitySystem
+public sealed class AnoigoPowerSystem : EntitySystem
 {
     [Dependency] private readonly GlimmerSystem _glimmer = default!;
     [Dependency] private readonly SharedPsionicAbilitiesSystem _psionics = default!;
@@ -57,5 +57,5 @@ public sealed partial class AnoigoPowerSystem : EntitySystem
         _audio.PlayEntity("/Audio/psionics/wavy.ogg", Filter.Pvs(target), target, true);
         args.Handled = true;
     }
-    public sealed partial class AnoigoEvent : HandledEntityEventArgs {}
+    public sealed class AnoigoEvent : HandledEntityEventArgs {}
 }

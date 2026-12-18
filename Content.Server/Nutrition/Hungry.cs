@@ -21,7 +21,7 @@ using Robust.Shared.Console;
 namespace Content.Server.Nutrition
 {
     [AdminCommand(AdminFlags.Debug)]
-    public sealed partial class Hungry : IConsoleCommand
+    public sealed class Hungry : IConsoleCommand
     {
         [Dependency] private readonly IEntityManager _entities = default!;
 

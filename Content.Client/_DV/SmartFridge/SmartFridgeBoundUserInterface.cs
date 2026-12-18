@@ -10,7 +10,7 @@ using Content.Shared._DV.SmartFridge;
 
 namespace Content.Client._DV.SmartFridge;
 
-public  SmartFridgeBoundUserInterface : BoundUserInterface
+public sealed class SmartFridgeBoundUserInterface : BoundUserInterface
 {
     private SmartFridgeMenu? _menu;
 

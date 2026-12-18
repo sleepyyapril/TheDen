@@ -15,7 +15,7 @@ namespace Content.Shared.Alert;
 /// A message that calls the click interaction on a alert
 /// </summary>
 [Serializable, NetSerializable]
-public sealed partial class ClickAlertEvent : EntityEventArgs
+public sealed class ClickAlertEvent : EntityEventArgs
 {
     public readonly ProtoId<AlertPrototype> Type;
 

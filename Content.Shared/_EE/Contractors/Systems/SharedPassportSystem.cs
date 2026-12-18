@@ -155,10 +155,10 @@ public class SharedPassportSystem : EntitySystem
     }
 
     [ByRefEvent]
-    public sealed partial class PassportToggleEvent : HandledEntityEventArgs {}
+    public sealed class PassportToggleEvent : HandledEntityEventArgs {}
 
     [ByRefEvent]
-    public sealed partial class PassportProfileUpdatedEvent(HumanoidCharacterProfile profile) : HandledEntityEventArgs
+    public sealed class PassportProfileUpdatedEvent(HumanoidCharacterProfile profile) : HandledEntityEventArgs
     {
         public HumanoidCharacterProfile Profile { get; } = profile;
     }

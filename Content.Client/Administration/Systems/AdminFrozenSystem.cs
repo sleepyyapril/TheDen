@@ -7,6 +7,6 @@ using Content.Shared.Administration;
 
 namespace Content.Client.Administration.Systems;
 
-public  AdminFrozenSystem : SharedAdminFrozenSystem
+public sealed class AdminFrozenSystem : SharedAdminFrozenSystem
 {
 }

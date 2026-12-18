@@ -16,7 +16,7 @@ using RadarConsoleWindow = Content.Client.Shuttles.UI.RadarConsoleWindow;
 namespace Content.Client.Shuttles.BUI;
 
 [UsedImplicitly]
-public  RadarConsoleBoundUserInterface : BoundUserInterface
+public sealed class RadarConsoleBoundUserInterface : BoundUserInterface
 {
     [ViewVariables]
     private RadarConsoleWindow? _window;

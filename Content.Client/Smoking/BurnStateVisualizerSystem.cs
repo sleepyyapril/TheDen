@@ -8,7 +8,7 @@ using Content.Shared.Smoking;
 
 namespace Content.Client.Smoking;
 
-public  BurnStateVisualizerSystem : VisualizerSystem<BurnStateVisualsComponent>
+public sealed class BurnStateVisualizerSystem : VisualizerSystem<BurnStateVisualsComponent>
 {
     protected override void OnAppearanceChange(EntityUid uid, BurnStateVisualsComponent component, ref AppearanceChangeEvent args)
     {

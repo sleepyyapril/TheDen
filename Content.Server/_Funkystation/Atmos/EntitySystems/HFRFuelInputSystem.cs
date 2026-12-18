@@ -11,7 +11,7 @@ using Content.Server._Funkystation.Atmos.HFR.Systems;
 
 namespace Content.Server._Funkystation.Atmos.Systems;
 
-public sealed partial class HFRFuelInputSystem : EntitySystem
+public sealed class HFRFuelInputSystem : EntitySystem
 {
     [Dependency] private readonly SharedMapSystem _mapSystem = default!;
     [Dependency] private readonly SharedTransformSystem _transformSystem = default!;

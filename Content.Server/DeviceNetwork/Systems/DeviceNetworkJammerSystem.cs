@@ -9,7 +9,7 @@ using Robust.Server.GameObjects;
 
 namespace Content.Server.DeviceNetwork.Systems;
 
-public sealed partial class DeviceNetworkJammerSystem : EntitySystem
+public sealed class DeviceNetworkJammerSystem : EntitySystem
 {
     [Dependency] private TransformSystem _transform = default!;
     public override void Initialize()

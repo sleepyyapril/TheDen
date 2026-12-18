@@ -7,7 +7,7 @@ using Content.Shared.Parallax.Biomes;
 
 namespace Content.Client.Parallax;
 
-public  BiomeSystem : SharedBiomeSystem
+public sealed class BiomeSystem : SharedBiomeSystem
 {
 
 }

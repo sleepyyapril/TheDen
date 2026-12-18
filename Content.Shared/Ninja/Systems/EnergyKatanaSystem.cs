@@ -13,7 +13,7 @@ namespace Content.Shared.Ninja.Systems;
 /// <summary>
 /// System for katana binding and dash events. Recalling is handled by the suit.
 /// </summary>
-public sealed partial class EnergyKatanaSystem : EntitySystem
+public sealed class EnergyKatanaSystem : EntitySystem
 {
     [Dependency] private readonly SharedSpaceNinjaSystem _ninja = default!;
 

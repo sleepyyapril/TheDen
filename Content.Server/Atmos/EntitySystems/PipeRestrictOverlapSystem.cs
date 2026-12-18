@@ -27,7 +27,7 @@ namespace Content.Server.Atmos.EntitySystems;
 /// <summary>
 /// This handles restricting pipe-based entities from overlapping outlets/inlets with other entities.
 /// </summary>
-public sealed partial class PipeRestrictOverlapSystem : EntitySystem
+public sealed class PipeRestrictOverlapSystem : EntitySystem
 {
     [Dependency] private readonly IConfigurationManager _cfg = default!;
     [Dependency] private readonly MapSystem _map = default!;

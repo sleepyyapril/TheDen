@@ -16,7 +16,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Server.Research.Disk
 {
-    public sealed partial class ResearchDiskSystem : EntitySystem
+    public sealed class ResearchDiskSystem : EntitySystem
     {
         [Dependency] private readonly IPrototypeManager _prototype = default!;
         [Dependency] private readonly PopupSystem _popupSystem = default!;

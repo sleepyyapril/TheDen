@@ -16,7 +16,7 @@ using Robust.Shared.GameObjects;
 
 namespace Content.Client.Markers;
 
-public  MarkerSystem : EntitySystem
+public sealed class MarkerSystem : EntitySystem
 {
     private bool _markersVisible;
 

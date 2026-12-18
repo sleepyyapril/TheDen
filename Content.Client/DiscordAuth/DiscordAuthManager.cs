@@ -9,7 +9,7 @@ using Robust.Shared.Network;
 
 namespace Content.Client.DiscordAuth;
 
-public  DiscordAuthManager
+public sealed class DiscordAuthManager
 {
     [Dependency] private readonly IClientNetManager _net = default!;
     [Dependency] private readonly IStateManager _state = default!;

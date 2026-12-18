@@ -9,7 +9,7 @@ using Robust.Client.GameObjects;
 
 namespace Content.Client.Nyanotrasen.Kitchen.UI
 {
-    public  DeepFryerBoundUserInterface : BoundUserInterface
+    public sealed class DeepFryerBoundUserInterface : BoundUserInterface
     {
         private DeepFryerWindow? _window;
 

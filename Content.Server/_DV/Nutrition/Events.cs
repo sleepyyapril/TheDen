@@ -15,7 +15,7 @@ namespace Content.Server.Nutrition;
 /// Not to be confused with upstream SliceFoodEvent which doesn't pass the slice entities, and is only raised once.
 /// </remarks>
 [ByRefEvent]
-public sealed partial class FoodSlicedEvent : EntityEventArgs
+public sealed class FoodSlicedEvent : EntityEventArgs
 {
     /// <summary>
     /// Who did the slicing?

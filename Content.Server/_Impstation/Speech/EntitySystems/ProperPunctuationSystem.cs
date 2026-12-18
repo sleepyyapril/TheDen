@@ -7,7 +7,7 @@ using Content.Server.Speech.Components;
 
 namespace Content.Server.Speech.EntitySystems;
 
-public sealed partial class ProperPunctuationSystem : EntitySystem
+public sealed class ProperPunctuationSystem : EntitySystem
 {
     public override void Initialize()
     {

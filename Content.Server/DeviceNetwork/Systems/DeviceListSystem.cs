@@ -22,7 +22,7 @@ using Robust.Shared.Map.Events;
 namespace Content.Server.DeviceNetwork.Systems;
 
 [UsedImplicitly]
-public sealed partial class DeviceListSystem : SharedDeviceListSystem
+public sealed class DeviceListSystem : SharedDeviceListSystem
 {
     [Dependency] private readonly NetworkConfiguratorSystem _configurator = default!;
 

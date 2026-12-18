@@ -26,7 +26,7 @@ using System.Linq;
 
 namespace Content.Server.Atmos.Consoles;
 
-public sealed partial class AtmosMonitoringConsoleSystem : SharedAtmosMonitoringConsoleSystem
+public sealed class AtmosMonitoringConsoleSystem : SharedAtmosMonitoringConsoleSystem
 {
     [Dependency] private readonly UserInterfaceSystem _userInterfaceSystem = default!;
     [Dependency] private readonly SharedMapSystem _sharedMapSystem = default!;

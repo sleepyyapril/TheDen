@@ -16,7 +16,7 @@ namespace Content.Client.Power.Battery;
 /// <seealso cref="BoundUserInterfaceState"/>
 /// <seealso cref="BatteryMenu"/>
 [UsedImplicitly]
-public  BatteryBoundUserInterface : BoundUserInterface, IBuiPreTickUpdate
+public sealed class BatteryBoundUserInterface : BoundUserInterface, IBuiPreTickUpdate
 {
     [Dependency] private readonly IClientGameTiming _gameTiming = null!;
 

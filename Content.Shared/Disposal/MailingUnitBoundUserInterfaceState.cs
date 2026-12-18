@@ -10,7 +10,7 @@ using Robust.Shared.Serialization;
 namespace Content.Shared.Disposal;
 
 [Serializable, NetSerializable]
-public sealed partial class MailingUnitBoundUserInterfaceState : BoundUserInterfaceState, IEquatable<MailingUnitBoundUserInterfaceState>
+public sealed class MailingUnitBoundUserInterfaceState : BoundUserInterfaceState, IEquatable<MailingUnitBoundUserInterfaceState>
 {
     public string? Target;
     public List<string> TargetList;

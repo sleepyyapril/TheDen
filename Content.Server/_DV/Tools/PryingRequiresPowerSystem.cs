@@ -5,7 +5,7 @@ using Content.Shared.Prying.Components;
 
 namespace Content.Server._DV.Tools;
 
-public sealed partial class PryingRequiresPowerSystem : EntitySystem
+public sealed class PryingRequiresPowerSystem : EntitySystem
 {
     [Dependency] private readonly PowerCellSystem _cell = default!;
     [Dependency] private readonly BatterySystem _battery = default!;

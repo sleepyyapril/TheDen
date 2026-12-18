@@ -39,7 +39,7 @@ namespace Content.Server.Objectives.Systems;
 /// <summary>
 /// Handles kill person condition logic and picking random kill targets.
 /// </summary>
-public sealed partial class KillPersonConditionSystem : EntitySystem
+public sealed class KillPersonConditionSystem : EntitySystem
 {
     [Dependency] private readonly EmergencyShuttleSystem _emergencyShuttle = default!;
     [Dependency] private readonly IConfigurationManager _config = default!;

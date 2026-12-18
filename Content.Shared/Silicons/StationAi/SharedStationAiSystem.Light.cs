@@ -27,7 +27,7 @@ public abstract partial class SharedStationAiSystem
 }
 
 [Serializable, NetSerializable]
-public sealed partial class StationAiLightEvent : BaseStationAiAction
+public sealed class StationAiLightEvent : BaseStationAiAction
 {
     public bool Enabled;
 }

@@ -21,7 +21,7 @@ using Robust.Shared.Console;
 namespace Content.Server.Mind.Commands
 {
     [AdminCommand(AdminFlags.Admin)]
-    public sealed partial class MindInfoCommand : IConsoleCommand
+    public sealed class MindInfoCommand : IConsoleCommand
     {
         [Dependency] private readonly IEntityManager _entities = default!;
 

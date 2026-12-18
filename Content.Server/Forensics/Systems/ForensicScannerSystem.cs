@@ -42,7 +42,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Server.Forensics
 {
-    public sealed partial class ForensicScannerSystem : EntitySystem
+    public sealed class ForensicScannerSystem : EntitySystem
     {
         [Dependency] private readonly IGameTiming _gameTiming = default!;
         [Dependency] private readonly SharedDoAfterSystem _doAfterSystem = default!;

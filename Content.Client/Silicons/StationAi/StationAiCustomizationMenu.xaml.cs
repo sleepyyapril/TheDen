@@ -60,7 +60,7 @@ public sealed partial class StationAiCustomizationMenu : FancyWindow
         SendStationAiCustomizationMessageAction?.Invoke(groupProtoId, customizationProtoId);
     }
 
-    private  StationAiCustomizationGroupContainer : BoxContainer
+    private sealed class StationAiCustomizationGroupContainer : BoxContainer
     {
         public StationAiCustomizationGroupContainer
             (StationAiCustomizationGroupPrototype groupPrototype,
@@ -88,7 +88,7 @@ public sealed partial class StationAiCustomizationMenu : FancyWindow
         }
     }
 
-    private  StationAiCustomizationEntryContainer : BoxContainer
+    private sealed class StationAiCustomizationEntryContainer : BoxContainer
     {
         public ProtoId<StationAiCustomizationPrototype> ProtoId;
         public Button SelectButton;

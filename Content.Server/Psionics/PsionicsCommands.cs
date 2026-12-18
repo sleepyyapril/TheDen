@@ -21,7 +21,7 @@ using Robust.Server.Player;
 namespace Content.Server.Psionics;
 
 [AdminCommand(AdminFlags.Logs)]
-public sealed partial class ListPsionicsCommand : LocalizedEntityCommands
+public sealed class ListPsionicsCommand : LocalizedEntityCommands
 {
     public override string Command => "lspsionics";
 
@@ -40,7 +40,7 @@ public sealed partial class ListPsionicsCommand : LocalizedEntityCommands
 }
 
 [AdminCommand(AdminFlags.Fun)]
-public sealed partial class AddPsionicPowerCommand : LocalizedEntityCommands
+public sealed class AddPsionicPowerCommand : LocalizedEntityCommands
 {
     [Dependency] private readonly IEntityManager _entMan = default!;
     [Dependency] private readonly IPlayerManager _playerMan = default!;
@@ -89,7 +89,7 @@ public sealed partial class AddPsionicPowerCommand : LocalizedEntityCommands
 }
 
 [AdminCommand(AdminFlags.Fun)]
-public sealed partial class AddRandomPsionicPowerCommand : LocalizedEntityCommands
+public sealed class AddRandomPsionicPowerCommand : LocalizedEntityCommands
 {
     [Dependency] private readonly IEntityManager _entMan = default!;
     [Dependency] private readonly IPlayerManager _playerMan = default!;
@@ -118,7 +118,7 @@ public sealed partial class AddRandomPsionicPowerCommand : LocalizedEntityComman
 }
 
 [AdminCommand(AdminFlags.Fun)]
-public sealed partial class RemovePsionicPowerCommand : LocalizedEntityCommands
+public sealed class RemovePsionicPowerCommand : LocalizedEntityCommands
 {
     [Dependency] private readonly IEntityManager _entMan = default!;
     [Dependency] private readonly IPlayerManager _playerMan = default!;
@@ -178,7 +178,7 @@ public sealed partial class RemovePsionicPowerCommand : LocalizedEntityCommands
 }
 
 [AdminCommand(AdminFlags.Fun)]
-public sealed partial class RemoveAllPsionicPowersCommand : LocalizedEntityCommands
+public sealed class RemoveAllPsionicPowersCommand : LocalizedEntityCommands
 {
     [Dependency] private readonly IEntityManager _entMan = default!;
     [Dependency] private readonly IPlayerManager _playerMan = default!;

@@ -29,7 +29,7 @@ using static Content.Shared.Administration.Logs.AdminLogsEuiMsg;
 
 namespace Content.Server.Administration.Logs;
 
-public sealed partial class AdminLogsEui : BaseEui
+public sealed class AdminLogsEui : BaseEui
 {
     [Dependency] private readonly IAdminLogManager _adminLogs = default!;
     [Dependency] private readonly IAdminManager _adminManager = default!;

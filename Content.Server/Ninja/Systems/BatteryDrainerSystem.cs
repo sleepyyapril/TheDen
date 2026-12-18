@@ -23,7 +23,7 @@ namespace Content.Server.Ninja.Systems;
 /// <summary>
 /// Handles the doafter and power transfer when draining.
 /// </summary>
-public sealed partial class BatteryDrainerSystem : SharedBatteryDrainerSystem
+public sealed class BatteryDrainerSystem : SharedBatteryDrainerSystem
 {
     [Dependency] private readonly BatterySystem _battery = default!;
     [Dependency] private readonly SharedAudioSystem _audio = default!;

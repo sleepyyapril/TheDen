@@ -14,7 +14,7 @@ using Content.Shared.Chat;
 
 namespace Content.Client.UserInterface.Systems.Chat.Controls;
 
-public  ChannelSelectorButton : ChatPopupButton<ChannelSelectorPopup>
+public sealed class ChannelSelectorButton : ChatPopupButton<ChannelSelectorPopup>
 {
     public event Action<ChatSelectChannel>? OnChannelSelect;
 

@@ -54,7 +54,7 @@ public abstract class UnequipAttemptEventBase : CancellableEntityEventArgs
     }
 }
 
-public sealed partial class BeingUnequippedAttemptEvent : UnequipAttemptEventBase
+public sealed class BeingUnequippedAttemptEvent : UnequipAttemptEventBase
 {
     public BeingUnequippedAttemptEvent(EntityUid unequipee, EntityUid unEquipTarget, EntityUid equipment,
         SlotDefinition slotDefinition) : base(unequipee, unEquipTarget, equipment, slotDefinition)
@@ -62,7 +62,7 @@ public sealed partial class BeingUnequippedAttemptEvent : UnequipAttemptEventBas
     }
 }
 
-public sealed partial class IsUnequippingAttemptEvent : UnequipAttemptEventBase
+public sealed class IsUnequippingAttemptEvent : UnequipAttemptEventBase
 {
     public IsUnequippingAttemptEvent(EntityUid unequipee, EntityUid unEquipTarget, EntityUid equipment,
         SlotDefinition slotDefinition) : base(unequipee, unEquipTarget, equipment, slotDefinition)

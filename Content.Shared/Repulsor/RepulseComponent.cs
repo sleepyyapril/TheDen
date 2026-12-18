@@ -18,7 +18,7 @@ public sealed partial class RepulseComponent : Component
     public TimeSpan StunDuration = TimeSpan.FromSeconds(3);
 }
 
-public sealed partial class BeforeRepulseEvent(EntityUid target) : CancellableEntityEventArgs
+public sealed class BeforeRepulseEvent(EntityUid target) : CancellableEntityEventArgs
 {
     public EntityUid Target = target;
 }

@@ -26,7 +26,7 @@ using Robust.Shared.Enums;
 
 namespace Content.Server.Chat.Commands
 {
-    internal sealed partial class SubtleUtilities
+    internal sealed class SubtleUtilities
     {
         private const string DefaultSubtleColor = "#d3d3ff";
 
@@ -72,7 +72,7 @@ namespace Content.Server.Chat.Commands
     }
 
     [AnyCommand]
-    internal sealed partial class SubtleCommand : IConsoleCommand
+    internal sealed class SubtleCommand : IConsoleCommand
     {
         public string Command => "subtle";
         public string Description => "Perform a subtle action.";
@@ -82,7 +82,7 @@ namespace Content.Server.Chat.Commands
     }
 
     [AnyCommand]
-    internal sealed partial class SubtleDetailedCommand : IConsoleCommand
+    internal sealed class SubtleDetailedCommand : IConsoleCommand
     {
         public string Command => "subtledetailed";
         public string Description => "Perform a subtle action with your own color and option for whether there's a space between name and message.";

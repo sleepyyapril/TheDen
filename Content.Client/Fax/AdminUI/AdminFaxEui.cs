@@ -13,7 +13,7 @@ using JetBrains.Annotations;
 namespace Content.Client.Fax.AdminUI;
 
 [UsedImplicitly]
-public  AdminFaxEui : BaseEui
+public sealed class AdminFaxEui : BaseEui
 {
     private readonly AdminFaxWindow _window;
 

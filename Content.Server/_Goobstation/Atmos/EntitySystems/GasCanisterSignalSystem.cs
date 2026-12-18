@@ -16,7 +16,7 @@ namespace Content.Goobstation.Server.Atmos.EntitySystems;
 /// <summary>
 /// Handles control signals for automated gas canisters.
 /// </summary>
-public sealed partial class GasCanisterSignalSystem : EntitySystem
+public sealed class GasCanisterSignalSystem : EntitySystem
 {
     public override void Initialize()
     {

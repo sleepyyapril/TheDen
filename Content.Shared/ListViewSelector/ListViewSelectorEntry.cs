@@ -17,7 +17,7 @@ public enum ListViewSelectorUiKey
 }
 
 [Serializable, NetSerializable]
-public sealed partial class ListViewSelectorState(
+public sealed class ListViewSelectorState(
     List<ListViewSelectorEntry> items,
     Dictionary<string, object>? metaData = null) : BoundUserInterfaceState
 {
@@ -26,7 +26,7 @@ public sealed partial class ListViewSelectorState(
 }
 
 [Serializable, NetSerializable]
-public sealed partial class ListViewItemSelectedMessage(
+public sealed class ListViewItemSelectedMessage(
     ListViewSelectorEntry selectedItem,
     int index,
     Dictionary<string, object> metaData = default!)

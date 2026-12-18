@@ -13,7 +13,7 @@ using Robust.Client.Graphics;
 
 namespace Content.Client.Pinpointer;
 
-public  PinpointerSystem : SharedPinpointerSystem
+public sealed class PinpointerSystem : SharedPinpointerSystem
 {
     [Dependency] private readonly IEyeManager _eyeManager = default!;
 

@@ -14,7 +14,7 @@ using Robust.Shared.Console;
 namespace Content.Client.Commands;
 
 [UsedImplicitly]
-internal  AtvRangeCommand : LocalizedCommands
+internal sealed class AtvRangeCommand : LocalizedCommands
 {
     [Dependency] private readonly IEntitySystemManager _entitySystemManager = default!;
 
@@ -51,7 +51,7 @@ internal  AtvRangeCommand : LocalizedCommands
 }
 
 [UsedImplicitly]
-internal  AtvModeCommand : LocalizedCommands
+internal sealed class AtvModeCommand : LocalizedCommands
 {
     [Dependency] private readonly IEntitySystemManager _entitySystemManager = default!;
 
@@ -110,7 +110,7 @@ internal  AtvModeCommand : LocalizedCommands
 }
 
 [UsedImplicitly]
-internal  AtvCBMCommand : LocalizedCommands
+internal sealed class AtvCBMCommand : LocalizedCommands
 {
     [Dependency] private readonly IEntitySystemManager _entitySystemManager = default!;
 

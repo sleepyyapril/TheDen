@@ -29,7 +29,7 @@ public enum BarSignUiKey : byte
 }
 
 [Serializable, NetSerializable]
-public sealed partial class SetBarSignMessage(ProtoId<BarSignPrototype> sign) : BoundUserInterfaceMessage
+public sealed class SetBarSignMessage(ProtoId<BarSignPrototype> sign) : BoundUserInterfaceMessage
 {
     public ProtoId<BarSignPrototype> Sign = sign;
 }

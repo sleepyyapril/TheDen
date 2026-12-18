@@ -23,7 +23,7 @@ using Content.Shared.Smoking.Components;
 
 namespace Content.Server.Light.EntitySystems
 {
-    public sealed partial class MatchboxSystem : EntitySystem
+    public sealed class MatchboxSystem : EntitySystem
     {
         [Dependency] private readonly MatchstickSystem _stickSystem = default!;
 

@@ -12,7 +12,7 @@ using System.Linq;
 
 namespace Content.Server.Damage.Systems;
 
-public sealed partial class DamageOnHitSystem : EntitySystem
+public sealed class DamageOnHitSystem : EntitySystem
 {
     [Dependency] private readonly DamageableSystem _damageableSystem = default!;
     private readonly Random _random = new Random();

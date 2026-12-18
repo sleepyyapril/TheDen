@@ -9,7 +9,7 @@ using Content.Shared.Interaction.Events;
 
 namespace Content.Shared.Interaction
 {
-    public sealed partial class NoNormalInteractionSystem : EntitySystem
+    public sealed class NoNormalInteractionSystem : EntitySystem
     {
         public override void Initialize()
         {

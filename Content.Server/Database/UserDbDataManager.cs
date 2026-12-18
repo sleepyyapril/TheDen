@@ -32,7 +32,7 @@ namespace Content.Server.Database;
 /// Actual loading code is handled by separate managers such as <see cref="IServerPreferencesManager"/>.
 /// This manager is simply a centralized "is loading done" controller for other code to rely on.
 /// </remarks>
-public sealed partial class UserDbDataManager : IPostInjectInit
+public sealed class UserDbDataManager : IPostInjectInit
 {
     [Dependency] private readonly IServerPreferencesManager _prefs = default!;
     [Dependency] private readonly ILogManager _logManager = default!;
@@ -166,7 +166,7 @@ public sealed partial class UserDbDataManager : IPostInjectInit
         _onPlayerDisconnect.Add(action);
     }
 
-    private sealed partial record UserData(CancellationTokenSource Cancel, Task Task);
+    private sealed record UserData(CancellationTokenSource Cancel, Task Task);
 
     public delegate Task OnLoadPlayer(ICommonSession player, CancellationToken cancel);
 

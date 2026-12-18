@@ -9,7 +9,7 @@ using Robust.Shared.Console;
 
 namespace Content.Client.Shuttles.Commands;
 
-public  ShowEmergencyShuttleCommand : IConsoleCommand
+public sealed class ShowEmergencyShuttleCommand : IConsoleCommand
 {
     public string Command => "showemergencyshuttle";
     public string Description => "Shows the expected position of the emergency shuttle";

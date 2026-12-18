@@ -10,7 +10,7 @@ using Content.Shared.Magic.Events;
 
 namespace Content.Server.Xenoarchaeology.XenoArtifacts.Effects.Systems;
 
-public sealed partial class KnockArtifactSystem : EntitySystem
+public sealed class KnockArtifactSystem : EntitySystem
 {
     /// <inheritdoc/>
     public override void Initialize()

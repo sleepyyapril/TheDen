@@ -12,7 +12,7 @@ using Content.Client.UserInterface.Systems.WhitelistWindow.Controls;
 namespace Content.Client.UserInterface.Systems.WhitelistWindow;
 
 [UsedImplicitly]
-public  WhitelistDenialUIController : UIController
+public sealed class WhitelistDenialUIController : UIController
 {
     public override void Initialize()
     {

@@ -12,7 +12,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Client.AlertLevel;
 
-public  AlertLevelDisplaySystem : EntitySystem
+public sealed class AlertLevelDisplaySystem : EntitySystem
 {
     public override void Initialize()
     {

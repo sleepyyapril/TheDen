@@ -474,14 +474,14 @@ public partial class SharedGunSystem
     }
 
     [Serializable, NetSerializable]
-    protected sealed partial class RevolverAmmoProviderComponentState : ComponentState
+    protected sealed class RevolverAmmoProviderComponentState : ComponentState
     {
         public int CurrentIndex;
         public List<NetEntity?> AmmoSlots = default!;
         public bool?[] Chambers = default!;
     }
 
-    public sealed partial class RevolverSpinEvent : EntityEventArgs
+    public sealed class RevolverSpinEvent : EntityEventArgs
     {
 
     }

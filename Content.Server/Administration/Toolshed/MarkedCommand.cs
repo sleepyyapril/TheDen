@@ -10,7 +10,7 @@ using Robust.Shared.Toolshed;
 namespace Content.Server.Administration.Toolshed;
 
 [ToolshedCommand, AnyCommand]
-public sealed partial class MarkedCommand : ToolshedCommand
+public sealed class MarkedCommand : ToolshedCommand
 {
     [CommandImplementation]
     public IEnumerable<EntityUid> Marked(IInvocationContext ctx)

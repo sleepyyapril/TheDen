@@ -9,7 +9,7 @@ using Robust.Shared.Serialization;
 namespace Content.Shared._Goobstation.Administration;
 
 [Serializable, NetSerializable]
-public sealed partial class TimeTransferPanelEuiState : EuiStateBase
+public sealed class TimeTransferPanelEuiState : EuiStateBase
 {
     public bool HasFlag { get; }
 
@@ -20,7 +20,7 @@ public sealed partial class TimeTransferPanelEuiState : EuiStateBase
 }
 
 [Serializable, NetSerializable]
-public sealed partial class TimeTransferEuiMessage : EuiMessageBase
+public sealed class TimeTransferEuiMessage : EuiMessageBase
 {
     public string PlayerId { get; }
     public List<TimeTransferData> TimeData { get; }
@@ -36,7 +36,7 @@ public sealed partial class TimeTransferEuiMessage : EuiMessageBase
 }
 
 [Serializable, NetSerializable]
-public sealed partial class TimeTransferWarningEuiMessage : EuiMessageBase
+public sealed class TimeTransferWarningEuiMessage : EuiMessageBase
 {
     public string Message { get; }
     public Color WarningColor { get; }

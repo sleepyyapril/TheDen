@@ -23,7 +23,7 @@ using Robust.Shared.Random;
 
 namespace Content.Server.Botany.Systems;
 
-public sealed partial class SeedExtractorSystem : EntitySystem
+public sealed class SeedExtractorSystem : EntitySystem
 {
     [Dependency] private readonly IRobustRandom _random = default!;
     [Dependency] private readonly PopupSystem _popupSystem = default!;

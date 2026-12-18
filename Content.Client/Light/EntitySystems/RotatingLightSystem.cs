@@ -14,7 +14,7 @@ using Robust.Shared.Animations;
 
 namespace Content.Client.Light.EntitySystems;
 
-public  RotatingLightSystem : SharedRotatingLightSystem
+public sealed class RotatingLightSystem : SharedRotatingLightSystem
 {
     [Dependency] private readonly AnimationPlayerSystem _animations = default!;
 

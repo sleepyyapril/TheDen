@@ -175,7 +175,7 @@ namespace Content.Server.Kitchen.Components
         public bool CanMicrowaveIdsSafely = true;
     }
 
-    public sealed partial class BeingMicrowavedEvent : HandledEntityEventArgs
+    public sealed class BeingMicrowavedEvent : HandledEntityEventArgs
     {
         public EntityUid Microwave;
         public EntityUid? User;

@@ -48,7 +48,7 @@ using Content.Shared.StationRecords;
 
 namespace Content.Server.Access.Systems;
 
-public sealed partial class IdCardSystem : SharedIdCardSystem
+public sealed class IdCardSystem : SharedIdCardSystem
 {
     [Dependency] private readonly PopupSystem _popupSystem = default!;
     [Dependency] private readonly IRobustRandom _random = default!;

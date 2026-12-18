@@ -16,9 +16,9 @@ SPDX-License-Identifier: MIT
     <ServerGarbageCollection>True</ServerGarbageCollection>
   </PropertyGroup>
 
-  <Import Project="../MSBuild/Content.props" />
-  <Import Project="..\RobustToolbox\MSBuild\Robust.Properties.targets" />
+  <ItemGroup>
+    <ProjectReference Include="..\RobustToolbox\Robust.Packaging\Robust.Packaging.csproj" />
+  </ItemGroup>
 
-  <Import Project="..\RobustToolbox\Imports\Shared.props" />
-  <Import Project="..\RobustToolbox\Imports\Packaging.props" />
+  <Import Project="..\RobustToolbox\MSBuild\Robust.Properties.targets" />
 </Project>

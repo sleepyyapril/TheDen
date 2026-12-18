@@ -40,7 +40,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Server.Medical
 {
-    public sealed partial class VomitSystem : EntitySystem
+    public sealed class VomitSystem : EntitySystem
     {
         [Dependency] private readonly IPrototypeManager _proto = default!;
         [Dependency] private readonly AudioSystem _audio = default!;

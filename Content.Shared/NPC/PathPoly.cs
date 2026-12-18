@@ -19,7 +19,7 @@ namespace Content.Shared.NPC;
 /// A path poly to be used for networked debug purposes.
 /// </summary>
 [Serializable, NetSerializable]
-public sealed partial class DebugPathPoly
+public sealed class DebugPathPoly
 {
     public NetEntity GraphUid;
     public Vector2i ChunkOrigin;
@@ -31,7 +31,7 @@ public sealed partial class DebugPathPoly
 }
 
 [Serializable, NetSerializable]
-public sealed partial class DebugPathPolyNeighbor
+public sealed class DebugPathPolyNeighbor
 {
     public NetCoordinates Coordinates;
 }

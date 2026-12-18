@@ -14,7 +14,7 @@ using Content.Shared._Goobstation.Factory.Filters;
 
 namespace Content.Goobstation.Server.Factory.Filters;
 
-public sealed partial class PressureFilterSystem : EntitySystem
+public sealed class PressureFilterSystem : EntitySystem
 {
     public override void Initialize()
     {

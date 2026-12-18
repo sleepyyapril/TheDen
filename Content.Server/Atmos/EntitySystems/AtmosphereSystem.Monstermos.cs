@@ -713,7 +713,7 @@ namespace Content.Server.Atmos.EntitySystems
                 PryTile(ent, tile.GridIndices);
         }
 
-        private sealed partial class TileAtmosphereComparer : IComparer<TileAtmosphere?>
+        private sealed class TileAtmosphereComparer : IComparer<TileAtmosphere?>
         {
             public int Compare(TileAtmosphere? a, TileAtmosphere? b)
             {

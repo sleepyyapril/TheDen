@@ -23,7 +23,7 @@ namespace Content.Server.Research.Systems;
 /// Handles UI and state receiving for the robotics control console.
 /// <c>BorgTransponderComponent<c/> broadcasts state from the station's borgs to consoles.
 /// </summary>
-public sealed partial class RoboticsConsoleSystem : SharedRoboticsConsoleSystem
+public sealed class RoboticsConsoleSystem : SharedRoboticsConsoleSystem
 {
     [Dependency] private readonly DeviceNetworkSystem _deviceNetwork = default!;
     [Dependency] private readonly IAdminLogManager _adminLogger = default!;

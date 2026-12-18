@@ -15,12 +15,12 @@ public enum ReverseEngineeringMachineUiKey : byte
 }
 
 [Serializable, NetSerializable]
-public sealed partial class ReverseEngineeringMachineScanButtonPressedMessage : BoundUserInterfaceMessage
+public sealed class ReverseEngineeringMachineScanButtonPressedMessage : BoundUserInterfaceMessage
 {
 }
 
 [Serializable, NetSerializable]
-public sealed partial class ReverseEngineeringMachineSafetyButtonToggledMessage : BoundUserInterfaceMessage
+public sealed class ReverseEngineeringMachineSafetyButtonToggledMessage : BoundUserInterfaceMessage
 {
     public bool Safety;
 
@@ -31,7 +31,7 @@ public sealed partial class ReverseEngineeringMachineSafetyButtonToggledMessage 
 }
 
 [Serializable, NetSerializable]
-public sealed partial class ReverseEngineeringMachineAutoScanButtonToggledMessage : BoundUserInterfaceMessage
+public sealed class ReverseEngineeringMachineAutoScanButtonToggledMessage : BoundUserInterfaceMessage
 {
     public bool AutoScan;
 
@@ -42,18 +42,18 @@ public sealed partial class ReverseEngineeringMachineAutoScanButtonToggledMessag
 }
 
 [Serializable, NetSerializable]
-public sealed partial class ReverseEngineeringMachineStopButtonPressedMessage : BoundUserInterfaceMessage
+public sealed class ReverseEngineeringMachineStopButtonPressedMessage : BoundUserInterfaceMessage
 {
 }
 
 [Serializable, NetSerializable]
-public sealed partial class ReverseEngineeringMachineEjectButtonPressedMessage : BoundUserInterfaceMessage
+public sealed class ReverseEngineeringMachineEjectButtonPressedMessage : BoundUserInterfaceMessage
 {
 }
 
 
 [Serializable, NetSerializable]
-public sealed partial class ReverseEngineeringMachineScanUpdateState : BoundUserInterfaceState
+public sealed class ReverseEngineeringMachineScanUpdateState : BoundUserInterfaceState
 {
     public NetEntity? Target;
 

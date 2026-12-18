@@ -14,7 +14,7 @@ using Robust.Shared.Random;
 
 namespace Content.Server._Lavaland.Weather.Gamerule;
 
-public sealed partial class LavalandStormSchedulerRule : GameRuleSystem<LavalandStormSchedulerRuleComponent>
+public sealed class LavalandStormSchedulerRule : GameRuleSystem<LavalandStormSchedulerRuleComponent>
 {
     [Dependency] private readonly IPrototypeManager _proto = default!;
     [Dependency] private readonly IRobustRandom _random = default!;

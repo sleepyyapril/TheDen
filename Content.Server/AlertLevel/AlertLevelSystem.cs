@@ -30,7 +30,7 @@ using Content.Server.Announcements.Systems;
 
 namespace Content.Server.AlertLevel;
 
-public sealed partial class AlertLevelSystem : EntitySystem
+public sealed class AlertLevelSystem : EntitySystem
 {
     [Dependency] private readonly IConfigurationManager _cfg = default!;
     [Dependency] private readonly IPrototypeManager _prototypeManager = default!;
@@ -191,9 +191,9 @@ public sealed partial class AlertLevelSystem : EntitySystem
     }
 }
 
-public sealed partial class AlertLevelDelayFinishedEvent : EntityEventArgs;
-public sealed partial class AlertLevelPrototypeReloadedEvent : EntityEventArgs;
-public sealed partial class AlertLevelChangedEvent(EntityUid station, string alertLevel) : EntityEventArgs
+public sealed class AlertLevelDelayFinishedEvent : EntityEventArgs;
+public sealed class AlertLevelPrototypeReloadedEvent : EntityEventArgs;
+public sealed class AlertLevelChangedEvent(EntityUid station, string alertLevel) : EntityEventArgs
 {
     public EntityUid Station { get; } = station;
     public string AlertLevel { get; } = alertLevel;

@@ -929,7 +929,7 @@ namespace Content.Server.Administration.Systems
         /// <summary>
         ///  Class specifically for holding information regarding existing Discord embeds
         /// </summary>
-        private sealed partial class DiscordRelayInteraction
+        private sealed class DiscordRelayInteraction
         {
             public string? Id;
 
@@ -954,7 +954,7 @@ namespace Content.Server.Administration.Systems
         }
     }
 
-    public sealed partial class AHelpMessageParams
+    public sealed class AHelpMessageParams
     {
         public string Username { get; set; }
         public string Message { get; set; }
@@ -989,7 +989,7 @@ namespace Content.Server.Administration.Systems
         }
     }
 
-    public sealed partial class BwoinkParams
+    public sealed class BwoinkParams
     {
         public SharedBwoinkSystem.BwoinkTextMessage Message { get; set; }
         public NetUserId SenderId { get; set; }

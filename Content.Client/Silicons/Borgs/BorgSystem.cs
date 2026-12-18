@@ -13,7 +13,7 @@ using Robust.Shared.Containers;
 namespace Content.Client.Silicons.Borgs;
 
 /// <inheritdoc/>
-public  BorgSystem : SharedBorgSystem
+public sealed class BorgSystem : SharedBorgSystem
 {
     [Dependency] private readonly AppearanceSystem _appearance = default!;
 

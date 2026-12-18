@@ -25,7 +25,7 @@ using Robust.Shared.Enums;
 namespace Content.Server.Chat.Commands
 {
     [AnyCommand]
-    internal sealed partial class SubtleOOCCommand : IConsoleCommand
+    internal sealed class SubtleOOCCommand : IConsoleCommand
     {
         public string Command => "subtleooc";
         public string Description => "Perform a subtle OOC action.";

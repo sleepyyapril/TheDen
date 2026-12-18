@@ -57,7 +57,7 @@ using Robust.Shared.Configuration;
 namespace Content.Client.Examine
 {
     [UsedImplicitly]
-    public  ExamineSystem : ExamineSystemShared
+    public sealed class ExamineSystem : ExamineSystemShared
     {
         [Dependency] private readonly IUserInterfaceManager _userInterfaceManager = default!;
         [Dependency] private readonly IPlayerManager _playerManager = default!;
@@ -469,7 +469,7 @@ namespace Content.Client.Examine
     /// <summary>
     /// An entity was examined on the client.
     /// </summary>
-    public  ClientExaminedEvent : EntityEventArgs
+    public sealed class ClientExaminedEvent : EntityEventArgs
     {
         /// <summary>
         ///     The entity performing the examining.

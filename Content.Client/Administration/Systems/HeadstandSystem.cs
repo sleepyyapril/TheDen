@@ -8,7 +8,7 @@ using Robust.Client.GameObjects;
 
 namespace Content.Client.Administration.Systems;
 
-public  HeadstandSystem : EntitySystem
+public sealed class HeadstandSystem : EntitySystem
 {
     public override void Initialize()
     {

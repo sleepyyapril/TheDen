@@ -8,7 +8,7 @@ using Content.Server.GameTicking.Rules;
 
 namespace Content.Server.Antag;
 
-public sealed partial class AntagRandomSpawnSystem : GameRuleSystem<AntagRandomSpawnComponent>
+public sealed class AntagRandomSpawnSystem : GameRuleSystem<AntagRandomSpawnComponent>
 {
     [Dependency] private readonly SharedTransformSystem _transform = default!;
 

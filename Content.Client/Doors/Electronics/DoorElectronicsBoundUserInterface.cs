@@ -12,7 +12,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Client.Doors.Electronics;
 
-public  DoorElectronicsBoundUserInterface : BoundUserInterface
+public sealed class DoorElectronicsBoundUserInterface : BoundUserInterface
 {
     [Dependency] private readonly IPrototypeManager _prototypeManager = default!;
 

@@ -18,7 +18,7 @@ using Robust.Shared.Random;
 
 namespace Content.Server.Chemistry.EntitySystems;
 
-public sealed partial class SolutionRandomFillSystem : EntitySystem
+public sealed class SolutionRandomFillSystem : EntitySystem
 {
     [Dependency] private readonly SolutionContainerSystem _solutionsSystem = default!;
     [Dependency] private readonly IPrototypeManager _proto = default!;

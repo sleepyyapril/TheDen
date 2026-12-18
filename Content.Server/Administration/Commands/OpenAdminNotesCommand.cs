@@ -13,7 +13,7 @@ using Robust.Shared.Console;
 namespace Content.Server.Administration.Commands;
 
 [AdminCommand(AdminFlags.ViewNotes)]
-public sealed partial class OpenAdminNotesCommand : IConsoleCommand
+public sealed class OpenAdminNotesCommand : IConsoleCommand
 {
     public const string CommandName = "adminnotes";
 

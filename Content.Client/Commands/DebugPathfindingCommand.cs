@@ -20,7 +20,7 @@ using System.Linq;
 namespace Content.Client.Commands;
 
 [UsedImplicitly]
-public  DebugPathfindingCommand : LocalizedCommands
+public sealed class DebugPathfindingCommand : LocalizedCommands
 {
     [Dependency] private readonly IEntitySystemManager _entitySystemManager = default!;
 

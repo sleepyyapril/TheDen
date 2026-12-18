@@ -11,7 +11,7 @@ using Content.Shared.Body.Systems;
 
 namespace Content.Server.Floofstation.Traits;
 
-public sealed partial class VampirismSystem : EntitySystem
+public sealed class VampirismSystem : EntitySystem
 {
     [Dependency] private readonly SharedBodySystem _body = default!;
 

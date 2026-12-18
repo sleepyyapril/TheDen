@@ -14,7 +14,7 @@ using Robust.Shared.Serialization;
 namespace Content.Shared.Administration;
 
 [Serializable, NetSerializable]
-public sealed partial class BanPanelEuiState : EuiStateBase
+public sealed class BanPanelEuiState : EuiStateBase
 {
     public string PlayerName { get; set; }
     public bool HasBan { get; set; }
@@ -29,7 +29,7 @@ public sealed partial class BanPanelEuiState : EuiStateBase
 public static class BanPanelEuiStateMsg
 {
     [Serializable, NetSerializable]
-    public sealed partial class CreateBanRequest : EuiMessageBase
+    public sealed class CreateBanRequest : EuiMessageBase
     {
         public string? Player { get; set; }
         public string? IpAddress { get; set; }
@@ -58,7 +58,7 @@ public static class BanPanelEuiStateMsg
     }
 
     [Serializable, NetSerializable]
-    public sealed partial class GetPlayerInfoRequest : EuiMessageBase
+    public sealed class GetPlayerInfoRequest : EuiMessageBase
     {
         public string PlayerUsername { get; set; }
 

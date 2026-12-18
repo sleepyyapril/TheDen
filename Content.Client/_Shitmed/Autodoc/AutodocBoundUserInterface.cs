@@ -9,7 +9,7 @@ using Robust.Client.Player;
 
 namespace Content.Client._Shitmed.Autodoc;
 
-public  AutodocBoundUserInterface : BoundUserInterface
+public sealed class AutodocBoundUserInterface : BoundUserInterface
 {
     [Dependency] private readonly IEntityManager _entMan = default!;
     [Dependency] private readonly IPlayerManager _player = default!;

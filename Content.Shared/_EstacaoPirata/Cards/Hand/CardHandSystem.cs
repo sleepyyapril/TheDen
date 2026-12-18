@@ -24,7 +24,7 @@ namespace Content.Shared._EstacaoPirata.Cards.Hand;
 /// This handles...
 /// </summary>
 
-public sealed partial class CardHandSystem : EntitySystem
+public sealed class CardHandSystem : EntitySystem
 {
     [ValidatePrototypeId<EntityPrototype>]
     public readonly EntProtoId CardHandBaseName = "CardHandBase";

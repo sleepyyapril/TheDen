@@ -39,7 +39,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Server.Temperature.Systems;
 
-public sealed partial class TemperatureSystem : EntitySystem
+public sealed class TemperatureSystem : EntitySystem
 {
     [Dependency] private readonly AlertsSystem _alerts = default!;
     [Dependency] private readonly AtmosphereSystem _atmosphere = default!;

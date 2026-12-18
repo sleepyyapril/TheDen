@@ -8,7 +8,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Goobstation.UIKit.UserInterface.RichText;
 
-public  TextureTag : BaseTextureTag
+public sealed class TextureTag : BaseTextureTag
 {
     public override string Name => "tex";
 

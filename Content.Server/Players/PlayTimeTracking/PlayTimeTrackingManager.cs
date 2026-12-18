@@ -459,7 +459,7 @@ public sealed partial class PlayTimeTrackingManager : ISharedPlaytimeManager, IP
     /// <summary>
     /// Play time info for a particular player.
     /// </summary>
-    private sealed partial class PlayTimeData
+    private sealed class PlayTimeData
     {
         // Queued update flags
         public bool IsDirty;

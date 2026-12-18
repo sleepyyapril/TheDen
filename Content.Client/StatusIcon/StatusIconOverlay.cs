@@ -22,7 +22,7 @@ using System.Numerics;
 
 namespace Content.Client.StatusIcon;
 
-public  StatusIconOverlay : Overlay
+public sealed class StatusIconOverlay : Overlay
 {
     [Dependency] private readonly IEntityManager _entity = default!;
     [Dependency] private readonly IPrototypeManager _prototype = default!;

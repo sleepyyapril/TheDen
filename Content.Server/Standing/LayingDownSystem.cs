@@ -19,7 +19,7 @@ using Robust.Shared.Player;
 
 namespace Content.Server.Standing;
 
-public sealed partial class LayingDownSystem : SharedLayingDownSystem
+public sealed class LayingDownSystem : SharedLayingDownSystem
 {
     [Dependency] private readonly INetConfigurationManager _cfg = default!;
     [Dependency] private readonly EntityManager _entMan = default!;

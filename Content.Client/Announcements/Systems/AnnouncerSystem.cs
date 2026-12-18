@@ -17,7 +17,7 @@ using Robust.Shared.Configuration;
 
 namespace Content.Client.Announcements.Systems;
 
-public  AnnouncerSystem : SharedAnnouncerSystem
+public sealed class AnnouncerSystem : SharedAnnouncerSystem
 {
     [Dependency] private readonly IPlayerManager _player = default!;
     [Dependency] private readonly IConfigurationManager _config = default!;

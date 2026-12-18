@@ -7,7 +7,7 @@ using Content.Server.Speech.Components;
 
 namespace Content.Server.Speech.EntitySystems;
 
-public sealed partial class SharpInflectionSystem : EntitySystem
+public sealed class SharpInflectionSystem : EntitySystem
 {
     // @formatter:off
     private static readonly Regex RegexEndsWithExclamation = new(@"[!]+$");

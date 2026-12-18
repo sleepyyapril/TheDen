@@ -30,7 +30,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Server._Imp.Drone
 {
-    public sealed partial class DroneSystem : SharedDroneSystem
+    public sealed class DroneSystem : SharedDroneSystem
     {
         [Dependency] private readonly BodySystem _bodySystem = default!;
         [Dependency] private readonly PopupSystem _popupSystem = default!;

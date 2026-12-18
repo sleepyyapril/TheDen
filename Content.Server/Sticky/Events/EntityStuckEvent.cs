@@ -33,7 +33,7 @@ public partial record struct AttemptEntityUnstickEvent(EntityUid Target, EntityU
 /// <summary>
 ///     Risen on sticky entity when it was stuck to other entity.
 /// </summary>
-public sealed partial class EntityStuckEvent : EntityEventArgs
+public sealed class EntityStuckEvent : EntityEventArgs
 {
     /// <summary>
     ///     Entity that was used as a surface for sticky object.
@@ -55,7 +55,7 @@ public sealed partial class EntityStuckEvent : EntityEventArgs
 /// <summary>
 ///     Risen on sticky entity when it was unstuck from other entity.
 /// </summary>
-public sealed partial class EntityUnstuckEvent : EntityEventArgs
+public sealed class EntityUnstuckEvent : EntityEventArgs
 {
     /// <summary>
     ///     Entity that was used as a surface for sticky object.

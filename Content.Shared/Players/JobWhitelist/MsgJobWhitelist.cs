@@ -13,7 +13,7 @@ using Robust.Shared.Serialization;
 
 namespace Content.Shared.Players.JobWhitelist;
 
-public sealed partial class MsgJobWhitelist : NetMessage
+public sealed class MsgJobWhitelist : NetMessage
 {
     public override MsgGroups MsgGroup => MsgGroups.EntityEvent;
 

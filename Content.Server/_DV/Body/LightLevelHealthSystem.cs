@@ -11,7 +11,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Server._DV.Body;
 
-public sealed partial class LightLevelHealthSystem : SharedLightLevelHealthSystem
+public sealed class LightLevelHealthSystem : SharedLightLevelHealthSystem
 {
     [Dependency] private readonly IGameTiming _timing = default!;
     [Dependency] private readonly MobStateSystem _mobState = default!;

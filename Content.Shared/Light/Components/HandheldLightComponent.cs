@@ -74,7 +74,7 @@ public sealed partial class HandheldLightComponent : Component
     public string RadiatingBehaviourId { get; set; } = string.Empty;
 
     [Serializable, NetSerializable]
-    public sealed partial class HandheldLightComponentState : ComponentState
+    public sealed class HandheldLightComponentState : ComponentState
     {
         public byte? Charge { get; }
 

@@ -10,7 +10,7 @@ using Content.Shared._DV.VendingMachines;
 
 namespace Content.Server._DV.VendingMachines;
 
-public sealed partial class ShopVendorSystem : SharedShopVendorSystem
+public sealed class ShopVendorSystem : SharedShopVendorSystem
 {
     [Dependency] private readonly SpeakOnUIClosedSystem _speakOnUIClosed = default!;
 

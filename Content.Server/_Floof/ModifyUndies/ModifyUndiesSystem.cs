@@ -27,7 +27,7 @@ namespace Content.Server.FloofStation.ModifyUndies;
 /// This is a component that lets you show/hide specific underwear slots.
 ///
 /// </summary>
-public sealed partial class ModifyUndiesSystem : EntitySystem
+public sealed class ModifyUndiesSystem : EntitySystem
 {
     [Dependency] private readonly MarkingManager _markingManager = default!;
     [Dependency] private readonly SharedPopupSystem _popupSystem = default!;

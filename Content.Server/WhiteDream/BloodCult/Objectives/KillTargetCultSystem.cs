@@ -12,7 +12,7 @@ using Content.Shared.Objectives.Components;
 
 namespace Content.Server.WhiteDream.BloodCult.Objectives;
 
-public sealed partial class KillTargetCultSystem : EntitySystem
+public sealed class KillTargetCultSystem : EntitySystem
 {
     [Dependency] private readonly BloodCultRuleSystem _cultRule = default!;
     [Dependency] private readonly JobSystem _job = default!;

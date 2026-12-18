@@ -27,7 +27,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Server.NPC.HTN;
 
-public sealed partial class HTNSystem : EntitySystem
+public sealed class HTNSystem : EntitySystem
 {
     [Dependency] private readonly IAdminManager _admin = default!;
     [Dependency] private readonly IPrototypeManager _prototypeManager = default!;

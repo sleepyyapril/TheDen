@@ -10,7 +10,7 @@ using Robust.Client.UserInterface;
 
 namespace Content.Client.Robotics.UI;
 
-public  RoboticsConsoleBoundUserInterface : BoundUserInterface
+public sealed class RoboticsConsoleBoundUserInterface : BoundUserInterface
 {
     [ViewVariables]
     public RoboticsConsoleWindow _window = default!;

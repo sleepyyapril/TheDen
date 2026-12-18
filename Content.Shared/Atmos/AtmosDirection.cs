@@ -207,5 +207,5 @@ namespace Content.Shared.Atmos
         }
     }
 
-    public sealed partial class AtmosDirectionFlags { }
+    public sealed class AtmosDirectionFlags { }
 }

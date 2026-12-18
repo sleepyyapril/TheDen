@@ -10,7 +10,7 @@ using Robust.Client.Player;
 
 namespace Content.Client.Chat
 {
-    public  PsionicChatUpdateSystem : EntitySystem
+    public sealed class PsionicChatUpdateSystem : EntitySystem
     {
         [Dependency] private readonly IChatManager _chatManager = default!;
         [Dependency] private readonly IPlayerManager _playerManager = default!;

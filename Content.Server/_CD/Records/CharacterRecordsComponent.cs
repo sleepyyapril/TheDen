@@ -29,7 +29,7 @@ public sealed partial class CharacterRecordsComponent : Component
     }
 }
 
-public sealed partial record CharacterRecordKey
+public sealed record CharacterRecordKey
 {
     public EntityUid Station { get; init; }
     public uint Index { get; init; }

@@ -12,7 +12,7 @@ public interface IChatCensor
     public bool Censor(string input, out string output, char replaceWith = '*');
 }
 
-public sealed partial class CompoundChatCensor(IEnumerable<IChatCensor> censors) : IChatCensor
+public sealed class CompoundChatCensor(IEnumerable<IChatCensor> censors) : IChatCensor
 {
     public bool Censor(string input, out string output, char replaceWith = '*')
     {
@@ -32,7 +32,7 @@ public sealed partial class CompoundChatCensor(IEnumerable<IChatCensor> censors)
     }
 }
 
-public sealed partial class ChatCensorFactory
+public sealed class ChatCensorFactory
 {
     private List<IChatCensor> _censors = new();
 

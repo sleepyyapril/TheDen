@@ -17,7 +17,7 @@ using static Content.Server.Chat.Systems.ChatSystem;
 
 namespace Content.Server.SurveillanceCamera;
 
-public sealed partial class SurveillanceCameraMicrophoneSystem : EntitySystem
+public sealed class SurveillanceCameraMicrophoneSystem : EntitySystem
 {
     [Dependency] private readonly SharedTransformSystem _xforms = default!;
     [Dependency] private readonly EntityWhitelistSystem _whitelistSystem = default!;
@@ -105,7 +105,7 @@ public sealed partial class SurveillanceCameraMicrophoneSystem : EntitySystem
     }
 }
 
-public sealed partial class SurveillanceCameraSpeechSendEvent : EntityEventArgs
+public sealed class SurveillanceCameraSpeechSendEvent : EntityEventArgs
 {
     public EntityUid Speaker { get; }
     public string Message { get; }

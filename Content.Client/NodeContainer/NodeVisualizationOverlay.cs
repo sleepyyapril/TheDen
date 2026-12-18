@@ -29,7 +29,7 @@ using static Content.Shared.NodeContainer.NodeVis;
 
 namespace Content.Client.NodeContainer
 {
-    public  NodeVisualizationOverlay : Overlay
+    public sealed class NodeVisualizationOverlay : Overlay
     {
         private readonly NodeGroupSystem _system;
         private readonly EntityLookupSystem _lookup;
@@ -226,7 +226,7 @@ namespace Content.Client.NodeContainer
             _time += args.DeltaSeconds;
         }
 
-        private  NodeDisplayComparer : IComparer<(GroupData, NodeDatum)>
+        private sealed class NodeDisplayComparer : IComparer<(GroupData, NodeDatum)>
         {
             public static readonly NodeDisplayComparer Instance = new();
 
@@ -243,7 +243,7 @@ namespace Content.Client.NodeContainer
             }
         }
 
-        private  NodeRenderData
+        private sealed class NodeRenderData
         {
             public GroupData GroupData;
             public NodeDatum NodeDatum;

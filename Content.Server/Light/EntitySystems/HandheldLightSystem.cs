@@ -42,7 +42,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Server.Light.EntitySystems
 {
-    public sealed partial class HandheldLightSystem : SharedHandheldLightSystem
+    public sealed class HandheldLightSystem : SharedHandheldLightSystem
     {
         [Dependency] private readonly ActionsSystem _actions = default!;
         [Dependency] private readonly ActionContainerSystem _actionContainer = default!;

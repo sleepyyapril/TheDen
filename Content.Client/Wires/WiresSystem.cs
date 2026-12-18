@@ -7,6 +7,6 @@ using Content.Shared.Wires;
 
 namespace Content.Client.Wires;
 
-public  WiresSystem : SharedWiresSystem
+public sealed class WiresSystem : SharedWiresSystem
 {
 }

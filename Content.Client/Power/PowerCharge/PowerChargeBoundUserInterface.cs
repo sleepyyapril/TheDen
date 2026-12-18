@@ -8,7 +8,7 @@ using Robust.Client.UserInterface;
 
 namespace Content.Client.Power.PowerCharge;
 
-public  PowerChargeBoundUserInterface : BoundUserInterface
+public sealed class PowerChargeBoundUserInterface : BoundUserInterface
 {
     [ViewVariables]
     private PowerChargeWindow? _window;

@@ -30,7 +30,7 @@ using Robust.Shared.Physics.Systems;
 namespace Content.Server.Administration.Commands
 {
     [AdminCommand(AdminFlags.Admin)]
-    public sealed partial class WarpCommand : IConsoleCommand
+    public sealed class WarpCommand : IConsoleCommand
     {
         [Dependency] private readonly IEntityManager _entManager = default!;
 

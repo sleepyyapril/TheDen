@@ -13,7 +13,7 @@ namespace Content.Server.Disposal.Tube.Systems;
 /// <summary>
 /// Handles signals and the routing get next direction event.
 /// </summary>
-public sealed partial class DisposalSignalRouterSystem : EntitySystem
+public sealed class DisposalSignalRouterSystem : EntitySystem
 {
     [Dependency] private readonly DeviceLinkSystem _deviceLink = default!;
 

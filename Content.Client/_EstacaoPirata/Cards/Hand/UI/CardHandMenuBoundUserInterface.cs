@@ -20,7 +20,7 @@ using Robust.Shared.Prototypes;
 namespace Content.Client._EstacaoPirata.Cards.Hand.UI;
 
 [UsedImplicitly]
-public  CardHandMenuBoundUserInterface : BoundUserInterface
+public sealed class CardHandMenuBoundUserInterface : BoundUserInterface
 {
     [Dependency] private readonly IPlayerManager _playerMan = default!;
 

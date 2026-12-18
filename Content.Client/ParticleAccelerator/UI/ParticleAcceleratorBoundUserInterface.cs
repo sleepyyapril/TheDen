@@ -15,7 +15,7 @@ using Robust.Client.UserInterface;
 
 namespace Content.Client.ParticleAccelerator.UI
 {
-    public  ParticleAcceleratorBoundUserInterface : BoundUserInterface
+    public sealed class ParticleAcceleratorBoundUserInterface : BoundUserInterface
     {
         [ViewVariables]
         private ParticleAcceleratorControlMenu? _menu;

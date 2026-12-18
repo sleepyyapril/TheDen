@@ -12,7 +12,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Client.Administration.Systems;
 
-public  KillSignSystem : EntitySystem
+public sealed class KillSignSystem : EntitySystem
 {
     public override void Initialize()
     {

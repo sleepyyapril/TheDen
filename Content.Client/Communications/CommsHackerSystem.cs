@@ -11,6 +11,6 @@ namespace Content.Client.Communications;
 /// <summary>
 /// Does nothing special, only exists to provide a client implementation.
 /// </summary>
-public  CommsHackerSystem : SharedCommsHackerSystem
+public sealed class CommsHackerSystem : SharedCommsHackerSystem
 {
 }

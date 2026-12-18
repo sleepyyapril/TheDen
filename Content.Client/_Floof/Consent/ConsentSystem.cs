@@ -8,6 +8,6 @@ using Content.Shared._Floof.Consent;
 
 namespace Content.Client._Floof.Consent;
 
-public  ConsentSystem : SharedConsentSystem
+public sealed class ConsentSystem : SharedConsentSystem
 {
 }

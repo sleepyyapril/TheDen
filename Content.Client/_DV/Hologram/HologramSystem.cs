@@ -12,7 +12,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Client._DV.Hologram;
 
-public  HologramSystem : SharedHologramSystem
+public sealed class HologramSystem : SharedHologramSystem
 {
     [Dependency] private readonly IPrototypeManager _protoMan = default!;
     [Dependency] private readonly OccluderSystem _occluder = default!;

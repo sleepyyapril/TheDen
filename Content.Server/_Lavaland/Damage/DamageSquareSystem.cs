@@ -7,4 +7,4 @@ using Content.Shared._Lavaland.Damage;
 
 namespace Content.Server._Lavaland.Damage;
 
-public sealed partial class DamageSquareSystem : SharedDamageSquareSystem;
+public sealed class DamageSquareSystem : SharedDamageSquareSystem;

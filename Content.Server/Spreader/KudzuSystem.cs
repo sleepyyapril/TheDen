@@ -17,7 +17,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Server.Spreader;
 
-public sealed partial class KudzuSystem : EntitySystem
+public sealed class KudzuSystem : EntitySystem
 {
     [Dependency] private readonly IGameTiming _timing = default!;
     [Dependency] private readonly IRobustRandom _robustRandom = default!;

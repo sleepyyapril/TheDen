@@ -32,7 +32,7 @@ using Robust.Shared.Serialization.Manager;
 
 namespace Content.Server.Clothing.Systems;
 
-public sealed partial class LoadoutSystem : EntitySystem
+public sealed class LoadoutSystem : EntitySystem
 {
     [Dependency] private readonly IConfigurationManager _configurationManager = default!;
     [Dependency] private readonly SharedLoadoutSystem _loadout = default!;

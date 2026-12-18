@@ -12,7 +12,7 @@ using Robust.Shared.Console;
 
 namespace Content.Client.Replay;
 
-public  ReplayToggleScreenshotModeCommand : BaseReplayCommand
+public sealed class ReplayToggleScreenshotModeCommand : BaseReplayCommand
 {
     [Dependency] private readonly IUserInterfaceManager _userInterfaceManager = default!;
     [Dependency] private readonly ContentReplayPlaybackManager _replayManager = default!;

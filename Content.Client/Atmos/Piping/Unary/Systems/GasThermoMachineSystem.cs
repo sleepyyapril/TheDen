@@ -9,7 +9,7 @@ using Content.Shared.Atmos.Piping.Unary.Systems;
 
 namespace Content.Client.Atmos.Piping.Unary.Systems;
 
-public  GasThermoMachineSystem : SharedGasThermoMachineSystem
+public sealed class GasThermoMachineSystem : SharedGasThermoMachineSystem
 {
     [Dependency] private readonly SharedUserInterfaceSystem _ui = default!;
 

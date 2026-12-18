@@ -25,7 +25,7 @@ using Robust.Shared.Configuration;
 
 namespace Content.Server._DV.RoundEnd;
 
-public sealed partial class PacifiedRoundEnd : EntitySystem
+public sealed class PacifiedRoundEnd : EntitySystem
 {
     [Dependency] private readonly IConfigurationManager _configurationManager = default!;
     [Dependency] private readonly IPlayerManager _playerManager = default!;

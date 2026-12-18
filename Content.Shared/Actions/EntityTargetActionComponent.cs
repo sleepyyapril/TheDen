@@ -30,7 +30,7 @@ public sealed partial class EntityTargetActionComponent : BaseTargetActionCompon
 }
 
 [Serializable, NetSerializable]
-public sealed partial class EntityTargetActionComponentState : BaseActionComponentState
+public sealed class EntityTargetActionComponentState : BaseActionComponentState
 {
     public EntityWhitelist? Whitelist;
     public EntityWhitelist? Blacklist;

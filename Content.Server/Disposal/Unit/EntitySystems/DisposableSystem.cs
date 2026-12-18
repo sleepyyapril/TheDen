@@ -40,7 +40,7 @@ using Robust.Shared.Physics.Systems;
 
 namespace Content.Server.Disposal.Unit.EntitySystems
 {
-    public sealed partial class DisposableSystem : EntitySystem
+    public sealed class DisposableSystem : EntitySystem
     {
         [Dependency] private readonly ThrowingSystem _throwing = default!;
         [Dependency] private readonly AtmosphereSystem _atmosphereSystem = default!;

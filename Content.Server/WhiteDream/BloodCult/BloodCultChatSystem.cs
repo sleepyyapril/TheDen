@@ -18,7 +18,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Server.WhiteDream.BloodCult;
 
-public sealed partial class BloodCultChatSystem : EntitySystem
+public sealed class BloodCultChatSystem : EntitySystem
 {
     [Dependency] private readonly IAdminManager _adminManager = default!;
     [Dependency] private readonly IChatManager _chatManager = default!;

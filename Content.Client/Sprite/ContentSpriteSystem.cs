@@ -23,7 +23,7 @@ using Color = Robust.Shared.Maths.Color;
 
 namespace Content.Client.Sprite;
 
-public  ContentSpriteSystem : EntitySystem
+public sealed class ContentSpriteSystem : EntitySystem
 {
     [Dependency] private readonly IClientAdminManager _adminManager = default!;
     [Dependency] private readonly IClyde _clyde = default!;
@@ -146,7 +146,7 @@ public  ContentSpriteSystem : EntitySystem
     /// This is horrible. I asked PJB if there's an easy way to render straight to a texture outside of the render loop
     /// and she also mentioned this as a bad possibility.
     /// </summary>
-    private  ContentSpriteControl : Control
+    private sealed class ContentSpriteControl : Control
     {
         [Dependency] private readonly IEntityManager _entManager = default!;
         [Dependency] private readonly ILogManager _logMan = default!;

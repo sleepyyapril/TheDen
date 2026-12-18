@@ -5,7 +5,7 @@
 
 namespace Content.Shared.Actions.Events;
 
-public sealed partial class DisarmAttemptEvent : CancellableEntityEventArgs
+public sealed class DisarmAttemptEvent : CancellableEntityEventArgs
 {
     public readonly EntityUid TargetUid;
     public readonly EntityUid DisarmerUid;

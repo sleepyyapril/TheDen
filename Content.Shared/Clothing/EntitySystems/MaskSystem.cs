@@ -17,7 +17,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Shared.Clothing.EntitySystems;
 
-public sealed partial class MaskSystem : EntitySystem
+public sealed class MaskSystem : EntitySystem
 {
     [Dependency] private readonly SharedActionsSystem _actionSystem = default!;
     [Dependency] private readonly InventorySystem _inventorySystem = default!;

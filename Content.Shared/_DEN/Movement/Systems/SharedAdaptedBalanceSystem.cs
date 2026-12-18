@@ -10,7 +10,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Shared._DEN.Movement.Systems;
 
-public sealed partial class SharedAdaptedBalanceSystem : EntitySystem
+public sealed class SharedAdaptedBalanceSystem : EntitySystem
 {
     [Dependency] private readonly StandingStateSystem _standing = default!;
     [Dependency] private readonly IGameTiming _timing = default!;

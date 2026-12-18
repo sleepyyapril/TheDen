@@ -30,7 +30,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Server.Atmos.Monitor.Systems;
 
-public sealed partial class AtmosAlarmableSystem : EntitySystem
+public sealed class AtmosAlarmableSystem : EntitySystem
 {
     [Dependency] private readonly AppearanceSystem _appearance = default!;
     [Dependency] private readonly AudioSystem _audioSystem = default!;
@@ -329,7 +329,7 @@ public sealed partial class AtmosAlarmableSystem : EntitySystem
     }
 }
 
-public sealed partial class AtmosAlarmEvent : EntityEventArgs
+public sealed class AtmosAlarmEvent : EntityEventArgs
 {
     public AtmosAlarmType AlarmType { get; }
 

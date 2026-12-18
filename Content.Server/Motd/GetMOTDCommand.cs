@@ -12,7 +12,7 @@ namespace Content.Server.Motd;
 /// A command that can be used by any player to print the Message of the Day.
 /// </summary>
 [AnyCommand]
-public sealed partial class GetMotdCommand : LocalizedCommands
+public sealed class GetMotdCommand : LocalizedCommands
 {
     [Dependency] private readonly IEntityManager _entityManager = default!;
 

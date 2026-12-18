@@ -13,7 +13,7 @@ using Robust.Client.UserInterface.Controls;
 namespace Content.Client.WhiteDream.BloodCult.NameSelector;
 
 [UsedImplicitly]
-public  NameSelectorBUI(EntityUid owner, Enum uiKey) : BoundUserInterface(owner, uiKey)
+public sealed class NameSelectorBUI(EntityUid owner, Enum uiKey) : BoundUserInterface(owner, uiKey)
 {
     private readonly FancyWindow _window = new();
 

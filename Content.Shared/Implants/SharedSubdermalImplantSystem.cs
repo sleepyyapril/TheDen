@@ -210,7 +210,7 @@ public abstract class SharedSubdermalImplantSystem : EntitySystem
     }
 }
 
-public sealed partial class ImplantRelayEvent<T> where T : notnull
+public sealed class ImplantRelayEvent<T> where T : notnull
 {
     public readonly T Event;
 

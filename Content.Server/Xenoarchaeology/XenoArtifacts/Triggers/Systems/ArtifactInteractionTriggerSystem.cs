@@ -18,7 +18,7 @@ using Content.Shared.Weapons.Melee.Events;
 
 namespace Content.Server.Xenoarchaeology.XenoArtifacts.Triggers.Systems;
 
-public sealed partial class ArtifactInteractionTriggerSystem : EntitySystem
+public sealed class ArtifactInteractionTriggerSystem : EntitySystem
 {
     [Dependency] private readonly ArtifactSystem _artifactSystem = default!;
 

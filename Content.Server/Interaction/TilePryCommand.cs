@@ -27,7 +27,7 @@ using Robust.Shared.Map.Components;
 namespace Content.Server.Interaction
 {
     [AdminCommand(AdminFlags.Debug)]
-    sealed partial class TilePryCommand : IConsoleCommand
+    sealed class TilePryCommand : IConsoleCommand
     {
         [Dependency] private readonly IEntityManager _entities = default!;
 

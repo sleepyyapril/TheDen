@@ -7,6 +7,6 @@ using Content.Shared.Teleportation.Systems;
 
 namespace Content.Client.Teleportation;
 
-public  PortalSystem : SharedPortalSystem
+public sealed class PortalSystem : SharedPortalSystem
 {
 }

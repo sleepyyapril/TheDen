@@ -13,7 +13,7 @@ using Robust.Shared.Serialization;
 namespace Content.Shared.Ghost.Roles
 {
     [Serializable, NetSerializable]
-    public sealed partial class MakeGhostRoleEuiState : EuiStateBase
+    public sealed class MakeGhostRoleEuiState : EuiStateBase
     {
         public MakeGhostRoleEuiState(NetEntity entity)
         {

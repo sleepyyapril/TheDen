@@ -10,7 +10,7 @@ using Robust.Client.UserInterface.Controls;
 
 namespace Content.Client.Administration.UI.CustomControls;
 
-public  AdminLogPlayerButton : Button
+public sealed class AdminLogPlayerButton : Button
 {
     public AdminLogPlayerButton(Guid id)
     {

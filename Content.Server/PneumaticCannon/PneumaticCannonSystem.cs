@@ -43,7 +43,7 @@ using Robust.Shared.Containers;
 
 namespace Content.Server.PneumaticCannon;
 
-public sealed partial class PneumaticCannonSystem : SharedPneumaticCannonSystem
+public sealed class PneumaticCannonSystem : SharedPneumaticCannonSystem
 {
     [Dependency] private readonly AtmosphereSystem _atmos = default!;
     [Dependency] private readonly GasTankSystem _gasTank = default!;

@@ -85,7 +85,7 @@ public sealed partial class HandsComponent : Component
 }
 
 [Serializable, NetSerializable]
-public sealed partial class Hand //TODO: This should definitely be a struct - Jezi
+public sealed class Hand //TODO: This should definitely be a struct - Jezi
 {
     [ViewVariables]
     public string Name { get; }
@@ -114,7 +114,7 @@ public sealed partial class Hand //TODO: This should definitely be a struct - Je
 }
 
 [Serializable, NetSerializable]
-public sealed partial class HandsComponentState : ComponentState
+public sealed class HandsComponentState : ComponentState
 {
     public readonly List<Hand> Hands;
     public readonly List<string> HandNames;

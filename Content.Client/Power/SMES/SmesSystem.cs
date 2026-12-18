@@ -10,7 +10,7 @@ using Robust.Client.GameObjects;
 
 namespace Content.Client.Power.SMES;
 
-public  SmesVisualizerSystem : VisualizerSystem<SmesComponent>
+public sealed class SmesVisualizerSystem : VisualizerSystem<SmesComponent>
 {
     protected override void OnAppearanceChange(EntityUid uid, SmesComponent comp, ref AppearanceChangeEvent args)
     {

@@ -21,7 +21,7 @@ namespace Content.Server.Mindshield;
 /// <summary>
 /// System used for checking if the implanted is a Rev or Head Rev.
 /// </summary>
-public sealed partial class MindShieldSystem : EntitySystem
+public sealed class MindShieldSystem : EntitySystem
 {
     [Dependency] private readonly IAdminLogManager _adminLogManager = default!;
     [Dependency] private readonly RoleSystem _roleSystem = default!;

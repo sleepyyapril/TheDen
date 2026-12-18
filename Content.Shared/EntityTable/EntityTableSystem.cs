@@ -11,7 +11,7 @@ using Robust.Shared.Random;
 
 namespace Content.Shared.EntityTable;
 
-public sealed partial class EntityTableSystem : EntitySystem
+public sealed class EntityTableSystem : EntitySystem
 {
     [Dependency] private readonly IPrototypeManager _prototypeManager = default!;
     [Dependency] private readonly IRobustRandom _random = default!;
@@ -36,7 +36,7 @@ public sealed partial class EntityTableSystem : EntitySystem
 /// <summary>
 /// Context used by selectors and conditions to evaluate in generic gamestate information.
 /// </summary>
-public sealed partial class EntityTableContext
+public sealed class EntityTableContext
 {
     private readonly Dictionary<string, object> _data = new();
 

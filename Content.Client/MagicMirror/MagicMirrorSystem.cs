@@ -7,7 +7,7 @@ using Content.Shared.MagicMirror;
 
 namespace Content.Client.MagicMirror;
 
-public  MagicMirrorSystem : SharedMagicMirrorSystem
+public sealed class MagicMirrorSystem : SharedMagicMirrorSystem
 {
 
 }

@@ -185,7 +185,7 @@ namespace Content.Client.Credits
                 contributeButton.Visible = false;
         }
 
-        private  PatronEntry
+        private sealed class PatronEntry
         {
             public string Name { get; }
             public string Tier { get; }

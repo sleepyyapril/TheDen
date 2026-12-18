@@ -13,7 +13,7 @@ namespace Content.Shared.Chemistry.EntitySystems;
 /// <summary>
 /// Handles solution transfer when a beaker is used on a scoopable entity.
 /// </summary>
-public sealed partial class ScoopableSolutionSystem : EntitySystem
+public sealed class ScoopableSolutionSystem : EntitySystem
 {
     [Dependency] private readonly INetManager _netManager = default!;
     [Dependency] private readonly SharedPopupSystem _popup = default!;

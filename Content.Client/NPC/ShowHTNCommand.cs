@@ -9,7 +9,7 @@ using Robust.Shared.Console;
 
 namespace Content.Client.NPC;
 
-public  ShowHTNCommand : IConsoleCommand
+public sealed class ShowHTNCommand : IConsoleCommand
 {
     public string Command => "showhtn";
     public string Description => "Shows the current status for HTN NPCs";

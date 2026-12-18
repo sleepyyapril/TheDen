@@ -15,7 +15,7 @@ using Robust.Shared.Enums;
 
 namespace Content.Client.NPC;
 
-public  NPCSteeringSystem : SharedNPCSteeringSystem
+public sealed class NPCSteeringSystem : SharedNPCSteeringSystem
 {
     [Dependency] private readonly IOverlayManager _overlay = default!;
 
@@ -83,7 +83,7 @@ public  NPCSteeringSystem : SharedNPCSteeringSystem
     }
 }
 
-public  NPCSteeringOverlay : Overlay
+public sealed class NPCSteeringOverlay : Overlay
 {
     public override OverlaySpace Space => OverlaySpace.WorldSpace;
 

@@ -11,7 +11,7 @@ namespace Content.Shared._Lavaland.Aggression;
 /// Raised on the entity with AggressiveComponent when it added new aggressor.
 /// </summary>
 [Serializable, NetSerializable]
-public sealed partial class AggressorAddedEvent : EntityEventArgs
+public sealed class AggressorAddedEvent : EntityEventArgs
 {
     [DataField] public NetEntity Aggressor;
 
@@ -25,7 +25,7 @@ public sealed partial class AggressorAddedEvent : EntityEventArgs
 /// Raised on the entity with AggressiveComponent when it removed one of it's aggressors.
 /// </summary>
 [Serializable, NetSerializable]
-public sealed partial class AggressorRemovedEvent : EntityEventArgs
+public sealed class AggressorRemovedEvent : EntityEventArgs
 {
     [DataField] public NetEntity Aggressor;
 

@@ -12,7 +12,7 @@ using Robust.Shared.Prototypes;
 namespace Content.Server.GameTicking.Commands;
 
 [AdminCommand(AdminFlags.Round)]
-public sealed partial class ForcePresetCommand : LocalizedEntityCommands
+public sealed class ForcePresetCommand : LocalizedEntityCommands
 {
     [Dependency] private readonly IPrototypeManager _prototypeManager = default!;
     [Dependency] private readonly GameTicker _ticker = default!;

@@ -12,7 +12,7 @@ namespace Content.Server.Xenoarchaeology.XenoArtifacts.Events;
 ///     Invokes when artifact was successfully activated.
 ///     Used to start attached effects.
 /// </summary>
-public sealed partial class ArtifactActivatedEvent : EntityEventArgs
+public sealed class ArtifactActivatedEvent : EntityEventArgs
 {
     /// <summary>
     ///     Entity that activate this artifact.
@@ -24,7 +24,7 @@ public sealed partial class ArtifactActivatedEvent : EntityEventArgs
 /// <summary>
 ///     Force to randomize artifact triggers.
 /// </summary>
-public sealed partial class ArtifactNodeEnteredEvent : EntityEventArgs
+public sealed class ArtifactNodeEnteredEvent : EntityEventArgs
 {
     /// <summary>
     /// An entity-specific seed that can be used to

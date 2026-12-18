@@ -15,7 +15,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Client.Standing;
 
-public  LayingDownSystem : SharedLayingDownSystem
+public sealed class LayingDownSystem : SharedLayingDownSystem
 {
     [Dependency] private readonly IGameTiming _timing = default!;
     [Dependency] private readonly IEyeManager _eyeManager = default!;

@@ -18,7 +18,7 @@ namespace Content.Shared.Players;
 ///     Use <see cref="PlaIPlayerDatarver.Player.IPlayerData)"/> to retrieve this from an <see cref="PlayerData"/>.
 ///     <remarks>Not currently used on the client.</remarks>
 /// </summary>
-public sealed partial class ContentPlayerData
+public sealed class ContentPlayerData
 {
     /// <summary>
     ///     The session ID of the player owning this data.

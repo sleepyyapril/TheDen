@@ -7,7 +7,7 @@ using Robust.Shared.Map.Components;
 
 namespace Content.Server.Procedural;
 
-public sealed partial class RoomFillSystem : EntitySystem
+public sealed class RoomFillSystem : EntitySystem
 {
     [Dependency] private readonly DungeonSystem _dungeon = default!;
     [Dependency] private readonly SharedMapSystem _maps = default!;

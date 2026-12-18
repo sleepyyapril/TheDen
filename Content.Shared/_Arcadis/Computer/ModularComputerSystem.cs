@@ -20,7 +20,7 @@ using Content.Shared.Power.EntitySystems;
 
 namespace Content.Shared._Arcadis.Computer;
 
-public sealed partial class ModularComputerSystem : EntitySystem
+public sealed class ModularComputerSystem : EntitySystem
 {
     [Dependency] private readonly ItemSlotsSystem _itemSlots = default!;
 

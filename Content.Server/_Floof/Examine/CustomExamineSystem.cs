@@ -12,7 +12,7 @@ using Content.Shared.Database;
 namespace Content.Server._Floof.Examine;
 
 
-public sealed partial class CustomExamineSystem : SharedCustomExamineSystem
+public sealed class CustomExamineSystem : SharedCustomExamineSystem
 {
     [Dependency] private readonly IAdminLogManager _adminLogManager = default!;
 

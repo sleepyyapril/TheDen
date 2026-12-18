@@ -11,7 +11,7 @@ using YamlDotNet.RepresentationModel;
 
 namespace Content.Shared.Administration;
 
-public sealed partial class AdminCommandPermissions
+public sealed class AdminCommandPermissions
 {
     // Commands executable by anybody.
     public readonly HashSet<string> AnyCommands = new();

@@ -9,7 +9,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Shared._NC14.DayNightCycle
 {
-    public sealed partial class DayNightCycleSystem : EntitySystem
+    public sealed class DayNightCycleSystem : EntitySystem
     {
         [Dependency] private readonly IGameTiming _gameTiming = default!;
 

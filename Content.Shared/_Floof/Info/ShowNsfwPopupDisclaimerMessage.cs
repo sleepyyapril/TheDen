@@ -15,12 +15,12 @@ namespace Content.Shared.FloofStation.Info;
 ///     Sent server->client to command the client to open an NSFW content disclaimer dialog.
 /// </summary>
 [Serializable, NetSerializable]
-public sealed partial class ShowNsfwPopupDisclaimerMessage : EntityEventArgs;
+public sealed class ShowNsfwPopupDisclaimerMessage : EntityEventArgs;
 
 /// <summary>
 ///     Client responded to the popup disclaimer.
 /// </summary>
-public sealed partial class PopupDisclaimerResponseMessage : NetMessage
+public sealed class PopupDisclaimerResponseMessage : NetMessage
 {
     public override MsgGroups MsgGroup => MsgGroups.Command;
 

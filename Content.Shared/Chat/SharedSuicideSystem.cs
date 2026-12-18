@@ -12,7 +12,7 @@ using System.Linq;
 
 namespace Content.Shared.Chat;
 
-public sealed partial class SharedSuicideSystem : EntitySystem
+public sealed class SharedSuicideSystem : EntitySystem
 {
     [Dependency] private readonly DamageableSystem _damageableSystem = default!;
     [Dependency] private readonly IPrototypeManager _prototypeManager = default!;

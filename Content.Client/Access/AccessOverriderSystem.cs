@@ -9,7 +9,7 @@ using JetBrains.Annotations;
 namespace Content.Client.Access
 {
     [UsedImplicitly]
-    public  AccessOverriderSystem : SharedAccessOverriderSystem
+    public sealed class AccessOverriderSystem : SharedAccessOverriderSystem
     {
 
     }

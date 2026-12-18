@@ -12,7 +12,7 @@ using Robust.Client.UserInterface.Controls;
 namespace Content.Client.Guidebook.Richtext;
 
 [UsedImplicitly]
-public  ColorBox : PanelContainer, IDocumentTag
+public sealed class ColorBox : PanelContainer, IDocumentTag
 {
     public bool TryParseTag(Dictionary<string, string> args, [NotNullWhen(true)] out Control? control)
     {

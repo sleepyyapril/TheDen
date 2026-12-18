@@ -11,7 +11,7 @@ using Robust.Shared.Console;
 namespace Content.Server.Administration.Commands
 {
     [AdminCommand(AdminFlags.Admin)]
-    public sealed partial class ShowGhostsCommand : IConsoleCommand
+    public sealed class ShowGhostsCommand : IConsoleCommand
     {
         [Dependency] private readonly IEntityManager _entities = default!;
 

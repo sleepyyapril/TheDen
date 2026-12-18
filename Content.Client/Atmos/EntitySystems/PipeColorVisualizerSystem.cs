@@ -10,7 +10,7 @@ using Content.Shared.Atmos.Piping;
 
 namespace Content.Client.Atmos.EntitySystems;
 
-public  PipeColorVisualizerSystem : VisualizerSystem<PipeColorVisualsComponent>
+public sealed class PipeColorVisualizerSystem : VisualizerSystem<PipeColorVisualsComponent>
 {
     protected override void OnAppearanceChange(EntityUid uid, PipeColorVisualsComponent component, ref AppearanceChangeEvent args)
     {

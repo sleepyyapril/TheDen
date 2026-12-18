@@ -87,7 +87,7 @@ public sealed partial class EnsnaringComponent : Component
 /// <summary>
 /// Used whenever you want to do something when someone becomes ensnared by the <see cref="EnsnaringComponent"/>
 /// </summary>
-public sealed partial class EnsnareEvent : EntityEventArgs
+public sealed class EnsnareEvent : EntityEventArgs
 {
     public readonly float WalkSpeed;
     public readonly float SprintSpeed;
@@ -102,7 +102,7 @@ public sealed partial class EnsnareEvent : EntityEventArgs
 /// <summary>
 /// Used whenever you want to do something when someone is freed by the <see cref="EnsnaringComponent"/>
 /// </summary>
-public sealed partial class EnsnareRemoveEvent : CancellableEntityEventArgs
+public sealed class EnsnareRemoveEvent : CancellableEntityEventArgs
 {
     public readonly float WalkSpeed;
     public readonly float SprintSpeed;
@@ -117,7 +117,7 @@ public sealed partial class EnsnareRemoveEvent : CancellableEntityEventArgs
 /// <summary>
 /// Used for the do after event to free the entity that owns the <see cref="EnsnareableComponent"/>
 /// </summary>
-public sealed partial class FreeEnsnareDoAfterComplete : EntityEventArgs
+public sealed class FreeEnsnareDoAfterComplete : EntityEventArgs
 {
     public readonly EntityUid EnsnaringEntity;
 
@@ -130,7 +130,7 @@ public sealed partial class FreeEnsnareDoAfterComplete : EntityEventArgs
 /// <summary>
 /// Used for the do after event when it fails to free the entity that owns the <see cref="EnsnareableComponent"/>
 /// </summary>
-public sealed partial class FreeEnsnareDoAfterCancel : EntityEventArgs
+public sealed class FreeEnsnareDoAfterCancel : EntityEventArgs
 {
     public readonly EntityUid EnsnaringEntity;
 

@@ -87,7 +87,7 @@ public sealed partial class StealthComponent : Component
 }
 
 [Serializable, NetSerializable]
-public sealed partial class StealthComponentState : ComponentState
+public sealed class StealthComponentState : ComponentState
 {
     public readonly float Visibility;
     public readonly TimeSpan? LastUpdated;

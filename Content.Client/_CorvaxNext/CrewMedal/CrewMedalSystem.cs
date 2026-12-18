@@ -11,7 +11,7 @@ namespace Content.Client._CorvaxNext.CrewMedal;
 /// <summary>
 /// Handles the client-side logic for the Crew Medal system.
 /// </summary>
-public  CrewMedalSystem : SharedCrewMedalSystem
+public sealed class CrewMedalSystem : SharedCrewMedalSystem
 {
     [Dependency] private readonly SharedUserInterfaceSystem _userInterfaceSystem = default!;
 

@@ -21,7 +21,7 @@ namespace Content.Client.Atmos.UI
     /// Initializes a <see cref="GasVolumePumpWindow"/> and updates it when new server messages are received.
     /// </summary>
     [UsedImplicitly]
-    public  GasVolumePumpBoundUserInterface : BoundUserInterface
+    public sealed class GasVolumePumpBoundUserInterface : BoundUserInterface
     {
         [ViewVariables]
         private const float MaxTransferRate = Atmospherics.MaxTransferRate;

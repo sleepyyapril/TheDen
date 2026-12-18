@@ -12,7 +12,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Client.Overlays;
 
-public  ShowCriminalRecordIconsSystem : EquipmentHudSystem<ShowCriminalRecordIconsComponent>
+public sealed class ShowCriminalRecordIconsSystem : EquipmentHudSystem<ShowCriminalRecordIconsComponent>
 {
     [Dependency] private readonly IPrototypeManager _prototype = default!;
 

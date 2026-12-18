@@ -7,7 +7,7 @@ using Content.Shared.Revenant.EntitySystems;
 
 namespace Content.Client.Revenant;
 
-public  CorporealSystem : SharedCorporealSystem
+public sealed class CorporealSystem : SharedCorporealSystem
 {
 
 }

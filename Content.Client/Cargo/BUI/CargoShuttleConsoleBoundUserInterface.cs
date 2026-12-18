@@ -15,7 +15,7 @@ using Robust.Shared.Prototypes;
 namespace Content.Client.Cargo.BUI;
 
 [UsedImplicitly]
-public  CargoShuttleConsoleBoundUserInterface : BoundUserInterface
+public sealed class CargoShuttleConsoleBoundUserInterface : BoundUserInterface
 {
     [Dependency] private readonly IPrototypeManager _protoManager = default!;
 

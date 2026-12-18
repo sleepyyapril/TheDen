@@ -13,7 +13,7 @@ using Robust.Shared.Containers;
 
 namespace Content.Client.Storage.Systems;
 
-public  ItemCounterSystem : SharedItemCounterSystem
+public sealed class ItemCounterSystem : SharedItemCounterSystem
 {
     [Dependency] private readonly AppearanceSystem _appearanceSystem = default!;
 

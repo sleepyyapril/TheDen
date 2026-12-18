@@ -12,7 +12,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Shared._Lavaland.OreBag;
 
-public sealed partial class OreBagSystem : EntitySystem
+public sealed class OreBagSystem : EntitySystem
 {
     [Dependency] private readonly SharedMaterialStorageSystem _materialStorage = default!;
     [Dependency] private readonly IGameTiming _timing = default!;

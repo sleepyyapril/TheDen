@@ -163,7 +163,7 @@ public abstract class SharedContentEyeSystem : EntitySystem
     /// Sendable from client to server to request a target zoom.
     /// </summary>
     [Serializable, NetSerializable]
-    public sealed partial class RequestTargetZoomEvent : EntityEventArgs
+    public sealed class RequestTargetZoomEvent : EntityEventArgs
     {
         public Vector2 TargetZoom;
         public bool IgnoreLimit;
@@ -173,7 +173,7 @@ public abstract class SharedContentEyeSystem : EntitySystem
     /// Sendable from client to server to request changing fov.
     /// </summary>
     [Serializable, NetSerializable]
-    public sealed partial class RequestEyeEvent : EntityEventArgs
+    public sealed class RequestEyeEvent : EntityEventArgs
     {
         public readonly bool DrawFov;
         public readonly bool DrawLight;

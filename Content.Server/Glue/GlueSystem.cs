@@ -30,7 +30,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Server.Glue;
 
-public sealed partial class GlueSystem : SharedGlueSystem
+public sealed class GlueSystem : SharedGlueSystem
 {
     [Dependency] private readonly SharedAudioSystem _audio = default!;
     [Dependency] private readonly SharedPopupSystem _popup = default!;

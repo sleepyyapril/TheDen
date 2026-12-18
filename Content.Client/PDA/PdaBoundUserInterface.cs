@@ -45,7 +45,7 @@ using Robust.Shared.Configuration;
 namespace Content.Client.PDA
 {
     [UsedImplicitly]
-    public  PdaBoundUserInterface : CartridgeLoaderBoundUserInterface
+    public sealed class PdaBoundUserInterface : CartridgeLoaderBoundUserInterface
     {
         [ViewVariables]
         private PdaMenu? _menu;

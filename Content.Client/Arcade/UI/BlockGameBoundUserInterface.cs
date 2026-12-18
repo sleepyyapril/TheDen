@@ -20,7 +20,7 @@ using Robust.Client.UserInterface;
 
 namespace Content.Client.Arcade.UI;
 
-public  BlockGameBoundUserInterface : BoundUserInterface
+public sealed class BlockGameBoundUserInterface : BoundUserInterface
 {
     private BlockGameMenu? _menu;
 

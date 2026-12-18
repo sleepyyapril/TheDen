@@ -8,7 +8,7 @@ using Robust.Client.UserInterface.Controllers;
 
 namespace Content.Client.Materials.UI;
 
-public  MaterialStorageUIController : UIController
+public sealed class MaterialStorageUIController : UIController
 {
     public void SendLatheEjectMessage(EntityUid uid, string material, int sheetsToEject)
     {

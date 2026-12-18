@@ -34,7 +34,7 @@ using Robust.Server.Containers;
 
 namespace Content.Server.Body.Systems;
 
-public sealed partial class LungSystem : EntitySystem
+public sealed class LungSystem : EntitySystem
 {
     [Dependency] private readonly AtmosphereSystem _atmosphereSystem = default!;
     [Dependency] private readonly InternalsSystem _internals = default!;

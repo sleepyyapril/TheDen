@@ -10,16 +10,16 @@ using Robust.Shared.Serialization;
 
 namespace Content.Shared._DEN.ReagentProduction.Events;
 
-public sealed partial class ReagentProductionEvents
+public sealed class ReagentProductionEvents
 {
     [Serializable, NetSerializable,]
-    public sealed partial class ReagentProductionTypeAdded(ProtoId<ReagentProductionTypePrototype> productionType) : EntityEventArgs
+    public sealed class ReagentProductionTypeAdded(ProtoId<ReagentProductionTypePrototype> productionType) : EntityEventArgs
     {
         public ProtoId<ReagentProductionTypePrototype> ProductionType { get; } = productionType;
     }
 
     [Serializable, NetSerializable,]
-    public sealed partial class ReagentProductionTypeRemoved(ProtoId<ReagentProductionTypePrototype> productionType) : EntityEventArgs
+    public sealed class ReagentProductionTypeRemoved(ProtoId<ReagentProductionTypePrototype> productionType) : EntityEventArgs
     {
         public ProtoId<ReagentProductionTypePrototype> ProductionType { get; } = productionType;
     }

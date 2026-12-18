@@ -15,7 +15,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Client.Paint;
 
-public  PaintedVisualizerSystem : VisualizerSystem<PaintedComponent>
+public sealed class PaintedVisualizerSystem : VisualizerSystem<PaintedComponent>
 {
     [Dependency] private readonly SharedAppearanceSystem _appearance = default!;
     [Dependency] private readonly IPrototypeManager _protoMan = default!;

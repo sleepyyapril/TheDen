@@ -11,7 +11,7 @@ using Robust.Shared.Containers;
 
 namespace Content.Shared._DEN.Bed.Cryostorage.Systems;
 
-public sealed partial class CryoSilentlySystem : EntitySystem
+public sealed class CryoSilentlySystem : EntitySystem
 {
     [Dependency] private readonly ActionBlockerSystem _actionBlocker = default!;
     [Dependency] private readonly SharedContainerSystem _container = default!;

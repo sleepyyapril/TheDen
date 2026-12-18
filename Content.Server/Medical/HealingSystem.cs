@@ -54,7 +54,7 @@ using Content.Shared._Shitmed.Targeting;
 
 namespace Content.Server.Medical;
 
-public sealed partial class HealingSystem : EntitySystem
+public sealed class HealingSystem : EntitySystem
 {
     [Dependency] private readonly SharedAudioSystem _audio = default!;
     [Dependency] private readonly IAdminLogManager _adminLogger = default!;

@@ -22,7 +22,7 @@ using Robust.Shared.Player;
 
 namespace Content.Server._DV.Abilities.Kitsune;
 
-public sealed partial class KitsuneSystem : SharedKitsuneSystem
+public sealed class KitsuneSystem : SharedKitsuneSystem
 {
     [Dependency] private readonly AccessReaderSystem _reader = default!;
     [Dependency] private readonly AccessSystem _access = default!;

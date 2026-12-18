@@ -35,7 +35,7 @@ using Robust.Shared.Physics.Systems;
 
 namespace Content.Shared.Friction
 {
-    public sealed partial class TileFrictionController : VirtualController
+    public sealed class TileFrictionController : VirtualController
     {
         [Dependency] private readonly IConfigurationManager _configManager = default!;
         [Dependency] private readonly ITileDefinitionManager _tileDefinitionManager = default!;

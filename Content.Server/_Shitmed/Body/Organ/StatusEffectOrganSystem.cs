@@ -9,7 +9,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Server._Shitmed.Body.Organ;
 
-public sealed partial class StatusEffectOrganSystem : EntitySystem
+public sealed class StatusEffectOrganSystem : EntitySystem
 {
     [Dependency] private readonly IGameTiming _timing = default!;
     [Dependency] private readonly StatusEffectsSystem _effects = default!;

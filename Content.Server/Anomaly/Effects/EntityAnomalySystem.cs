@@ -20,7 +20,7 @@ using Robust.Shared.Random;
 
 namespace Content.Server.Anomaly.Effects;
 
-public sealed partial class EntityAnomalySystem : SharedEntityAnomalySystem
+public sealed class EntityAnomalySystem : SharedEntityAnomalySystem
 {
     [Dependency] private readonly SharedAnomalySystem _anomaly = default!;
     [Dependency] private readonly IRobustRandom _random = default!;

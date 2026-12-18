@@ -23,7 +23,7 @@ namespace Content.Server.Cargo.Systems;
 /// <summary>
 /// This handles...
 /// </summary>
-public sealed partial class PriceGunSystem : EntitySystem
+public sealed class PriceGunSystem : EntitySystem
 {
     [Dependency] private readonly UseDelaySystem _useDelay = default!;
     [Dependency] private readonly PricingSystem _pricingSystem = default!;

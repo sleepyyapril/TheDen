@@ -12,7 +12,7 @@ namespace Content.Shared._DV.Lathe;
 /// <summary>
 /// Applies <see cref="LatheUpgradeComponent"/> modifiers when added to a lathe and removes it.
 /// </summary>
-public sealed partial class LatheUpgradeSystem : EntitySystem
+public sealed class LatheUpgradeSystem : EntitySystem
 {
     public override void Initialize()
     {

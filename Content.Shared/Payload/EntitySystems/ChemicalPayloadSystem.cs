@@ -10,7 +10,7 @@ using Robust.Shared.Containers;
 
 namespace Content.Shared.Payload.EntitySystems;
 
-public sealed partial class ChemicalPayloadSystem : EntitySystem
+public sealed class ChemicalPayloadSystem : EntitySystem
 {
     [Dependency] private readonly ItemSlotsSystem _itemSlotsSystem = default!;
     [Dependency] private readonly SharedAppearanceSystem _appearance = default!;

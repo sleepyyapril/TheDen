@@ -29,7 +29,7 @@ using Content.Shared.Silicons.Borgs.Components;
 
 namespace Content.Server.Telephone;
 
-public sealed partial class TelephoneSystem : SharedTelephoneSystem
+public sealed class TelephoneSystem : SharedTelephoneSystem
 {
     [Dependency] private readonly AppearanceSystem _appearanceSystem = default!;
     [Dependency] private readonly InteractionSystem _interaction = default!;

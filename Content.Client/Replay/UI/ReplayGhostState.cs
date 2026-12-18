@@ -13,7 +13,7 @@ namespace Content.Client.Replay.UI;
 /// <summary>
 /// Gameplay state when moving around a replay as a ghost.
 /// </summary>
-public  ReplayGhostState : ReplaySpectateEntityState
+public sealed class ReplayGhostState : ReplaySpectateEntityState
 {
     protected override void Startup()
     {

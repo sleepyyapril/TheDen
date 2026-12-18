@@ -16,7 +16,7 @@ using static Content.Shared.Administration.Notes.AdminNoteEuiMsg;
 namespace Content.Client.Administration.UI.Notes;
 
 [UsedImplicitly]
-public  AdminNotesEui : BaseEui
+public sealed class AdminNotesEui : BaseEui
 {
     public AdminNotesEui()
     {

@@ -43,7 +43,7 @@ using Content.Shared.Rounding;
 
 namespace Content.Server.Psionics;
 
-public sealed partial class PsionicsSystem : EntitySystem
+public sealed class PsionicsSystem : EntitySystem
 {
     [Dependency] private readonly IRobustRandom _random = default!;
     [Dependency] private readonly PsionicAbilitiesSystem _psionicAbilitiesSystem = default!;

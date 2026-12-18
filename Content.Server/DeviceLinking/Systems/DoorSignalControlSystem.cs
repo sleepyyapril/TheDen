@@ -28,7 +28,7 @@ using JetBrains.Annotations;
 namespace Content.Server.DeviceLinking.Systems
 {
     [UsedImplicitly]
-    public sealed partial class DoorSignalControlSystem : EntitySystem
+    public sealed class DoorSignalControlSystem : EntitySystem
     {
         [Dependency] private readonly DoorSystem _doorSystem = default!;
         [Dependency] private readonly DeviceLinkSystem _signalSystem = default!;

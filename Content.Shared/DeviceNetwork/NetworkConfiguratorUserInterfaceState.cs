@@ -13,7 +13,7 @@ using Robust.Shared.Serialization;
 namespace Content.Shared.DeviceNetwork;
 
 [Serializable, NetSerializable]
-public sealed partial class NetworkConfiguratorUserInterfaceState : BoundUserInterfaceState
+public sealed class NetworkConfiguratorUserInterfaceState : BoundUserInterfaceState
 {
     public readonly HashSet<(string address, string name)> DeviceList;
 
@@ -24,7 +24,7 @@ public sealed partial class NetworkConfiguratorUserInterfaceState : BoundUserInt
 }
 
 [Serializable, NetSerializable]
-public sealed partial class DeviceListUserInterfaceState : BoundUserInterfaceState
+public sealed class DeviceListUserInterfaceState : BoundUserInterfaceState
 {
     public readonly HashSet<(string address, string name)> DeviceList;
 
@@ -35,7 +35,7 @@ public sealed partial class DeviceListUserInterfaceState : BoundUserInterfaceSta
 }
 
 [Serializable, NetSerializable]
-public sealed partial class DeviceLinkUserInterfaceState : BoundUserInterfaceState
+public sealed class DeviceLinkUserInterfaceState : BoundUserInterfaceState
 {
     public readonly List<SourcePortPrototype> Sources;
     public readonly List<SinkPortPrototype> Sinks;

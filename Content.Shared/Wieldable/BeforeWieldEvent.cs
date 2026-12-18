@@ -5,6 +5,6 @@
 
 namespace Content.Shared.Wieldable;
 
-public sealed partial class BeforeWieldEvent : CancellableEntityEventArgs
+public sealed class BeforeWieldEvent : CancellableEntityEventArgs
 {
 }

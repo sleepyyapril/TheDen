@@ -10,7 +10,7 @@ using Content.Shared.Radio.Components;
 
 namespace Content.Server.Radio;
 
-public sealed partial class IntrinsicRadioKeySystem : EntitySystem
+public sealed class IntrinsicRadioKeySystem : EntitySystem
 {
     public override void Initialize()
     {

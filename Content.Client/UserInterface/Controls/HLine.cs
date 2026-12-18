@@ -11,7 +11,7 @@ using Robust.Shared.Maths;
 
 namespace Content.Client.UserInterface.Controls;
 
-public  HLine : Container
+public sealed class HLine : Container
 {
     public Color? Color
     {

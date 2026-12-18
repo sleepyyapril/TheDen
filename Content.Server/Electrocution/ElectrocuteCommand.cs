@@ -17,7 +17,7 @@ using Robust.Shared.Console;
 namespace Content.Server.Electrocution
 {
     [AdminCommand(AdminFlags.Fun)]
-    public sealed partial class ElectrocuteCommand : IConsoleCommand
+    public sealed class ElectrocuteCommand : IConsoleCommand
     {
         [Dependency] private readonly IEntityManager _entManager = default!;
 

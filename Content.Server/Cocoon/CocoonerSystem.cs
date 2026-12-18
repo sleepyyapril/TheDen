@@ -34,7 +34,7 @@ using Content.Shared._DEN.Kitchen;
 
 namespace Content.Server.Cocoon
 {
-    public sealed partial class CocooningSystem : EntitySystem
+    public sealed class CocooningSystem : EntitySystem
     {
         [Dependency] private readonly SharedButcherySystem _butcherySystem = default!;
         [Dependency] private readonly PopupSystem _popupSystem = default!;

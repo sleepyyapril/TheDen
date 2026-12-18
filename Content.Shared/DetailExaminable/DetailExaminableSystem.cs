@@ -20,7 +20,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Shared.DetailExaminable
 {
-    public sealed partial class DetailExaminableSystem : EntitySystem
+    public sealed class DetailExaminableSystem : EntitySystem
     {
         [Dependency] private readonly ExamineSystemShared _examineSystem = default!;
         [Dependency] private readonly SharedConsentSystem _consentSystem = default!;

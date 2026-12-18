@@ -13,7 +13,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Client._Goobstation.Fishing.Overlays;
 
-public  FishingOverlay : Overlay
+public sealed class FishingOverlay : Overlay
 {
     private readonly IEntityManager _entManager;
     private readonly IPlayerManager _player;

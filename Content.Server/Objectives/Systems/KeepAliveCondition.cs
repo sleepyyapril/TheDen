@@ -17,7 +17,7 @@ namespace Content.Server.Objectives.Systems;
 /// <summary>
 /// Handles keep alive condition logic and picking random traitors to keep alive.
 /// </summary>
-public sealed partial class KeepAliveConditionSystem : EntitySystem
+public sealed class KeepAliveConditionSystem : EntitySystem
 {
     [Dependency] private readonly IRobustRandom _random = default!;
     [Dependency] private readonly SharedMindSystem _mind = default!;

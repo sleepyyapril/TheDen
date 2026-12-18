@@ -30,7 +30,7 @@ using Content.Shared.CCVar;
 
 namespace Content.Shared.Nutrition.EntitySystems;
 
-public sealed partial class HungerSystem : EntitySystem
+public sealed class HungerSystem : EntitySystem
 {
     [Dependency] private readonly IGameTiming _timing = default!;
     [Dependency] private readonly IPrototypeManager _prototype = default!;

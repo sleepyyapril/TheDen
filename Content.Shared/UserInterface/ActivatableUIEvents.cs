@@ -7,7 +7,7 @@
 using Robust.Shared.Player;
 
 namespace Content.Shared.UserInterface;
-public sealed partial class ActivatableUIOpenAttemptEvent : CancellableEntityEventArgs
+public sealed class ActivatableUIOpenAttemptEvent : CancellableEntityEventArgs
 {
     public EntityUid User { get; }
     public ActivatableUIOpenAttemptEvent(EntityUid who)
@@ -16,7 +16,7 @@ public sealed partial class ActivatableUIOpenAttemptEvent : CancellableEntityEve
     }
 }
 
-public sealed partial class UserOpenActivatableUIAttemptEvent : CancellableEntityEventArgs //have to one-up the already stroke-inducing name
+public sealed class UserOpenActivatableUIAttemptEvent : CancellableEntityEventArgs //have to one-up the already stroke-inducing name
 {
     public EntityUid User { get; }
     public EntityUid Target { get; }
@@ -27,7 +27,7 @@ public sealed partial class UserOpenActivatableUIAttemptEvent : CancellableEntit
     }
 }
 
-public sealed partial class AfterActivatableUIOpenEvent : EntityEventArgs
+public sealed class AfterActivatableUIOpenEvent : EntityEventArgs
 {
     public EntityUid User { get; }
     public readonly EntityUid Actor;
@@ -44,7 +44,7 @@ public sealed partial class AfterActivatableUIOpenEvent : EntityEventArgs
 /// but before the UI actually opens.
 /// Use this if you need to prepare the UI itself
 /// </summary>
-public sealed partial class BeforeActivatableUIOpenEvent : EntityEventArgs
+public sealed class BeforeActivatableUIOpenEvent : EntityEventArgs
 {
     public EntityUid User { get; }
     public BeforeActivatableUIOpenEvent(EntityUid who)
@@ -53,6 +53,6 @@ public sealed partial class BeforeActivatableUIOpenEvent : EntityEventArgs
     }
 }
 
-public sealed partial class ActivatableUIPlayerChangedEvent : EntityEventArgs
+public sealed class ActivatableUIPlayerChangedEvent : EntityEventArgs
 {
 }

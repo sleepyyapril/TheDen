@@ -579,7 +579,7 @@ public sealed partial class ExplosionSystem
 ///     iterating over the tiles, along with the ability to keep track of what entities have already been damaged by
 ///     this explosion.
 /// </remarks>
-sealed partial class Explosion
+sealed class Explosion
 {
     /// <summary>
     ///     For every grid (+ space) that the explosion reached, this data struct stores information about the tiles and
@@ -939,7 +939,7 @@ sealed partial class Explosion
 /// <summary>
 /// Data needed to spawn an explosion with <see cref="ExplosionSystem.SpawnExplosion"/>.
 /// </summary>
-public sealed partial class QueuedExplosion
+public sealed class QueuedExplosion
 {
     public MapCoordinates Epicenter;
     public ExplosionPrototype Proto = new();

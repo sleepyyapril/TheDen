@@ -20,7 +20,7 @@ using Robust.Shared.Configuration;
 
 namespace Content.Client.Info
 {
-    public  LinkBanner : BoxContainer
+    public sealed class LinkBanner : BoxContainer
     {
         private readonly IConfigurationManager _cfg;
 

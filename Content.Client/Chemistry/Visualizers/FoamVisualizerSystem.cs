@@ -16,7 +16,7 @@ namespace Content.Client.Chemistry.Visualizers;
 /// <summary>
 /// The system responsible for ensuring <see cref="FoamVisualsComponent"/> plays the animation it's meant to when the foam dissolves.
 /// </summary>
-public  FoamVisualizerSystem : VisualizerSystem<FoamVisualsComponent>
+public sealed class FoamVisualizerSystem : VisualizerSystem<FoamVisualsComponent>
 {
     [Dependency] private readonly IGameTiming _timing = default!;
 

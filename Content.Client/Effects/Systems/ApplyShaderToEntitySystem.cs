@@ -10,7 +10,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Client.Effects.Systems;
 
-public  ApplyShaderToEntitySystem : EntitySystem
+public sealed class ApplyShaderToEntitySystem : EntitySystem
 {
     [Dependency] private readonly IPrototypeManager _prototypeManager = default!;
     [Dependency] private readonly SpriteSystem _spriteSystem = default!;

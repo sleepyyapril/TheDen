@@ -14,7 +14,7 @@ namespace Content.Shared.Weapons.Ranged.Systems;
 /// <summary>
 /// Recharges ammo whenever the gun is cycled.
 /// </summary>
-public sealed partial class RechargeCycleAmmoSystem : EntitySystem
+public sealed class RechargeCycleAmmoSystem : EntitySystem
 {
     [Dependency] private readonly SharedGunSystem _gun = default!;
 

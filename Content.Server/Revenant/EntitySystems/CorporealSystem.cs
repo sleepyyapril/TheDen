@@ -14,7 +14,7 @@ using Robust.Server.GameObjects;
 
 namespace Content.Server.Revenant.EntitySystems;
 
-public sealed partial class CorporealSystem : SharedCorporealSystem
+public sealed class CorporealSystem : SharedCorporealSystem
 {
     [Dependency] private readonly VisibilitySystem _visibilitySystem = default!;
     [Dependency] private readonly GameTicker _ticker = default!;

@@ -15,7 +15,7 @@ using Robust.Shared.Random;
 
 namespace Content.Client.Orbit;
 
-public  OrbitVisualsSystem : EntitySystem
+public sealed class OrbitVisualsSystem : EntitySystem
 {
     [Dependency] private readonly IRobustRandom _robustRandom = default!;
     [Dependency] private readonly AnimationPlayerSystem _animations = default!;

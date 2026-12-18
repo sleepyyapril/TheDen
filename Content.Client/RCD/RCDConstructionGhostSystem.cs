@@ -17,7 +17,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Client.RCD;
 
-public  RCDConstructionGhostSystem : EntitySystem
+public sealed class RCDConstructionGhostSystem : EntitySystem
 {
     [Dependency] private readonly IPlayerManager _playerManager = default!;
     [Dependency] private readonly IPlacementManager _placementManager = default!;

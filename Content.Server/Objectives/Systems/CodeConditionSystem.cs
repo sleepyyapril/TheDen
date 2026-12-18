@@ -14,7 +14,7 @@ namespace Content.Server.Objectives.Systems;
 /// <summary>
 /// Handles <see cref="CodeConditionComponent"/> progress and provides API for systems to use.
 /// </summary>
-public sealed partial class CodeConditionSystem : EntitySystem
+public sealed class CodeConditionSystem : EntitySystem
 {
     [Dependency] private readonly SharedMindSystem _mind = default!;
 

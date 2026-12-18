@@ -18,7 +18,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Server._Goobstation.Administration;
 
-public sealed partial class TimeTransferPanelEui : BaseEui
+public sealed class TimeTransferPanelEui : BaseEui
 {
     [Dependency] private readonly IAdminManager _adminMan = default!;
     [Dependency] private readonly ILogManager _log = default!;

@@ -16,7 +16,7 @@ using Content.Shared.WhiteDream.BloodCult.Spells;
 
 namespace Content.Server.WhiteDream.BloodCult.Items.StunAura;
 
-public sealed partial class StunAuraSystem : BaseAuraSystem<StunAuraComponent>
+public sealed class StunAuraSystem : BaseAuraSystem<StunAuraComponent>
 {
     [Dependency] private readonly StatusEffectsSystem _statusEffects = default!;
     [Dependency] private readonly StunSystem _stun = default!;

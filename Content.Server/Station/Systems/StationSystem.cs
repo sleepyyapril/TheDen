@@ -51,7 +51,7 @@ namespace Content.Server.Station.Systems;
 /// For jobs, look at StationJobSystem. For spawning, look at StationSpawningSystem.
 /// </summary>
 [PublicAPI]
-public sealed partial class StationSystem : EntitySystem
+public sealed class StationSystem : EntitySystem
 {
     [Dependency] private readonly ILogManager _logManager = default!;
     [Dependency] private readonly IPlayerManager _player = default!;
@@ -560,7 +560,7 @@ public sealed partial class StationSystem : EntitySystem
 /// This is the ideal point to add components to it.
 /// </summary>
 [PublicAPI]
-public sealed partial class StationInitializedEvent : EntityEventArgs
+public sealed class StationInitializedEvent : EntityEventArgs
 {
     /// <summary>
     /// Station this event is for.
@@ -577,7 +577,7 @@ public sealed partial class StationInitializedEvent : EntityEventArgs
 /// Directed event fired on a station when a grid becomes a member of the station.
 /// </summary>
 [PublicAPI]
-public sealed partial class StationGridAddedEvent : EntityEventArgs
+public sealed class StationGridAddedEvent : EntityEventArgs
 {
     /// <summary>
     /// ID of the grid added to the station.
@@ -601,7 +601,7 @@ public sealed partial class StationGridAddedEvent : EntityEventArgs
 /// Directed event fired on a station when a grid is no longer a member of the station.
 /// </summary>
 [PublicAPI]
-public sealed partial class StationGridRemovedEvent : EntityEventArgs
+public sealed class StationGridRemovedEvent : EntityEventArgs
 {
     /// <summary>
     /// ID of the grid removed from the station.
@@ -618,7 +618,7 @@ public sealed partial class StationGridRemovedEvent : EntityEventArgs
 /// Directed event fired on a station when it is renamed.
 /// </summary>
 [PublicAPI]
-public sealed partial class StationRenamedEvent : EntityEventArgs
+public sealed class StationRenamedEvent : EntityEventArgs
 {
     /// <summary>
     /// Prior name of the station.

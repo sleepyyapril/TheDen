@@ -2,7 +2,7 @@
 
 namespace Content.Shared.Atmos.Piping.Binary.Components
 {
-    public sealed partial record GasHeatPumpData(float LastMolesTransferred);
+    public sealed record GasHeatPumpData(float LastMolesTransferred);
 
     [Serializable, NetSerializable]
     public enum GasHeatPumpUiKey
@@ -11,7 +11,7 @@ namespace Content.Shared.Atmos.Piping.Binary.Components
     }
 
     [Serializable, NetSerializable]
-    public sealed partial class GasHeatPumpBoundUserInterfaceState : BoundUserInterfaceState
+    public sealed class GasHeatPumpBoundUserInterfaceState : BoundUserInterfaceState
     {
         public string PumpLabel { get; }
         public float TransferRate { get; }
@@ -26,7 +26,7 @@ namespace Content.Shared.Atmos.Piping.Binary.Components
     }
 
     [Serializable, NetSerializable]
-    public sealed partial class GasHeatPumpToggleStatusMessage : BoundUserInterfaceMessage
+    public sealed class GasHeatPumpToggleStatusMessage : BoundUserInterfaceMessage
     {
         public bool Enabled { get; }
 
@@ -37,7 +37,7 @@ namespace Content.Shared.Atmos.Piping.Binary.Components
     }
 
     [Serializable, NetSerializable]
-    public sealed partial class GasHeatPumpChangeTransferRateMessage : BoundUserInterfaceMessage
+    public sealed class GasHeatPumpChangeTransferRateMessage : BoundUserInterfaceMessage
     {
         public float TransferRate { get; }
 

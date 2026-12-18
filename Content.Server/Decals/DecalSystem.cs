@@ -48,7 +48,7 @@ using static Content.Shared.Decals.DecalGridComponent;
 
 namespace Content.Server.Decals
 {
-    public sealed partial class DecalSystem : SharedDecalSystem
+    public sealed class DecalSystem : SharedDecalSystem
     {
         [Dependency] private readonly IPlayerManager _playerManager = default!;
         [Dependency] private readonly IAdminManager _adminManager = default!;

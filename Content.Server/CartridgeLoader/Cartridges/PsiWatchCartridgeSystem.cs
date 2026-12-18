@@ -20,7 +20,7 @@ using Content.Shared.StationRecords;
 
 namespace Content.Server.CartridgeLoader.Cartridges;
 
-public sealed partial class PsiWatchCartridgeSystem : EntitySystem
+public sealed class PsiWatchCartridgeSystem : EntitySystem
 {
     [Dependency] private readonly CartridgeLoaderSystem _cartridgeLoader = default!;
     [Dependency] private readonly StationRecordsSystem _records = default!;

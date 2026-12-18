@@ -10,7 +10,7 @@ using Content.Shared.Radio.EntitySystems;
 
 namespace Content.Server.Silicon.EncryptionHolderRequiresLock;
 
-public sealed partial class EncryptionHolderRequiresLockSystem : EntitySystem
+public sealed class EncryptionHolderRequiresLockSystem : EntitySystem
 
 {
     [Dependency] private readonly EncryptionKeySystem _encryptionKeySystem = default!;

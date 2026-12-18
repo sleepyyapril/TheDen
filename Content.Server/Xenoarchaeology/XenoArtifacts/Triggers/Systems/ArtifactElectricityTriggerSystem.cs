@@ -18,7 +18,7 @@ using Content.Shared.Tools.Systems;
 
 namespace Content.Server.Xenoarchaeology.XenoArtifacts.Triggers.Systems;
 
-public sealed partial class ArtifactElectricityTriggerSystem : EntitySystem
+public sealed class ArtifactElectricityTriggerSystem : EntitySystem
 {
     [Dependency] private readonly ArtifactSystem _artifactSystem = default!;
     [Dependency] private readonly SharedToolSystem _toolSystem = default!;

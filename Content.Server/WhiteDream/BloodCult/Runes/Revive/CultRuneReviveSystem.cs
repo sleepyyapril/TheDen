@@ -16,7 +16,7 @@ using Content.Shared.WhiteDream.BloodCult.BloodCultist;
 
 namespace Content.Server.WhiteDream.BloodCult.Runes.Revive;
 
-public sealed partial class CultRuneReviveSystem : EntitySystem
+public sealed class CultRuneReviveSystem : EntitySystem
 {
     [Dependency] private readonly EuiManager _eui = default!;
 

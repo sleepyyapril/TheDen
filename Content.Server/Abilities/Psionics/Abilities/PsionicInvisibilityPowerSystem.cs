@@ -22,7 +22,7 @@ using Robust.Shared.Audio.Systems;
 
 namespace Content.Server.Abilities.Psionics
 {
-    public sealed partial class PsionicInvisibilityPowerSystem : EntitySystem
+    public sealed class PsionicInvisibilityPowerSystem : EntitySystem
     {
         [Dependency] private readonly SharedActionsSystem _actions = default!;
         [Dependency] private readonly SharedStunSystem _stunSystem = default!;

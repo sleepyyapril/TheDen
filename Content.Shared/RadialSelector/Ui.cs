@@ -15,7 +15,7 @@ public enum RadialSelectorUiKey : byte
 }
 
 [Serializable, NetSerializable]
-public sealed partial class RadialSelectorState(List<RadialSelectorEntry> entries, bool openCentered = false)
+public sealed class RadialSelectorState(List<RadialSelectorEntry> entries, bool openCentered = false)
     : BoundUserInterfaceState
 {
     [DataField(required: true)]
@@ -25,7 +25,7 @@ public sealed partial class RadialSelectorState(List<RadialSelectorEntry> entrie
 }
 
 [Serializable, NetSerializable]
-public sealed partial class RadialSelectorSelectedMessage(string selectedItem) : BoundUserInterfaceMessage
+public sealed class RadialSelectorSelectedMessage(string selectedItem) : BoundUserInterfaceMessage
 {
     public string SelectedItem { get; private set; } = selectedItem;
 }

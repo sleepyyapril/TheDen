@@ -8,7 +8,7 @@ using Robust.Client.GameObjects;
 
 namespace Content.Client._DV.Kitsune;
 
-public  KitsuneFoxSystem : VisualizerSystem<KitsuneFoxComponent>
+public sealed class KitsuneFoxSystem : VisualizerSystem<KitsuneFoxComponent>
 {
     protected override void OnAppearanceChange(EntityUid uid, KitsuneFoxComponent comp, ref AppearanceChangeEvent args)
     {

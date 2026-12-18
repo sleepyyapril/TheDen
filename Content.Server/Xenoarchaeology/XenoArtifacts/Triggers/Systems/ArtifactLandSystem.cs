@@ -9,7 +9,7 @@ using Content.Shared.Throwing;
 
 namespace Content.Server.Xenoarchaeology.XenoArtifacts.Triggers.Systems;
 
-public sealed partial class ArtifactLandSystem : EntitySystem
+public sealed class ArtifactLandSystem : EntitySystem
 {
     [Dependency] private readonly ArtifactSystem _artifact = default!;
 

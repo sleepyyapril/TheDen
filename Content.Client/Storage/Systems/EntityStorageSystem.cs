@@ -18,7 +18,7 @@ using Robust.Shared.GameStates;
 
 namespace Content.Client.Storage.Systems;
 
-public  EntityStorageSystem : SharedEntityStorageSystem
+public sealed class EntityStorageSystem : SharedEntityStorageSystem
 {
     public override void Initialize()
     {

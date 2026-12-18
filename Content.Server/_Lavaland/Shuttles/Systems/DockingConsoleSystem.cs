@@ -28,7 +28,7 @@ using Timer = Robust.Shared.Timing.Timer;
 
 namespace Content.Server._Lavaland.Shuttles.Systems;
 
-public sealed partial class DockingConsoleSystem : SharedDockingConsoleSystem
+public sealed class DockingConsoleSystem : SharedDockingConsoleSystem
 {
     [Dependency] private readonly EntityWhitelistSystem _whitelist = default!;
     [Dependency] private readonly SharedUserInterfaceSystem _ui = default!;

@@ -67,7 +67,7 @@ public sealed partial class OfferItemSystem
 ///     Raised on the entity that was transferred via item offering.
 /// </summary>
 [ByRefEvent]
-public sealed partial class ItemTransferredEvent : HandledEntityEventArgs
+public sealed class ItemTransferredEvent : HandledEntityEventArgs
 {
     public EntityUid User;
     public EntityUid Target;

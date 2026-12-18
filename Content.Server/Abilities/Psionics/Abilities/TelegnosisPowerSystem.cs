@@ -13,7 +13,7 @@ using Content.Shared.Actions.Events;
 
 namespace Content.Server.Abilities.Psionics
 {
-    public sealed partial class TelegnosisPowerSystem : EntitySystem
+    public sealed class TelegnosisPowerSystem : EntitySystem
     {
         [Dependency] private readonly MindSwapPowerSystem _mindSwap = default!;
         [Dependency] private readonly SharedPsionicAbilitiesSystem _psionics = default!;

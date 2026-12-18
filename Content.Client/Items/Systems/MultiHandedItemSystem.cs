@@ -8,7 +8,7 @@ using Content.Shared.Item;
 
 namespace Content.Client.Items.Systems;
 
-public  MultiHandedItemSystem : SharedMultiHandedItemSystem
+public sealed class MultiHandedItemSystem : SharedMultiHandedItemSystem
 {
     protected override void OnEquipped(EntityUid uid, MultiHandedItemComponent component, GotEquippedHandEvent args)
     {

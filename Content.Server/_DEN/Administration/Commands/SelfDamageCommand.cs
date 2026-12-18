@@ -17,7 +17,7 @@ using Robust.Shared.Utility;
 namespace Content.Server._DEN.Administration.Commands;
 
 [AnyCommand]
-sealed partial class SelfDamageCommand : IConsoleCommand
+sealed class SelfDamageCommand : IConsoleCommand
 {
     [Dependency] private readonly IAdminLogManager _adminLogManager = null!;
     [Dependency] private readonly IEntityManager _entManager = null!;

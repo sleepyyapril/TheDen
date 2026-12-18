@@ -22,7 +22,7 @@ using Robust.Shared.Map.Components;
 namespace Content.Server.Atmos.Commands
 {
     [AdminCommand(AdminFlags.Debug)]
-    public sealed partial class AddGasCommand : IConsoleCommand
+    public sealed class AddGasCommand : IConsoleCommand
     {
         [Dependency] private readonly IEntityManager _entManager = default!;
 

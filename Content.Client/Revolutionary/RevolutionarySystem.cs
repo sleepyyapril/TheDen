@@ -16,7 +16,7 @@ namespace Content.Client.Revolutionary;
 /// <summary>
 /// Used for the client to get status icons from other revs.
 /// </summary>
-public  RevolutionarySystem : SharedRevolutionarySystem
+public sealed class RevolutionarySystem : SharedRevolutionarySystem
 {
     [Dependency] private readonly IPrototypeManager _prototype = default!;
 

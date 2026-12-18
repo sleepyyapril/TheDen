@@ -24,7 +24,7 @@ using Robust.Shared.Random;
 
 namespace Content.Server.Chapel;
 
-public sealed partial class SacrificialAltarSystem : SharedSacrificialAltarSystem
+public sealed class SacrificialAltarSystem : SharedSacrificialAltarSystem
 {
     [Dependency] private readonly GlimmerSystem _glimmer = default!;
     [Dependency] private readonly IPrototypeManager _proto = default!;

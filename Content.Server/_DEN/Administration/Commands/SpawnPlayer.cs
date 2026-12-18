@@ -23,7 +23,7 @@ using Robust.Shared.Prototypes;
 namespace Content.Server._DEN.Administration.Commands;
 
 [AdminCommand(AdminFlags.Admin)]
-public sealed partial class SpawnPlayer : LocalizedEntityCommands
+public sealed class SpawnPlayer : LocalizedEntityCommands
 {
 
     [Dependency] private readonly IEntitySystemManager _entitySys = default!;

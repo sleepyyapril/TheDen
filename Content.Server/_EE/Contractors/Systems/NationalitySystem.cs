@@ -20,7 +20,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Server._EE.Contractors.Systems;
 
-public sealed partial class NationalitySystem : EntitySystem
+public sealed class NationalitySystem : EntitySystem
 {
     [Dependency] private readonly IPrototypeManager _prototype = default!;
     [Dependency] private readonly ISerializationManager _serialization = default!;

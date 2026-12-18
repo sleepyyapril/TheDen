@@ -22,7 +22,7 @@ using Robust.Shared.Network;
 namespace Content.Client.Commands;
 
 [AnyCommand]
-public  OpenAHelpCommand : LocalizedCommands
+public sealed class OpenAHelpCommand : LocalizedCommands
 {
     [Dependency] private readonly IUserInterfaceManager _userInterfaceManager = default!;
 

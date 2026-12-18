@@ -25,7 +25,7 @@ using Robust.Shared.Utility;
 namespace Content.Server.FloofStation.Traits;
 
 [UsedImplicitly]
-public sealed partial class LewdTraitSystem : EntitySystem
+public sealed class LewdTraitSystem : EntitySystem
 {
     [Dependency] private readonly HungerSystem _hunger = default!;
     [Dependency] private readonly IGameTiming _timing = default!;

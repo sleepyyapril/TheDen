@@ -11,6 +11,6 @@ namespace Content.Client.Research;
 /// <summary>
 /// Does nothing special, only exists to provide a client implementation.
 /// </summary>
-public  ResearchStealerSystem : EntitySystem
+public sealed class ResearchStealerSystem : EntitySystem
 {
 }

@@ -17,7 +17,7 @@ using Robust.Server.GameObjects;
 
 namespace Content.Server._CD.Records.Consoles;
 
-public sealed partial class CharacterRecordConsoleSystem : EntitySystem
+public sealed class CharacterRecordConsoleSystem : EntitySystem
 {
     [Dependency] private readonly CharacterRecordsSystem _characterRecords = default!;
     [Dependency] private readonly CriminalRecordsConsoleSystem _criminalRecordsConsole = default!; // DeltaV - i hate this, forward to criminal records console

@@ -13,7 +13,7 @@ using Robust.Shared.Console;
 namespace Content.Client.Commands;
 
 [UsedImplicitly]
-internal  SetMenuVisibilityCommand : LocalizedCommands
+internal sealed class SetMenuVisibilityCommand : LocalizedCommands
 {
     [Dependency] private readonly IEntitySystemManager _entitySystemManager = default!;
 

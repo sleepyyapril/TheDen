@@ -12,8 +12,8 @@ namespace Content.Shared.Parallax.Biomes.Markers;
 /// <summary>
 /// Spawns entities inside of the specified area with the minimum specified radius.
 /// </summary>
-[Prototype]
-public sealed partial class BiomeMarkerLayerPrototype : IBiomeMarkerLayer
+[Prototype("biomeMarkerLayer")]
+public sealed class BiomeMarkerLayerPrototype : IBiomeMarkerLayer
 {
     [IdDataField] public string ID { get; private set; } = default!;
 

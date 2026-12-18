@@ -20,7 +20,7 @@ using Robust.Shared.Prototypes;
 namespace Content.Client.Chemistry.EntitySystems;
 
 /// <inheritdoc/>
-public  ChemistryGuideDataSystem : SharedChemistryGuideDataSystem
+public sealed class ChemistryGuideDataSystem : SharedChemistryGuideDataSystem
 {
     [Dependency] private readonly SolutionContainerSystem _solutionContainer = default!;
 
@@ -183,7 +183,7 @@ public abstract class ReagentSourceData
 /// <summary>
 /// Used to store a reagent source that's an entity with a corresponding solution.
 /// </summary>
-public  ReagentEntitySourceData : ReagentSourceData
+public sealed class ReagentEntitySourceData : ReagentSourceData
 {
     public readonly EntityPrototype SourceEntProto;
 
@@ -204,7 +204,7 @@ public  ReagentEntitySourceData : ReagentSourceData
 /// <summary>
 /// Used to store a reagent source that comes from a reaction between multiple reagents.
 /// </summary>
-public  ReagentReactionSourceData : ReagentSourceData
+public sealed class ReagentReactionSourceData : ReagentSourceData
 {
     public readonly ReactionPrototype ReactionPrototype;
 
@@ -222,7 +222,7 @@ public  ReagentReactionSourceData : ReagentSourceData
 /// <summary>
 /// Used to store a reagent source that comes from gas condensation.
 /// </summary>
-public  ReagentGasSourceData : ReagentSourceData
+public sealed class ReagentGasSourceData : ReagentSourceData
 {
     public readonly GasPrototype GasPrototype;
 

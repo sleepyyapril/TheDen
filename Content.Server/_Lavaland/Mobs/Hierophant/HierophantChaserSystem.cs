@@ -15,7 +15,7 @@ namespace Content.Server._Lavaland.Mobs.Hierophant;
 ///     It searches for the player, picks a neat position and spawns itself with something else
 ///     (in our case hierophant damaging square).
 /// </summary>
-public sealed partial class HierophantChaserSystem : EntitySystem
+public sealed class HierophantChaserSystem : EntitySystem
 {
     [Dependency] private readonly SharedMapSystem _map = default!;
     [Dependency] private readonly IRobustRandom _random = default!;

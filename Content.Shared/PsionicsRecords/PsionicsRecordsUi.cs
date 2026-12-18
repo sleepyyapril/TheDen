@@ -38,7 +38,7 @@ public enum PsionicsRecordsConsoleKey : byte
 ///     Other states are erroneous.
 /// </summary>
 [Serializable, NetSerializable]
-public sealed partial class PsionicsRecordsConsoleState : BoundUserInterfaceState
+public sealed class PsionicsRecordsConsoleState : BoundUserInterfaceState
 {
     /// <summary>
     /// Currently selected crewmember record key.
@@ -70,7 +70,7 @@ public sealed partial class PsionicsRecordsConsoleState : BoundUserInterfaceStat
 /// Used to change status, respecting the psionics nullability rules in <see cref="PsionicsRecord"/>.
 /// </summary>
 [Serializable, NetSerializable]
-public sealed partial class PsionicsRecordChangeStatus : BoundUserInterfaceMessage
+public sealed class PsionicsRecordChangeStatus : BoundUserInterfaceMessage
 {
     public readonly PsionicsStatus Status;
     public readonly string? Reason;

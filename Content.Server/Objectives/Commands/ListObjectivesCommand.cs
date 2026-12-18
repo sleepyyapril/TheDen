@@ -28,7 +28,7 @@ using Robust.Shared.Console;
 namespace Content.Server.Objectives.Commands
 {
     [AdminCommand(AdminFlags.Logs)]
-    public sealed partial class ListObjectivesCommand : LocalizedCommands
+    public sealed class ListObjectivesCommand : LocalizedCommands
     {
         [Dependency] private readonly IEntityManager _entities = default!;
         [Dependency] private readonly IPlayerManager _players = default!;

@@ -51,7 +51,7 @@ public sealed partial class PaperComponent : Component
     public SoundSpecifier? Sound { get; private set; } = new SoundCollectionSpecifier("PaperScribbles", AudioParams.Default.WithVariation(0.1f));
 
     [Serializable, NetSerializable]
-    public sealed partial class PaperBoundUserInterfaceState : BoundUserInterfaceState
+    public sealed class PaperBoundUserInterfaceState : BoundUserInterfaceState
     {
         public readonly string Text;
         public readonly List<StampDisplayInfo> StampedBy;
@@ -66,7 +66,7 @@ public sealed partial class PaperComponent : Component
     }
 
     [Serializable, NetSerializable]
-    public sealed partial class PaperInputTextMessage : BoundUserInterfaceMessage
+    public sealed class PaperInputTextMessage : BoundUserInterfaceMessage
     {
         public readonly string Text;
 
@@ -78,7 +78,7 @@ public sealed partial class PaperComponent : Component
 
     // Starlight-start
     [Serializable, NetSerializable]
-    public sealed partial class PaperSignatureRequestMessage : BoundUserInterfaceMessage
+    public sealed class PaperSignatureRequestMessage : BoundUserInterfaceMessage
     {
         public readonly int SignatureIndex;
 

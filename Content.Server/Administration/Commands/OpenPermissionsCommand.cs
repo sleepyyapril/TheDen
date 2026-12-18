@@ -17,7 +17,7 @@ using Robust.Shared.Console;
 namespace Content.Server.Administration.Commands
 {
     [AdminCommand(AdminFlags.Permissions)]
-    public sealed partial class OpenPermissionsCommand : IConsoleCommand
+    public sealed class OpenPermissionsCommand : IConsoleCommand
     {
         public string Command => "permissions";
         public string Description => "Opens the admin permissions panel.";

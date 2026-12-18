@@ -37,7 +37,7 @@ namespace Content.Server.NodeContainer.NodeGroups
         INodeGroup MakeNodeGroup(NodeGroupID id);
     }
 
-    public sealed partial class NodeGroupFactory : INodeGroupFactory
+    public sealed class NodeGroupFactory : INodeGroupFactory
     {
         [Dependency] private readonly IReflectionManager _reflectionManager = default!;
         [Dependency] private readonly IDynamicTypeFactory _typeFactory = default!;

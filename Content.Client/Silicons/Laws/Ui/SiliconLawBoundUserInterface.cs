@@ -12,7 +12,7 @@ using Robust.Client.UserInterface;
 namespace Content.Client.Silicons.Laws.Ui;
 
 [UsedImplicitly]
-public  SiliconLawBoundUserInterface : BoundUserInterface
+public sealed class SiliconLawBoundUserInterface : BoundUserInterface
 {
     [ViewVariables]
     private SiliconLawMenu? _menu;

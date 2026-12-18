@@ -29,7 +29,7 @@ using Robust.Shared.Network;
 
 namespace Content.Server.Sound;
 
-public sealed partial class EmitSoundSystem : SharedEmitSoundSystem
+public sealed class EmitSoundSystem : SharedEmitSoundSystem
 {
     [Dependency] private readonly IGameTiming _timing = default!;
     [Dependency] private readonly INetManager _net = default!;

@@ -91,7 +91,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Server.Entry
 {
-    public sealed partial class EntryPoint : GameServer
+    public sealed class EntryPoint : GameServer
     {
         internal const string ConfigPresetsDir = "/ConfigPresets/";
         private const string ConfigPresetsDirBuild = $"{ConfigPresetsDir}Build/";

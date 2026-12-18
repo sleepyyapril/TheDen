@@ -36,7 +36,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Shared.Floofstation.Leash;
 
-public sealed partial class LeashSystem : EntitySystem
+public sealed class LeashSystem : EntitySystem
 {
     [Dependency] private readonly SharedContainerSystem _container = default!;
     [Dependency] private readonly SharedDoAfterSystem _doAfters = default!;

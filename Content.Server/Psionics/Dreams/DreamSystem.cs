@@ -19,7 +19,7 @@ using Robust.Shared.Player;
 
 namespace Content.Server.Psionics.Dreams
 {
-    public sealed partial class DreamsSystem : EntitySystem
+    public sealed class DreamsSystem : EntitySystem
     {
         [Dependency] private readonly ChatSystem _chat = default!;
         [Dependency] private readonly IRobustRandom _random = default!;

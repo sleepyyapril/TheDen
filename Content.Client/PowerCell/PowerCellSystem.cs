@@ -15,7 +15,7 @@ using Robust.Client.GameObjects;
 namespace Content.Client.PowerCell;
 
 [UsedImplicitly]
-public  PowerCellSystem : SharedPowerCellSystem
+public sealed class PowerCellSystem : SharedPowerCellSystem
 {
     [Dependency] private readonly SharedAppearanceSystem _appearance = default!;
 

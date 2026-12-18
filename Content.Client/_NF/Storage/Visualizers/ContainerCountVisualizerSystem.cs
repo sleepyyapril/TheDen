@@ -7,7 +7,7 @@ using Robust.Client.GameObjects;
 
 namespace Content.Client._NF.Storage.Visualizers;
 
-public  ContainerCountVisualizerSystem : VisualizerSystem<ContainerCountVisualizerComponent>
+public sealed class ContainerCountVisualizerSystem : VisualizerSystem<ContainerCountVisualizerComponent>
 {
     protected override void OnAppearanceChange(EntityUid uid, ContainerCountVisualizerComponent component, ref AppearanceChangeEvent args)
     {

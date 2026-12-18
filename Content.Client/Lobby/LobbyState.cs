@@ -53,7 +53,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Client.Lobby
 {
-    public  LobbyState : Robust.Client.State.State
+    public sealed class LobbyState : Robust.Client.State.State
     {
         [Dependency] private readonly IBaseClient _baseClient = default!;
         [Dependency] private readonly IClientConsoleHost _consoleHost = default!;

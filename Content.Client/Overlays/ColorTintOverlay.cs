@@ -17,7 +17,7 @@ namespace Content.Client.Overlays;
 /// <summary>
 ///     A simple overlay that applies a colored tint to the screen.
 /// </summary>
-public  ColorTintOverlay : Overlay
+public sealed class ColorTintOverlay : Overlay
 {
     [Dependency] private readonly IPrototypeManager _prototype = default!;
     [Dependency] private readonly IPlayerManager _player = default!;

@@ -7,6 +7,6 @@ using Content.Shared.Magic;
 
 namespace Content.Client.Magic;
 
-public  MagicSystem : SharedMagicSystem
+public sealed class MagicSystem : SharedMagicSystem
 {
 }

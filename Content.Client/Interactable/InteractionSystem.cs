@@ -17,5 +17,5 @@ using Robust.Shared.Containers;
 namespace Content.Client.Interactable
 {
     // TODO Remove Shared prefix
-    public  InteractionSystem : SharedInteractionSystem;
+    public sealed class InteractionSystem : SharedInteractionSystem;
 }

@@ -10,7 +10,7 @@ using Robust.Shared.Configuration;
 
 namespace Content.Client.GameTicking.Managers;
 
-public  TitleWindowManager
+public sealed class TitleWindowManager
 {
     [Dependency] private readonly IBaseClient _client = default!;
     [Dependency] private readonly IClyde _clyde = default!;

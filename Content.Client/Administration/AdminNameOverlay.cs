@@ -29,7 +29,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Client.Administration;
 
-internal  AdminNameOverlay : Overlay
+internal sealed class AdminNameOverlay : Overlay
 {
     [Dependency] private readonly IConfigurationManager _config = default!;
 

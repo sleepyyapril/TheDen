@@ -10,7 +10,7 @@ using Robust.Client.UserInterface;
 namespace Content.Client._DEN.Holosign.UI;
 
 [UsedImplicitly]
-public  LabelableHolosignProjectorDescriptionBUI : BoundUserInterface
+public sealed class LabelableHolosignProjectorDescriptionBUI : BoundUserInterface
 {
     [Dependency] private readonly IEntityManager _entManager = default!;
     

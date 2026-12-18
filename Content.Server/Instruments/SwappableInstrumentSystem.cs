@@ -15,7 +15,7 @@ using Robust.Shared.Player;
 
 namespace Content.Server.Instruments;
 
-public sealed partial class SwappableInstrumentSystem : EntitySystem
+public sealed class SwappableInstrumentSystem : EntitySystem
 {
     [Dependency] private readonly SharedInstrumentSystem _sharedInstrument = default!;
     [Dependency] private readonly SharedPopupSystem _popup = default!;

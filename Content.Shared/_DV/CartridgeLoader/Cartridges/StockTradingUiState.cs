@@ -9,7 +9,7 @@ using Robust.Shared.Serialization;
 namespace Content.Shared.CartridgeLoader.Cartridges;
 
 [Serializable, NetSerializable]
-public sealed partial class StockTradingUiState(
+public sealed class StockTradingUiState(
     List<StockCompany> entries,
     Dictionary<int, int> ownedStocks,
     float balance)

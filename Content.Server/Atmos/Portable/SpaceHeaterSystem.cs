@@ -23,7 +23,7 @@ using Robust.Server.GameObjects;
 
 namespace Content.Server.Atmos.Portable;
 
-public sealed partial class SpaceHeaterSystem : EntitySystem
+public sealed class SpaceHeaterSystem : EntitySystem
 {
     [Dependency] private readonly AtmosphereSystem _atmosphereSystem = default!;
     [Dependency] private readonly PopupSystem _popup = default!;

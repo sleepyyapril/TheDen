@@ -30,7 +30,7 @@ using Robust.Shared.Random;
 
 namespace Content.Server.StationEvents.Events;
 
-public sealed partial class RandomSentienceRule : StationEventSystem<RandomSentienceRuleComponent>
+public sealed class RandomSentienceRule : StationEventSystem<RandomSentienceRuleComponent>
 {
     [Dependency] private readonly IPrototypeManager _prototype = default!;
     [Dependency] private readonly IRobustRandom _random = default!;

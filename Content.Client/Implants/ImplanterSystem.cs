@@ -14,7 +14,7 @@ using Content.Shared.Implants.Components;
 
 namespace Content.Client.Implants;
 
-public  ImplanterSystem : SharedImplanterSystem
+public sealed class ImplanterSystem : SharedImplanterSystem
 {
     public override void Initialize()
     {

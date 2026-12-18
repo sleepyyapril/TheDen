@@ -8,4 +8,4 @@ using Content.Shared.Access.Systems;
 
 namespace Content.Client.Access;
 
-public  IdCardSystem : SharedIdCardSystem;
+public sealed class IdCardSystem : SharedIdCardSystem;

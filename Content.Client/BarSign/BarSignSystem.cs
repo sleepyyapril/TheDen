@@ -15,7 +15,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Client.BarSign;
 
-public  BarSignSystem : VisualizerSystem<BarSignComponent>
+public sealed class BarSignSystem : VisualizerSystem<BarSignComponent>
 {
     [Dependency] private readonly IPrototypeManager _prototypeManager = default!;
     [Dependency] private readonly UserInterfaceSystem _ui = default!;

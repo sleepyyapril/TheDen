@@ -70,7 +70,7 @@ using Robust.Shared.Random;
 
 namespace Content.Server.Atmos.EntitySystems
 {
-    public sealed partial class FlammableSystem : EntitySystem
+    public sealed class FlammableSystem : EntitySystem
     {
         [Dependency] private readonly ActionBlockerSystem _actionBlockerSystem = default!;
         [Dependency] private readonly AtmosphereSystem _atmosphereSystem = default!;

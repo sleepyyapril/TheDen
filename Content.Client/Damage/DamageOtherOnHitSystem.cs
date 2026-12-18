@@ -7,4 +7,4 @@ using Content.Shared.Damage.Systems;
 
 namespace Content.Client.Damage;
 
-public  DamageOtherOnHitSystem : SharedDamageOtherOnHitSystem;
+public sealed class DamageOtherOnHitSystem : SharedDamageOtherOnHitSystem;

@@ -23,7 +23,7 @@ using Direction = Robust.Shared.Maths.Direction;
 
 namespace Content.Client.Hands
 {
-    public  ShowHandItemOverlay : Overlay
+    public sealed class ShowHandItemOverlay : Overlay
     {
         [Dependency] private readonly IConfigurationManager _cfg = default!;
         [Dependency] private readonly IInputManager _inputManager = default!;

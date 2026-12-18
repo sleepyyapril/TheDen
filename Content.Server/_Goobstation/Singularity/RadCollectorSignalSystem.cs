@@ -15,7 +15,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Goobstation.Server.Singularity;
 
-public sealed partial class RadCollectorSignalSystem : EntitySystem
+public sealed class RadCollectorSignalSystem : EntitySystem
 {
     [Dependency] private readonly AutomationSystem _automation = default!;
     [Dependency] private readonly DeviceLinkSystem _device = default!;

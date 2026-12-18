@@ -11,7 +11,7 @@ using Content.Shared.Power;
 
 namespace Content.Server._Funkystation.Atmos.Portable;
 
-public sealed partial class ElectrolyzerSystem : EntitySystem
+public sealed class ElectrolyzerSystem : EntitySystem
 {
     [Dependency] private readonly AtmosphereSystem _atmosphereSystem = default!;
     [Dependency] private readonly PopupSystem _popup = default!;

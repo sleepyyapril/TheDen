@@ -14,7 +14,7 @@ namespace Content.Client._EstacaoPirata.Cards.Hand;
 /// <summary>
 /// This handles...
 /// </summary>
-public  CardHandSystem : EntitySystem
+public sealed class CardHandSystem : EntitySystem
 {
     private readonly Dictionary<Entity<CardHandComponent>, int> _notInit = [];
     [Dependency] private readonly CardSpriteSystem _cardSpriteSystem = default!;

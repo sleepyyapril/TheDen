@@ -41,7 +41,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Shared.Entry
 {
-    public sealed partial class EntryPoint : GameShared
+    public sealed class EntryPoint : GameShared
     {
         [Dependency] private readonly IPrototypeManager _prototypeManager = default!;
         [Dependency] private readonly ITileDefinitionManager _tileDefinitionManager = default!;

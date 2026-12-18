@@ -61,7 +61,7 @@ using Robust.Shared.Timing;
 namespace Content.Server.Pointing.EntitySystems
 {
     [UsedImplicitly]
-    internal sealed partial class PointingSystem : SharedPointingSystem
+    internal sealed class PointingSystem : SharedPointingSystem
     {
         [Dependency] private readonly IReplayRecordingManager _replay = default!;
         [Dependency] private readonly IMapManager _mapManager = default!;

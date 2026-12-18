@@ -7,7 +7,7 @@ using Content.Shared.Projectiles;
 
 namespace Content.Shared._Goobstation.Projectiles.SpawnEntitiesOnHit;
 
-public sealed partial class SpawnEntitiesOnHitSystem : EntitySystem
+public sealed class SpawnEntitiesOnHitSystem : EntitySystem
 {
     public override void Initialize()
     {

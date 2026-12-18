@@ -14,7 +14,7 @@ using Robust.Shared.Map.Components;
 
 namespace Content.Server.WhiteDream.BloodCult.Empower;
 
-public sealed partial class BloodCultEmpoweredSystem : EntitySystem
+public sealed class BloodCultEmpoweredSystem : EntitySystem
 {
     [Dependency] private readonly ITileDefinitionManager _tileDefinition = default!;
 

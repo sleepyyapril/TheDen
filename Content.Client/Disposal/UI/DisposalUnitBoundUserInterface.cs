@@ -26,7 +26,7 @@ namespace Content.Client.Disposal.UI
     /// Initializes a <see cref="MailingUnitWindow"/> or a <see cref="DisposalUnitWindow"/> and updates it when new server messages are received.
     /// </summary>
     [UsedImplicitly]
-    public  DisposalUnitBoundUserInterface : BoundUserInterface
+    public sealed class DisposalUnitBoundUserInterface : BoundUserInterface
     {
         // What are you doing here
         [ViewVariables]

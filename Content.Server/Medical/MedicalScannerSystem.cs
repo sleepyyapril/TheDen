@@ -51,7 +51,7 @@ using static Content.Shared.MedicalScanner.SharedMedicalScannerComponent;
 
 namespace Content.Server.Medical
 {
-    public sealed partial class MedicalScannerSystem : EntitySystem
+    public sealed class MedicalScannerSystem : EntitySystem
     {
         [Dependency] private readonly DeviceLinkSystem _signalSystem = default!;
         [Dependency] private readonly ActionBlockerSystem _blocker = default!;

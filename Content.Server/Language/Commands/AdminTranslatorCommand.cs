@@ -19,7 +19,7 @@ using Robust.Shared.Toolshed.TypeParsers;
 namespace Content.Server.Language.Commands;
 
 [ToolshedCommand(Name = "translator"), AdminCommand(AdminFlags.Admin)]
-public sealed partial class AdminTranslatorCommand : ToolshedCommand
+public sealed class AdminTranslatorCommand : ToolshedCommand
 {
     private LanguageSystem? _languagesField;
     private ContainerSystem? _containersField;

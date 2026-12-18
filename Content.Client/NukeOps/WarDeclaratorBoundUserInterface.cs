@@ -18,7 +18,7 @@ using Robust.Shared.Timing;
 namespace Content.Client.NukeOps;
 
 [UsedImplicitly]
-public  WarDeclaratorBoundUserInterface : BoundUserInterface
+public sealed class WarDeclaratorBoundUserInterface : BoundUserInterface
 {
     [Dependency] private readonly IConfigurationManager _cfg = default!;
 

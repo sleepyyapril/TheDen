@@ -13,7 +13,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Server._DEN.Hub;
 
-public sealed partial class HubManager
+public sealed class HubManager
 {
     [Dependency] private readonly IHttpClientHolder _holder = null!;
     [Dependency] private readonly IPrototypeManager _protoManager = null!;

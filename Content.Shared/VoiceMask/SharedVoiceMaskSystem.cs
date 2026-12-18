@@ -15,7 +15,7 @@ public enum VoiceMaskUIKey : byte
 }
 
 [Serializable, NetSerializable]
-public sealed partial class VoiceMaskBuiState : BoundUserInterfaceState
+public sealed class VoiceMaskBuiState : BoundUserInterfaceState
 {
     public readonly string Name;
     public readonly string? Verb;
@@ -28,7 +28,7 @@ public sealed partial class VoiceMaskBuiState : BoundUserInterfaceState
 }
 
 [Serializable, NetSerializable]
-public sealed partial class VoiceMaskChangeNameMessage : BoundUserInterfaceMessage
+public sealed class VoiceMaskChangeNameMessage : BoundUserInterfaceMessage
 {
     public readonly string Name;
 
@@ -42,7 +42,7 @@ public sealed partial class VoiceMaskChangeNameMessage : BoundUserInterfaceMessa
 /// Change the speech verb prototype to override, or null to use the user's verb.
 /// </summary>
 [Serializable, NetSerializable]
-public sealed partial class VoiceMaskChangeVerbMessage : BoundUserInterfaceMessage
+public sealed class VoiceMaskChangeVerbMessage : BoundUserInterfaceMessage
 {
     public readonly string? Verb;
 

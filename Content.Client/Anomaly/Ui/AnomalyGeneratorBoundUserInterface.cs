@@ -13,7 +13,7 @@ using Robust.Client.UserInterface;
 namespace Content.Client.Anomaly.Ui;
 
 [UsedImplicitly]
-public  AnomalyGeneratorBoundUserInterface : BoundUserInterface
+public sealed class AnomalyGeneratorBoundUserInterface : BoundUserInterface
 {
     private AnomalyGeneratorWindow? _window;
 

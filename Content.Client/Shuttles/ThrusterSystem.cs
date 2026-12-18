@@ -12,7 +12,7 @@ namespace Content.Client.Shuttles;
 /// <summary>
 /// Handles making a thruster visibly turn on/emit an exhaust plume according to its state. 
 /// </summary>
-public  ThrusterSystem : VisualizerSystem<ThrusterComponent>
+public sealed class ThrusterSystem : VisualizerSystem<ThrusterComponent>
 {
     /// <summary>
     /// Updates whether or not the thruster is visibly active/thrusting.

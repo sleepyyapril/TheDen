@@ -22,7 +22,7 @@ using Robust.Shared.Prototypes;
 namespace Content.Server.Roles
 {
     [AdminCommand(AdminFlags.Admin)]
-    public sealed partial class AddRoleCommand : IConsoleCommand
+    public sealed class AddRoleCommand : IConsoleCommand
     {
         [Dependency] private readonly EntityManager _entityManager = default!;
 

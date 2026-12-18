@@ -15,7 +15,7 @@ using Robust.Shared.Physics;
 
 namespace Content.Client.Sprite;
 
-public  SpriteFadeSystem : EntitySystem
+public sealed class SpriteFadeSystem : EntitySystem
 {
     /*
      * If the player entity is obstructed under the specified components then it will drop the alpha for that entity

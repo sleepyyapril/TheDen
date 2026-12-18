@@ -80,4 +80,4 @@ public enum CultStage : byte
     Pentagram
 }
 
-public sealed partial class BloodCultNarsieSummoned : EntityEventArgs;
+public sealed class BloodCultNarsieSummoned : EntityEventArgs;

@@ -524,7 +524,7 @@ namespace Content.Server.RoundEnd
         }
     }
 
-    public sealed partial class RoundEndSystemChangedEvent : EntityEventArgs
+    public sealed class RoundEndSystemChangedEvent : EntityEventArgs
     {
         public static RoundEndSystemChangedEvent Default { get; } = new();
     }

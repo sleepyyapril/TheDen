@@ -95,7 +95,7 @@ public sealed partial class ClothingComponent : Component
 }
 
 [Serializable, NetSerializable]
-public sealed partial class ClothingComponentState : ComponentState
+public sealed class ClothingComponentState : ComponentState
 {
     public string? EquippedPrefix;
 

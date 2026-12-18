@@ -17,7 +17,7 @@ namespace Content.Server.Objectives.Systems;
 /// <summary>
 /// Handles checking the job blacklist for this objective.
 /// </summary>
-public sealed partial class NotJobsRequirementSystem : EntitySystem
+public sealed class NotJobsRequirementSystem : EntitySystem
 {
     public override void Initialize()
     {

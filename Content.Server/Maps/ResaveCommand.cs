@@ -22,7 +22,7 @@ namespace Content.Server.Maps;
 /// Loads every map and resaves it into the data folder.
 /// </summary>
 [AdminCommand(AdminFlags.Mapping)]
-public sealed partial class ResaveCommand : LocalizedCommands
+public sealed class ResaveCommand : LocalizedCommands
 {
     [Dependency] private readonly IEntityManager _entManager = default!;
     [Dependency] private readonly IResourceManager _res = default!;

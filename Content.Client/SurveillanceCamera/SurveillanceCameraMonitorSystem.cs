@@ -8,7 +8,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Client.SurveillanceCamera;
 
-public  SurveillanceCameraMonitorSystem : EntitySystem
+public sealed class SurveillanceCameraMonitorSystem : EntitySystem
 {
     public override void Update(float frameTime)
     {

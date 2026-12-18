@@ -11,7 +11,7 @@ using Robust.Client.GameObjects;
 namespace Content.Client.Anomaly.Ui;
 
 [UsedImplicitly]
-public  AnomalyScannerBoundUserInterface : BoundUserInterface
+public sealed class AnomalyScannerBoundUserInterface : BoundUserInterface
 {
     private AnomalyScannerMenu? _menu;
 

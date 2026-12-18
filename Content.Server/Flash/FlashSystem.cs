@@ -70,7 +70,7 @@ using Content.Shared.Eye.Blinding.Systems;
 
 namespace Content.Server.Flash
 {
-    internal sealed partial class FlashSystem : SharedFlashSystem
+    internal sealed class FlashSystem : SharedFlashSystem
     {
         [Dependency] private readonly AppearanceSystem _appearance = default!;
         [Dependency] private readonly AudioSystem _audio = default!;
@@ -268,7 +268,7 @@ namespace Content.Server.Flash
         }
     }
 
-    public sealed partial class FlashAttemptEvent : CancellableEntityEventArgs
+    public sealed class FlashAttemptEvent : CancellableEntityEventArgs
     {
         public readonly EntityUid Target;
         public readonly EntityUid? User;

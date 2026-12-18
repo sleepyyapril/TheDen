@@ -22,7 +22,7 @@ namespace Content.Server.Worldgen.Systems.Debris;
 /// <summary>
 ///     This handles placing debris within the world evenly with rng, primarily for structures like asteroid fields.
 /// </summary>
-public sealed partial class DebrisFeaturePlacerSystem : BaseWorldSystem
+public sealed class DebrisFeaturePlacerSystem : BaseWorldSystem
 {
     [Dependency] private readonly NoiseIndexSystem _noiseIndex = default!;
     [Dependency] private readonly PoissonDiskSampler _sampler = default!;

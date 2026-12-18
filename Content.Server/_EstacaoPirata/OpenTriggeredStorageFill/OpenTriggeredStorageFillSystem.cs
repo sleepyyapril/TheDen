@@ -20,7 +20,7 @@ namespace Content.Server._EstacaoPirata.OpenTriggeredStorageFill;
 /// <summary>
 /// This handles...
 /// </summary>
-public sealed partial class OpenTriggeredStorageFillSystem : EntitySystem
+public sealed class OpenTriggeredStorageFillSystem : EntitySystem
 {
 
     [Dependency] private readonly SharedStorageSystem _storage = default!;

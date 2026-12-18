@@ -12,7 +12,7 @@ namespace Content.Server.Xenoarchaeology.XenoArtifacts.Effects.Systems;
 /// <summary>
 /// This handles <see cref="TriggerArtifactComponent"/>
 /// </summary>
-public sealed partial class TriggerArtifactSystem : EntitySystem
+public sealed class TriggerArtifactSystem : EntitySystem
 {
     [Dependency] private readonly TriggerSystem _trigger = default!;
 

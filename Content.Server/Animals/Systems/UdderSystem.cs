@@ -37,7 +37,7 @@ namespace Content.Server.Animals.Systems;
 ///     Gives ability to produce milkable reagents, produces endless if the
 ///     owner has no HungerComponent
 /// </summary>
-internal sealed partial class UdderSystem : EntitySystem
+internal sealed class UdderSystem : EntitySystem
 {
     [Dependency] private readonly HungerSystem _hunger = default!;
     [Dependency] private readonly IGameTiming _timing = default!;

@@ -12,7 +12,7 @@ using Content.Server.Explosion.Components.OnTrigger;
 
 namespace Content.Server.Explosion.EntitySystems;
 
-public sealed partial class TwoStageTriggerSystem : EntitySystem
+public sealed class TwoStageTriggerSystem : EntitySystem
 {
     [Dependency] private readonly IComponentFactory _factory = default!;
     [Dependency] private readonly IGameTiming _timing = default!;

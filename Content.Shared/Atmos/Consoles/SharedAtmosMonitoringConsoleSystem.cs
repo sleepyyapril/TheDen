@@ -57,7 +57,7 @@ public abstract class SharedAtmosMonitoringConsoleSystem : EntitySystem
     #region: System messages
 
     [Serializable, NetSerializable]
-    protected sealed partial class AtmosMonitoringConsoleState(
+    protected sealed class AtmosMonitoringConsoleState(
         Dictionary<Vector2i, Dictionary<AtmosMonitoringConsoleSubnet, ulong>> chunks,
         Dictionary<NetEntity, AtmosDeviceNavMapData> atmosDevices)
         : ComponentState
@@ -67,7 +67,7 @@ public abstract class SharedAtmosMonitoringConsoleSystem : EntitySystem
     }
 
     [Serializable, NetSerializable]
-    protected sealed partial class AtmosMonitoringConsoleDeltaState(
+    protected sealed class AtmosMonitoringConsoleDeltaState(
         Dictionary<Vector2i, Dictionary<AtmosMonitoringConsoleSubnet, ulong>> modifiedChunks,
         Dictionary<NetEntity, AtmosDeviceNavMapData> atmosDevices,
         HashSet<Vector2i> allChunks)

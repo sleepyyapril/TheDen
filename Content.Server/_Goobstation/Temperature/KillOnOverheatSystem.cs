@@ -12,7 +12,7 @@ using Content.Shared.Damage.Components;
 
 namespace Content.Server._Goobstation.Temperature;
 
-public sealed partial class KillOnOverheatSystem : EntitySystem
+public sealed class KillOnOverheatSystem : EntitySystem
 {
     [Dependency] private readonly MobStateSystem _mob = default!;
     [Dependency] private readonly SharedPopupSystem _popup = default!;

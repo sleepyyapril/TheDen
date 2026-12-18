@@ -7,7 +7,7 @@ using Content.Shared.Shuttles.Systems;
 
 namespace Content.Client.Shuttles.Systems;
 
-public  RadarConsoleSystem : SharedRadarConsoleSystem
+public sealed class RadarConsoleSystem : SharedRadarConsoleSystem
 {
 
 }

@@ -108,7 +108,7 @@ namespace Content.Shared.Damage
     }
 
     [Serializable, NetSerializable]
-    public sealed partial class DamageableComponentState : ComponentState
+    public sealed class DamageableComponentState : ComponentState
     {
         public readonly Dictionary<string, FixedPoint2> DamageDict;
         public readonly string? ModifierSetId;

@@ -18,7 +18,7 @@ namespace Content.Shared.Frontier.Storage.EntitySystems;
 /// <summary>
 /// <see cref="MaterialReclaimerMagnetPickupComponent"/>
 /// </summary>
-public sealed partial class MaterialReclaimerMagnetPickupSystem : EntitySystem
+public sealed class MaterialReclaimerMagnetPickupSystem : EntitySystem
 {
     [Dependency] private readonly IGameTiming _timing = default!;
     [Dependency] private readonly EntityLookupSystem _lookup = default!;

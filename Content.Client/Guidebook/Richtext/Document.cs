@@ -13,7 +13,7 @@ namespace Content.Client.Guidebook.Richtext;
 /// <summary>
 /// A document, containing arbitrary text and UI elements.
 /// </summary>
-public  Document : BoxContainer, IDocumentTag
+public sealed class Document : BoxContainer, IDocumentTag
 {
     public Document()
     {

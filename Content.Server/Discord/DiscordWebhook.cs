@@ -12,7 +12,7 @@ using System.Threading.Tasks;
 
 namespace Content.Server.Discord;
 
-public sealed partial class DiscordWebhook : IPostInjectInit
+public sealed class DiscordWebhook : IPostInjectInit
 {
     [Dependency] private readonly ILogManager _log = default!;
 

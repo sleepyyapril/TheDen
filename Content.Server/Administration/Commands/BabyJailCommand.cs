@@ -16,7 +16,7 @@ using Robust.Shared.Console;
 namespace Content.Server.Administration.Commands;
 
 [AdminCommand(AdminFlags.Server)]
-public sealed partial class BabyJailCommand : LocalizedCommands
+public sealed class BabyJailCommand : LocalizedCommands
 {
     [Dependency] private readonly IConfigurationManager _cfg = default!;
 
@@ -59,7 +59,7 @@ public sealed partial class BabyJailCommand : LocalizedCommands
 
 
 [AdminCommand(AdminFlags.Server)]
-public sealed partial class BabyJailShowReasonCommand : LocalizedCommands
+public sealed class BabyJailShowReasonCommand : LocalizedCommands
 {
     [Dependency] private readonly IConfigurationManager _cfg = default!;
 
@@ -79,7 +79,7 @@ public sealed partial class BabyJailShowReasonCommand : LocalizedCommands
 }
 
 [AdminCommand(AdminFlags.Server)]
-public sealed partial class BabyJailMinAccountAgeCommand : LocalizedCommands
+public sealed class BabyJailMinAccountAgeCommand : LocalizedCommands
 {
     [Dependency] private readonly IConfigurationManager _cfg = default!;
 
@@ -112,7 +112,7 @@ public sealed partial class BabyJailMinAccountAgeCommand : LocalizedCommands
 }
 
 [AdminCommand(AdminFlags.Server)]
-public sealed partial class BabyJailMinOverallHoursCommand : LocalizedCommands
+public sealed class BabyJailMinOverallHoursCommand : LocalizedCommands
 {
     [Dependency] private readonly IConfigurationManager _cfg = default!;
 

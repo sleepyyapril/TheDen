@@ -16,7 +16,7 @@ using Robust.Shared.GameStates;
 
 namespace Content.Client.Cuffs;
 
-public  CuffableSystem : SharedCuffableSystem
+public sealed class CuffableSystem : SharedCuffableSystem
 {
     [Dependency] private readonly ActionBlockerSystem _actionBlocker = default!;
 

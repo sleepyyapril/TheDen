@@ -8,7 +8,7 @@ using Robust.Shared.Serialization;
 namespace Content.Shared.Mood;
 
 [Serializable, NetSerializable]
-public sealed partial class MoodEffectEvent : EntityEventArgs
+public sealed class MoodEffectEvent : EntityEventArgs
 {
     /// <summary>
     ///     ID of the moodlet prototype to use
@@ -38,7 +38,7 @@ public sealed partial class MoodEffectEvent : EntityEventArgs
 }
 
 [Serializable, NetSerializable]
-public sealed partial class MoodRemoveEffectEvent : EntityEventArgs
+public sealed class MoodRemoveEffectEvent : EntityEventArgs
 {
     public string EffectId;
 

@@ -16,7 +16,7 @@ namespace Content.Shared.Radiation.Systems;
 ///     Contains all information about encountered radiation blockers.
 /// </summary>
 [Serializable, NetSerializable]
-public sealed partial class RadiationRay
+public sealed class RadiationRay
 {
     /// <summary>
     ///     Map on which source and receiver are placed.

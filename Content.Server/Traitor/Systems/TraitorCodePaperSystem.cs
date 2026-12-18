@@ -17,7 +17,7 @@ using Content.Shared.Paper;
 
 namespace Content.Server.Traitor.Systems;
 
-public sealed partial class TraitorCodePaperSystem : EntitySystem
+public sealed class TraitorCodePaperSystem : EntitySystem
 {
     [Dependency] private readonly GameTicker _gameTicker = default!;
     [Dependency] private readonly TraitorRuleSystem _traitorRuleSystem = default!;

@@ -9,7 +9,7 @@ namespace Content.Shared.Radiation.Events;
 ///     Raised on entity when it was irradiated
 ///     by some radiation source.
 /// </summary>
-public sealed partial class OnIrradiatedEvent : EntityEventArgs
+public sealed class OnIrradiatedEvent : EntityEventArgs
 {
     public readonly float FrameTime;
 

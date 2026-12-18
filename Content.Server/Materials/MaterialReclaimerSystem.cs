@@ -58,7 +58,7 @@ using Robust.Shared.Prototypes;
 namespace Content.Server.Materials;
 
 /// <inheritdoc/>
-public sealed partial class MaterialReclaimerSystem : SharedMaterialReclaimerSystem
+public sealed class MaterialReclaimerSystem : SharedMaterialReclaimerSystem
 {
     [Dependency] private readonly AppearanceSystem _appearance = default!;
     [Dependency] private readonly GhostSystem _ghostSystem = default!;

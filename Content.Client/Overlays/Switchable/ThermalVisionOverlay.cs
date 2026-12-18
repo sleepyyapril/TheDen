@@ -23,7 +23,7 @@ using Content.Shared._Impstation.Replicator;
 
 namespace Content.Client.Overlays.Switchable;
 
-public  ThermalVisionOverlay : Overlay
+public sealed class ThermalVisionOverlay : Overlay
 {
     [Dependency] private readonly IEntityManager _entity = default!;
     [Dependency] private readonly IPlayerManager _player = default!;

@@ -33,7 +33,7 @@ using Direction = Robust.Shared.Maths.Direction;
 
 namespace Content.Client.UserInterface.Systems.Actions.Controls;
 
-public  ActionButton : Control, IEntityControl
+public sealed class ActionButton : Control, IEntityControl
 {
     private IEntityManager _entities;
     private SpriteSystem? _spriteSys;

@@ -14,7 +14,7 @@ namespace Content.Shared._NF.Shuttles.Events
     /// Raised on the client when it wishes to not have 2 docking ports docked.
     /// </summary>
     [Serializable, NetSerializable]
-    public sealed partial class SetInertiaDampeningRequest : BoundUserInterfaceMessage
+    public sealed class SetInertiaDampeningRequest : BoundUserInterfaceMessage
     {
         public NetEntity? ShuttleEntityUid { get; set; }
         public InertiaDampeningMode Mode { get; set; }

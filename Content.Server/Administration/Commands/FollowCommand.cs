@@ -12,7 +12,7 @@ using Robust.Shared.Enums;
 namespace Content.Server.Administration.Commands;
 
 [AdminCommand(AdminFlags.Admin)]
-public sealed partial class FollowCommand : IConsoleCommand
+public sealed class FollowCommand : IConsoleCommand
 {
     [Dependency] private readonly IEntityManager _entManager = default!;
 

@@ -21,7 +21,7 @@ using Robust.Shared.Prototypes;
 namespace Content.Server.GameTicking.Commands
 {
     [AdminCommand(AdminFlags.Round)]
-    sealed partial class ForceMapCommand : IConsoleCommand
+    sealed class ForceMapCommand : IConsoleCommand
     {
         [Dependency] private readonly IConfigurationManager _configurationManager = default!;
 

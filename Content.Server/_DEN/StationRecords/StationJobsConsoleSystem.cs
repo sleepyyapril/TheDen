@@ -19,7 +19,7 @@ using Robust.Shared.Prototypes;
 namespace Content.Server._DEN.StationRecords;
 
 
-public sealed partial class StationJobsConsoleSystem : EntitySystem
+public sealed class StationJobsConsoleSystem : EntitySystem
 {
     [Dependency] private readonly StationSystem _station = default!;
     [Dependency] private readonly AccessReaderSystem _access = default!;

@@ -28,7 +28,7 @@ using Robust.Client.UserInterface.Controls;
 namespace Content.Client.Storage;
 
 [UsedImplicitly]
-public  StorageBoundUserInterface : BoundUserInterface
+public sealed class StorageBoundUserInterface : BoundUserInterface
 {
     private StorageWindow? _window;
 

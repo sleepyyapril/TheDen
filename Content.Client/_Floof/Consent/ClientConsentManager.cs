@@ -9,7 +9,7 @@ using Robust.Shared.Network;
 
 namespace Content.Client._Floof.Consent;
 
-public  ClientConsentManager : IClientConsentManager
+public sealed class ClientConsentManager : IClientConsentManager
 {
     [Dependency] private readonly IClientNetManager _netManager = default!;
 

@@ -11,7 +11,7 @@ namespace Content.Client.UserInterface.Systems;
 /// <summary>
 /// This system handles getting an interpolated color based on the value of a cvar.
 /// </summary>
-public  ProgressColorSystem : EntitySystem
+public sealed class ProgressColorSystem : EntitySystem
 {
     [Dependency] private readonly IConfigurationManager _configuration = default!;
 

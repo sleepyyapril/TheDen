@@ -17,7 +17,7 @@ public enum SprayPainterUiKey
 }
 
 [Serializable, NetSerializable]
-public sealed partial class SprayPainterSpritePickedMessage : BoundUserInterfaceMessage
+public sealed class SprayPainterSpritePickedMessage : BoundUserInterfaceMessage
 {
     public readonly int Index;
 
@@ -28,7 +28,7 @@ public sealed partial class SprayPainterSpritePickedMessage : BoundUserInterface
 }
 
 [Serializable, NetSerializable]
-public sealed partial class SprayPainterColorPickedMessage : BoundUserInterfaceMessage
+public sealed class SprayPainterColorPickedMessage : BoundUserInterfaceMessage
 {
     public readonly string? Key;
 

@@ -11,7 +11,7 @@ using Robust.Shared.Random;
 
 namespace Content.Server.Research.Systems;
 
-public sealed partial class ResearchStealerSystem : SharedResearchStealerSystem
+public sealed class ResearchStealerSystem : SharedResearchStealerSystem
 {
     [Dependency] private readonly SharedResearchSystem _research = default!;
     [Dependency] private readonly IRobustRandom _random = default!;

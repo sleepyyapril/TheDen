@@ -8,7 +8,7 @@ using Robust.Client.UserInterface;
 
 namespace Content.Client._DV.Salvage.UI;
 
-public  MiningVoucherBoundUserInterface : BoundUserInterface
+public sealed class MiningVoucherBoundUserInterface : BoundUserInterface
 {
     [ViewVariables]
     private MiningVoucherMenu? _menu;

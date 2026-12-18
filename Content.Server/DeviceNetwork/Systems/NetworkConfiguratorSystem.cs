@@ -50,7 +50,7 @@ using Robust.Shared.Utility;
 namespace Content.Server.DeviceNetwork.Systems;
 
 [UsedImplicitly]
-public sealed partial class NetworkConfiguratorSystem : SharedNetworkConfiguratorSystem
+public sealed class NetworkConfiguratorSystem : SharedNetworkConfiguratorSystem
 {
     [Dependency] private readonly DeviceListSystem _deviceListSystem = default!;
     [Dependency] private readonly DeviceLinkSystem _deviceLinkSystem = default!;

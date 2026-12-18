@@ -15,7 +15,7 @@ namespace Content.Shared.Pointing;
 ///     Event raised when someone runs the client-side pointing verb.
 /// </summary>
 [Serializable, NetSerializable]
-public sealed partial class PointingAttemptEvent : EntityEventArgs
+public sealed class PointingAttemptEvent : EntityEventArgs
 {
     public NetEntity Target;
 

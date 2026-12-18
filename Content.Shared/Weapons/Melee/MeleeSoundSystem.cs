@@ -16,7 +16,7 @@ namespace Content.Shared.Weapons.Melee;
 /// <summary>
 /// This handles <see cref="MeleeSoundComponent"/>
 /// </summary>
-public sealed partial class MeleeSoundSystem : EntitySystem
+public sealed class MeleeSoundSystem : EntitySystem
 {
     [Dependency] private readonly SharedAudioSystem _audio = default!;
 

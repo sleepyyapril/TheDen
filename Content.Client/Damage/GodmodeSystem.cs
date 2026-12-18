@@ -8,7 +8,7 @@ using Content.Shared.Damage.Systems;
 
 namespace Content.Client.Damage;
 
-public  GodmodeSystem : SharedGodmodeSystem
+public sealed class GodmodeSystem : SharedGodmodeSystem
 {
 
 }

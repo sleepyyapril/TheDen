@@ -17,7 +17,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Server._Floof.Consent;
 
-public sealed partial class ConsentSystem : SharedConsentSystem
+public sealed class ConsentSystem : SharedConsentSystem
 {
     [Dependency] private readonly IPlayerManager _playerManager = null!;
     [Dependency] private readonly IPrototypeManager _prototypeManager = null!;

@@ -20,7 +20,7 @@ using System.Linq;
 
 namespace Content.Server._DV.Weapons.Ranged.Systems;
 
-public sealed partial class EnergyGunSystem : EntitySystem
+public sealed class EnergyGunSystem : EntitySystem
 {
     [Dependency] private readonly IPrototypeManager _prototypeManager = default!;
     [Dependency] private readonly PopupSystem _popupSystem = default!;

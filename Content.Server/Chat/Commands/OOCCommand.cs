@@ -20,7 +20,7 @@ using Robust.Shared.Console;
 namespace Content.Server.Chat.Commands
 {
     [AnyCommand]
-    internal sealed partial class OOCCommand : IConsoleCommand
+    internal sealed class OOCCommand : IConsoleCommand
     {
         public string Command => "ooc";
         public string Description => "Send Out Of Character chat messages.";

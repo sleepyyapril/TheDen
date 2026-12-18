@@ -17,7 +17,7 @@ using Content.Shared.Tag;
 
 namespace Content.Server.Nutrition.EntitySystems
 {
-    public sealed partial class TrashOnSolutionEmptySystem : EntitySystem
+    public sealed class TrashOnSolutionEmptySystem : EntitySystem
     {
         [Dependency] private readonly SolutionContainerSystem _solutionContainerSystem = default!;
         [Dependency] private readonly TagSystem _tagSystem = default!;

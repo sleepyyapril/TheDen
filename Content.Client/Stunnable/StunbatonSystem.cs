@@ -7,6 +7,6 @@ using Content.Shared.Stunnable;
 
 namespace Content.Client.Stunnable;
 
-public  StunbatonSystem : SharedStunbatonSystem
+public sealed class StunbatonSystem : SharedStunbatonSystem
 {
 }

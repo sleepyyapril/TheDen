@@ -11,7 +11,7 @@ using Content.Shared.Humanoid;
 
 namespace Content.Shared._DV.Harpy;
 
-public sealed partial class HarpyVisualsSystem : EntitySystem
+public sealed class HarpyVisualsSystem : EntitySystem
 {
     [Dependency] private readonly TagSystem _tagSystem = default!;
     [Dependency] private readonly SharedHumanoidAppearanceSystem _humanoidSystem = default!;

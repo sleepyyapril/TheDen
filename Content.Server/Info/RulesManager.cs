@@ -17,7 +17,7 @@ using Robust.Shared.Network;
 
 namespace Content.Server.Info;
 
-public sealed partial class RulesManager
+public sealed class RulesManager
 {
     [Dependency] private readonly IServerDbManager _dbManager = default!;
     [Dependency] private readonly INetManager _netManager = default!;

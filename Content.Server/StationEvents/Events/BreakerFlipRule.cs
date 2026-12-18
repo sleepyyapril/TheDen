@@ -24,7 +24,7 @@ using Robust.Shared.Player;
 namespace Content.Server.StationEvents.Events;
 
 [UsedImplicitly]
-public sealed partial class BreakerFlipRule : StationEventSystem<BreakerFlipRuleComponent>
+public sealed class BreakerFlipRule : StationEventSystem<BreakerFlipRuleComponent>
 {
     [Dependency] private readonly ApcSystem _apcSystem = default!;
     [Dependency] private readonly AnnouncerSystem _announcer = default!;

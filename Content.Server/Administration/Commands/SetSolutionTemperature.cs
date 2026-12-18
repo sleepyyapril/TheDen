@@ -17,7 +17,7 @@ using System.Linq;
 namespace Content.Server.Administration.Commands
 {
     [AdminCommand(AdminFlags.Fun)]
-    public sealed partial class SetSolutionTemperature : IConsoleCommand
+    public sealed class SetSolutionTemperature : IConsoleCommand
     {
         [Dependency] private readonly IEntityManager _entManager = default!;
 

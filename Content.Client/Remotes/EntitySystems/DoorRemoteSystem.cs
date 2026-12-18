@@ -10,7 +10,7 @@ using Content.Shared.Remotes.Components;
 
 namespace Content.Client.Remotes.EntitySystems;
 
-public  DoorRemoteSystem : SharedDoorRemoteSystem
+public sealed class DoorRemoteSystem : SharedDoorRemoteSystem
 {
     public override void Initialize()
     {

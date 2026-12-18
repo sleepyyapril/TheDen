@@ -12,7 +12,7 @@ namespace Content.Shared._Floof.Examine;
 ///     Raised client->server to update its entity's custom examine message.
 /// </summary>
 [Serializable, NetSerializable]
-public sealed partial class SetCustomExamineMessage : EntityEventArgs
+public sealed class SetCustomExamineMessage : EntityEventArgs
 {
     public NetEntity Target;
 

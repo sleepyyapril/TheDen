@@ -25,7 +25,7 @@ using Content.Shared.NPC.Systems;
 
 namespace Content.Server.LifeDrainer;
 
-public sealed partial class LifeDrainerSystem : EntitySystem
+public sealed class LifeDrainerSystem : EntitySystem
 {
     [Dependency] private readonly ActionBlockerSystem _actionBlocker = default!;
     [Dependency] private readonly DamageableSystem _damageable = default!;

@@ -33,7 +33,7 @@ namespace Content.Client.Chemistry.UI
     /// Initializes a <see cref="ReagentDispenserWindow"/> and updates it when new server messages are received.
     /// </summary>
     [UsedImplicitly]
-    public  ReagentDispenserBoundUserInterface : BoundUserInterface
+    public sealed class ReagentDispenserBoundUserInterface : BoundUserInterface
     {
         [ViewVariables]
         private ReagentDispenserWindow? _window;

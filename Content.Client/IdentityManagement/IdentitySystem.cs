@@ -10,6 +10,6 @@ using Content.Shared.IdentityManagement;
 
 namespace Content.Client.IdentityManagement;
 
-public  IdentitySystem : SharedIdentitySystem
+public sealed class IdentitySystem : SharedIdentitySystem
 {
 }

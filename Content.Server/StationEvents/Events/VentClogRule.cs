@@ -32,7 +32,7 @@ using System.Linq;
 namespace Content.Server.StationEvents.Events;
 
 [UsedImplicitly]
-public sealed partial class VentClogRule : StationEventSystem<VentClogRuleComponent>
+public sealed class VentClogRule : StationEventSystem<VentClogRuleComponent>
 {
     [Dependency] private readonly SmokeSystem _smoke = default!;
 

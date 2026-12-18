@@ -18,7 +18,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Client.Weapons.Ranged;
 
-public  GunSpreadOverlay : Overlay
+public sealed class GunSpreadOverlay : Overlay
 {
     public override OverlaySpace Space => OverlaySpace.WorldSpace;
 

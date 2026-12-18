@@ -14,7 +14,7 @@ using Robust.Shared.Enums;
 namespace Content.Server.Language.Commands;
 
 [AnyCommand]
-public sealed partial class SayLanguageCommand : IConsoleCommand
+public sealed class SayLanguageCommand : IConsoleCommand
 {
     public string Command => "saylang";
     public string Description => Loc.GetString("command-saylang-desc");

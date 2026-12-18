@@ -8,7 +8,7 @@ using Content.Server.Emp;
 
 namespace Content.Server._Goobstation.Wizard.Systems;
 
-public sealed partial class EmpImmuneSystem : EntitySystem
+public sealed class EmpImmuneSystem : EntitySystem
 {
     public override void Initialize()
     {

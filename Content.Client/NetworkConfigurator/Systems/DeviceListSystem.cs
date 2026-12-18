@@ -10,6 +10,6 @@ using Content.Shared.DeviceNetwork.Systems;
 
 namespace Content.Client.NetworkConfigurator.Systems;
 
-public  DeviceListSystem : SharedDeviceListSystem
+public sealed class DeviceListSystem : SharedDeviceListSystem
 {
 }

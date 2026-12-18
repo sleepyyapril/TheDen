@@ -12,7 +12,7 @@ using Content.Client.Items;
 
 namespace Content.Client.GPS.Systems;
 
-public  HandheldGpsSystem : EntitySystem
+public sealed class HandheldGpsSystem : EntitySystem
 {
     public override void Initialize()
     {

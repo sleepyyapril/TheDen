@@ -12,7 +12,7 @@ using Robust.Server.Audio;
 
 namespace Content.Server.Materials;
 
-public sealed partial class ProduceMaterialExtractorSystem : EntitySystem
+public sealed class ProduceMaterialExtractorSystem : EntitySystem
 {
     [Dependency] private readonly AudioSystem _audio = default!;
     [Dependency] private readonly MaterialStorageSystem _materialStorage = default!;

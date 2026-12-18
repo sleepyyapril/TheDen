@@ -10,7 +10,7 @@ using Content.Shared.Physics;
 
 namespace Content.Server.Station.Systems;
 
-public sealed partial class StationDampeningSystem : EntitySystem
+public sealed class StationDampeningSystem : EntitySystem
 {
     public override void Initialize()
     {

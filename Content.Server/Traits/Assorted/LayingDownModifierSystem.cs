@@ -10,7 +10,7 @@ using Content.Shared.Standing;
 
 namespace Content.Shared.Traits.Assorted.Systems;
 
-public sealed partial class LayingDownModifierSystem : EntitySystem
+public sealed class LayingDownModifierSystem : EntitySystem
 {
     public override void Initialize()
     {

@@ -7,7 +7,7 @@ using Content.Shared.Research.Systems;
 
 namespace Content.Client.Research;
 
-public  ResearchSystem : SharedResearchSystem
+public sealed class ResearchSystem : SharedResearchSystem
 {
 
 }

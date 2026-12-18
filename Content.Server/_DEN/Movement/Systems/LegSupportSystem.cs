@@ -6,5 +6,5 @@ using Content.Shared._DEN.Movement.Systems;
 
 namespace Content.Server._DEN.Movement.Systems;
 
-public sealed partial class LegSupportSystem : SharedLegSupportSystem
+public sealed class LegSupportSystem : SharedLegSupportSystem
 { }

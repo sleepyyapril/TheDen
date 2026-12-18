@@ -20,7 +20,7 @@ using Content.Shared.Paper;
 
 namespace Content.Server._Goobstation.TapeRecorder;
 
-public sealed partial class TapeRecorderSystem : SharedTapeRecorderSystem
+public sealed class TapeRecorderSystem : SharedTapeRecorderSystem
 {
     [Dependency] private readonly ChatSystem _chat = default!;
     [Dependency] private readonly HandsSystem _hands = default!;

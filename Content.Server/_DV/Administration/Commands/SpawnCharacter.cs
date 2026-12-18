@@ -28,7 +28,7 @@ using Robust.Shared.Prototypes;
 namespace Content.Server._DV.Administration.Commands;
 
 [AdminCommand(AdminFlags.Admin)]
-public sealed partial class SpawnCharacter : LocalizedEntityCommands
+public sealed class SpawnCharacter : LocalizedEntityCommands
 {
 
     [Dependency] private readonly IEntitySystemManager _entitySys = default!;

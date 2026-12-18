@@ -18,7 +18,7 @@ using Content.Shared.Silicons.Bots;
 
 namespace Content.Server.Silicons.Bots;
 
-public sealed partial class PlantbotSystem : SharedPlantbotSystem
+public sealed class PlantbotSystem : SharedPlantbotSystem
 {
     [Dependency] private readonly ActionsSystem _actions = default!;
     [Dependency] private readonly ChatSystem _chat = default!;

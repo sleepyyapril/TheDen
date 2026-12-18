@@ -11,7 +11,7 @@ using Robust.Shared.Console;
 namespace Content.Server.Administration.Commands;
 
 [AdminCommand(AdminFlags.Admin)]
-public sealed partial class ClearBluespaceLockerLinks : IConsoleCommand
+public sealed class ClearBluespaceLockerLinks : IConsoleCommand
 {
     [Dependency] private readonly IEntityManager _entityManager = default!;
 

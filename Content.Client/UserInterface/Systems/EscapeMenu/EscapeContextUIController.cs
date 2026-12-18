@@ -15,7 +15,7 @@ using Robust.Shared.Input.Binding;
 namespace Content.Client.UserInterface.Systems.EscapeMenu;
 
 [UsedImplicitly]
-public  EscapeContextUIController : UIController
+public sealed class EscapeContextUIController : UIController
 {
     [Dependency] private readonly IInputManager _inputManager = default!;
 

@@ -12,7 +12,7 @@ using Robust.Shared.Map.Enumerators;
 
 namespace Content.Server.Tiles;
 
-public sealed partial class RequiresTileSystem : EntitySystem
+public sealed class RequiresTileSystem : EntitySystem
 {
     /*
      * Needs to be on server as client can't predict QueueDel.

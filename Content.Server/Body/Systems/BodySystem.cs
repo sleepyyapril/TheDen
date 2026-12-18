@@ -58,7 +58,7 @@ using Content.Shared.Gibbing.Events;
 
 namespace Content.Server.Body.Systems;
 
-public sealed partial class BodySystem : SharedBodySystem
+public sealed class BodySystem : SharedBodySystem
 {
     [Dependency] private readonly GhostSystem _ghostSystem = default!;
     [Dependency] private readonly IGameTiming _gameTiming = default!;

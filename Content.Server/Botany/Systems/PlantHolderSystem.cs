@@ -60,7 +60,7 @@ using Content.Shared.Labels.Components;
 
 namespace Content.Server.Botany.Systems;
 
-public sealed partial class PlantHolderSystem : EntitySystem
+public sealed class PlantHolderSystem : EntitySystem
 {
     [Dependency] private readonly AtmosphereSystem _atmosphere = default!;
     [Dependency] private readonly BotanySystem _botany = default!;

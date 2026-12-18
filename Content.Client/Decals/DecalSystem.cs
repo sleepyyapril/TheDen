@@ -21,7 +21,7 @@ using static Content.Shared.Decals.DecalGridComponent;
 
 namespace Content.Client.Decals
 {
-    public  DecalSystem : SharedDecalSystem
+    public sealed class DecalSystem : SharedDecalSystem
     {
         [Dependency] private readonly IOverlayManager _overlayManager = default!;
         [Dependency] private readonly SpriteSystem _sprites = default!;

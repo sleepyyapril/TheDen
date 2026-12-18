@@ -12,7 +12,7 @@ using Robust.Shared.GameStates;
 
 namespace Content.Client.Salvage;
 
-public  SalvageSystem : SharedSalvageSystem
+public sealed class SalvageSystem : SharedSalvageSystem
 {
     [Dependency] private readonly IPlayerManager _playerManager = default!;
     [Dependency] private readonly ContentAudioSystem _audio = default!;

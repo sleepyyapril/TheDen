@@ -17,7 +17,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Client.Chemistry.UI;
 
-public  InjectorStatusControl : Control
+public sealed class InjectorStatusControl : Control
 {
     private readonly Entity<InjectorComponent> _parent;
     private readonly SharedSolutionContainerSystem _solutionContainers;

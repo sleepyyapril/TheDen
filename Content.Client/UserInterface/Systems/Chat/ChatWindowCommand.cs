@@ -7,7 +7,7 @@ namespace Content.Client.UserInterface.Systems.Chat;
 /// Command which creates a window containing a chatbox
 /// </summary>
 [UsedImplicitly]
-public  ChatWindowCommand : LocalizedCommands
+public sealed class ChatWindowCommand : LocalizedCommands
 {
     public override string Command => "chatwindow";
 
@@ -22,7 +22,7 @@ public  ChatWindowCommand : LocalizedCommands
 /// Command which creates a window containing a chatbox configured for admin use
 /// </summary>
 [UsedImplicitly]
-public  AdminChatWindowCommand : LocalizedCommands
+public sealed class AdminChatWindowCommand : LocalizedCommands
 {
     public override string Command => "achatwindow";
 

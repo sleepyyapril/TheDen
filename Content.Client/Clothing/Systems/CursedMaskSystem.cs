@@ -8,4 +8,4 @@ using Content.Shared.Clothing;
 namespace Content.Client.Clothing.Systems;
 
 /// <inheritdoc/>
-public  CursedMaskSystem : SharedCursedMaskSystem;
+public sealed class CursedMaskSystem : SharedCursedMaskSystem;

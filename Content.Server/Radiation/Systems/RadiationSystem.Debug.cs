@@ -94,7 +94,7 @@ public partial class RadiationSystem
 ///     Toggle visibility of radiation rays coming from rad sources.
 /// </summary>
 [AdminCommand(AdminFlags.Admin)]
-public sealed partial class RadiationViewCommand : IConsoleCommand
+public sealed class RadiationViewCommand : IConsoleCommand
 {
     public string Command => "showradiation";
     public string Description => Loc.GetString("radiation-command-description");

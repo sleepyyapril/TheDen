@@ -13,7 +13,7 @@ namespace Content.Client._Goobstation.TapeRecorder;
 /// <summary>
 /// Required for client side prediction stuff
 /// </summary>
-public  TapeRecorderSystem : SharedTapeRecorderSystem
+public sealed class TapeRecorderSystem : SharedTapeRecorderSystem
 {
     private TimeSpan _lastTickTime = TimeSpan.Zero;
 

@@ -10,7 +10,7 @@ using Robust.Client.UserInterface;
 
 namespace Content.Client.Power;
 
-public  PowerMonitoringConsoleBoundUserInterface : BoundUserInterface
+public sealed class PowerMonitoringConsoleBoundUserInterface : BoundUserInterface
 {
     [ViewVariables]
     private PowerMonitoringWindow? _menu;

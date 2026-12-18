@@ -49,7 +49,7 @@ using Content.Shared.Examine;
 namespace Content.Server.Atmos.Piping.Unary.EntitySystems
 {
     [UsedImplicitly]
-    public sealed partial class GasThermoMachineSystem : SharedGasThermoMachineSystem
+    public sealed class GasThermoMachineSystem : SharedGasThermoMachineSystem
     {
         [Dependency] private readonly AtmosphereSystem _atmosphereSystem = default!;
         [Dependency] private readonly PowerReceiverSystem _power = default!;

@@ -25,7 +25,7 @@ using Robust.Shared.Map.Components;
 namespace Content.Server.Power.EntitySystems
 {
     [UsedImplicitly]
-    public sealed partial class CableVisSystem : EntitySystem
+    public sealed class CableVisSystem : EntitySystem
     {
         [Dependency] private readonly SharedAppearanceSystem _appearance = default!;
         [Dependency] private readonly NodeContainerSystem _nodeContainer = default!;

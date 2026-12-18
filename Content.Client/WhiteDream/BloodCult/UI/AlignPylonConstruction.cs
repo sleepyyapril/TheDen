@@ -11,7 +11,7 @@ using Robust.Shared.Map;
 
 namespace Content.Client.WhiteDream.BloodCult.UI;
 
-public  AlignPylonConstruction : SnapgridCenter
+public sealed class AlignPylonConstruction : SnapgridCenter
 {
     [Dependency] private readonly IEntityManager _entityManager = default!;
 

@@ -7,6 +7,6 @@ using Content.Shared.Shuttles.Systems;
 
 namespace Content.Client.Shuttles.Systems;
 
-public  DockingSystem : SharedDockingSystem
+public sealed class DockingSystem : SharedDockingSystem
 {
 }

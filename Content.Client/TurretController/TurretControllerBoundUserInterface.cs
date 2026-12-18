@@ -10,7 +10,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Client.TurretController;
 
-public  TurretControllerBoundUserInterface : BoundUserInterface
+public sealed class TurretControllerBoundUserInterface : BoundUserInterface
 {
     [ViewVariables]
     private TurretControllerWindow? _window;

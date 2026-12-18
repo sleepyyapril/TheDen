@@ -7,4 +7,4 @@ using Content.Shared.Telescope;
 
 namespace Content.Server.Telescope;
 
-public sealed partial class TelescopeSystem : SharedTelescopeSystem;
+public sealed class TelescopeSystem : SharedTelescopeSystem;

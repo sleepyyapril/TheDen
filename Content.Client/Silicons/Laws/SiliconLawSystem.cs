@@ -8,7 +8,7 @@ using Content.Shared.Silicons.Laws;
 namespace Content.Client.Silicons.Laws;
 
 /// <inheritdoc/>
-public  SiliconLawSystem : SharedSiliconLawSystem
+public sealed class SiliconLawSystem : SharedSiliconLawSystem
 {
 
 }

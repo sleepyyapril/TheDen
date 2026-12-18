@@ -187,7 +187,7 @@ namespace Content.Client.Gameplay
             return foundEntities.Select(a => a.Item1);
         }
 
-        private  ClickableEntityComparer : IComparer<(EntityUid clicked, int depth, uint renderOrder, float bottom)>
+        private sealed class ClickableEntityComparer : IComparer<(EntityUid clicked, int depth, uint renderOrder, float bottom)>
         {
             public int Compare((EntityUid clicked, int depth, uint renderOrder, float bottom) x,
                 (EntityUid clicked, int depth, uint renderOrder, float bottom) y)

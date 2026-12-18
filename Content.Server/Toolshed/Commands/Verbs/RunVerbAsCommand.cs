@@ -16,7 +16,7 @@ using Robust.Shared.Toolshed.TypeParsers;
 namespace Content.Server.Toolshed.Commands.Verbs;
 
 [ToolshedCommand, AdminCommand(AdminFlags.Admin)]
-public sealed partial class RunVerbAsCommand : ToolshedCommand
+public sealed class RunVerbAsCommand : ToolshedCommand
 {
     private SharedVerbSystem? _verb;
 

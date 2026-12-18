@@ -194,14 +194,14 @@ public sealed partial class ConstructionSystem
     }
 }
 
-public sealed partial class RefreshPartsEvent : EntityEventArgs
+public sealed class RefreshPartsEvent : EntityEventArgs
 {
     public IReadOnlyList<MachinePartComponent> Parts = new List<MachinePartComponent>();
 
     public Dictionary<string, float> PartRatings = new Dictionary<string, float>();
 }
 
-public sealed partial class UpgradeExamineEvent : EntityEventArgs
+public sealed class UpgradeExamineEvent : EntityEventArgs
 {
     private FormattedMessage Message;
 

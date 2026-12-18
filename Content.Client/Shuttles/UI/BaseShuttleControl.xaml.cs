@@ -309,7 +309,7 @@ public partial class BaseShuttleControl : MapGridControl
     }
 }
 
-public  GridDrawData
+public sealed class GridDrawData
 {
     /*
      * List of lists because we use LineStrip and TriangleStrip respectively (less data to pass to the GPU).

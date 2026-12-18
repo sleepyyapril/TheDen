@@ -8,7 +8,7 @@ using Content.Shared.Damage;
 
 namespace Content.Server.Xenoarchaeology.XenoArtifacts.Triggers.Systems;
 
-public sealed partial class ArtifactDamageTriggerSystem : EntitySystem
+public sealed class ArtifactDamageTriggerSystem : EntitySystem
 {
     [Dependency] private readonly ArtifactSystem _artifact = default!;
 

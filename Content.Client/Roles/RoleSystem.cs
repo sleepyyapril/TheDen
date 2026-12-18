@@ -7,6 +7,6 @@ using Content.Shared.Roles;
 
 namespace Content.Client.Roles;
 
-public  RoleSystem : SharedRoleSystem
+public sealed class RoleSystem : SharedRoleSystem
 {
 }

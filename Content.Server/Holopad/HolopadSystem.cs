@@ -37,7 +37,7 @@ using Content.Shared.Chat;
 
 namespace Content.Server.Holopad;
 
-public sealed partial class HolopadSystem : SharedHolopadSystem
+public sealed class HolopadSystem : SharedHolopadSystem
 {
     [Dependency] private readonly TelephoneSystem _telephoneSystem = default!;
     [Dependency] private readonly UserInterfaceSystem _userInterfaceSystem = default!;

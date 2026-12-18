@@ -7,7 +7,7 @@ using Content.Server.Speech.Components;
 
 namespace Content.Server.Speech.EntitySystems;
 
-public sealed partial class MonotonousSystem : EntitySystem
+public sealed class MonotonousSystem : EntitySystem
 {
     // @formatter:off
     private static readonly Regex RegexAnyPunctuationNotPeriod = new(@"[!?]+");

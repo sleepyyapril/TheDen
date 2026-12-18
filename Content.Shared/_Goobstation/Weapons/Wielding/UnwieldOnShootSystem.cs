@@ -9,7 +9,7 @@ using Content.Shared.Wieldable.Components;
 
 namespace Content.Shared._Goobstation.Weapons.Wielding;
 
-public sealed partial class UnwieldOnShootSystem : EntitySystem
+public sealed class UnwieldOnShootSystem : EntitySystem
 {
     [Dependency] private readonly WieldableSystem _wieldable = default!;
 

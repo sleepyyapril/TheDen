@@ -28,7 +28,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Server.Gateway.Systems;
 
-public sealed partial class GatewaySystem : EntitySystem
+public sealed class GatewaySystem : EntitySystem
 {
     [Dependency] private readonly AccessReaderSystem _accessReader = default!;
     [Dependency] private readonly IGameTiming _timing = default!;

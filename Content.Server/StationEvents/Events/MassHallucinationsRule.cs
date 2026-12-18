@@ -17,7 +17,7 @@ using Content.Shared.Traits.Assorted.Components;
 
 namespace Content.Server.StationEvents.Events;
 
-public sealed partial class MassHallucinationsRule : StationEventSystem<MassHallucinationsRuleComponent>
+public sealed class MassHallucinationsRule : StationEventSystem<MassHallucinationsRuleComponent>
 {
     [Dependency] private readonly ParacusiaSystem _paracusia = default!;
 

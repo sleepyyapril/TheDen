@@ -21,7 +21,7 @@ using Robust.Shared.Console;
 namespace Content.Server.Objectives.Commands
 {
     [AdminCommand(AdminFlags.Admin)]
-    public sealed partial class RemoveObjectiveCommand : LocalizedEntityCommands
+    public sealed class RemoveObjectiveCommand : LocalizedEntityCommands
     {
         [Dependency] private readonly IPlayerManager _players = default!;
         [Dependency] private readonly SharedMindSystem _mind = default!;

@@ -13,7 +13,7 @@ using Robust.Client.Console;
 namespace Content.Client.Bql;
 
 [UsedImplicitly]
-public  ToolshedVisualizeEui : BaseEui
+public sealed class ToolshedVisualizeEui : BaseEui
 {
     private readonly ToolshedVisualizeWindow _window;
 

@@ -19,7 +19,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Client.Drunk;
 
-public  DrunkOverlay : Overlay
+public sealed class DrunkOverlay : Overlay
 {
     [Dependency] private readonly IEntityManager _entityManager = default!;
     [Dependency] private readonly IPrototypeManager _prototypeManager = default!;

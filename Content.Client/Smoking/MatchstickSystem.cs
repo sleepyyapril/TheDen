@@ -9,4 +9,4 @@ using Content.Shared.Smoking.Systems;
 
 namespace Content.Client.Smoking;
 
-public  MatchstickSystem : SharedMatchstickSystem;
+public sealed class MatchstickSystem : SharedMatchstickSystem;

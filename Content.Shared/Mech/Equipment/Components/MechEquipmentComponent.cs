@@ -33,7 +33,7 @@ public sealed partial class MechEquipmentComponent : Component
 /// <summary>
 /// Raised on the equipment when the installation is finished successfully
 /// </summary>
-public sealed partial class MechEquipmentInstallFinished : EntityEventArgs
+public sealed class MechEquipmentInstallFinished : EntityEventArgs
 {
     public EntityUid Mech;
 
@@ -46,7 +46,7 @@ public sealed partial class MechEquipmentInstallFinished : EntityEventArgs
 /// <summary>
 /// Raised on the equipment when the installation fails.
 /// </summary>
-public sealed partial class MechEquipmentInstallCancelled : EntityEventArgs
+public sealed class MechEquipmentInstallCancelled : EntityEventArgs
 {
 }
 

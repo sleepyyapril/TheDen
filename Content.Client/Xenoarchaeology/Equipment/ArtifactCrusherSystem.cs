@@ -8,7 +8,7 @@ using Content.Shared.Xenoarchaeology.Equipment;
 namespace Content.Client.Xenoarchaeology.Equipment;
 
 /// <inheritdoc/>
-public  ArtifactCrusherSystem : SharedArtifactCrusherSystem
+public sealed class ArtifactCrusherSystem : SharedArtifactCrusherSystem
 {
 
 }

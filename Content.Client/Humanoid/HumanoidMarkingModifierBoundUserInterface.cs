@@ -19,7 +19,7 @@ namespace Content.Client.Humanoid;
 // Do not use this in any non-privileged instance. This just replaces an entire marking set
 // with the set sent over.
 
-public  HumanoidMarkingModifierBoundUserInterface : BoundUserInterface
+public sealed class HumanoidMarkingModifierBoundUserInterface : BoundUserInterface
 {
     [ViewVariables]
     private HumanoidMarkingModifierWindow? _window;

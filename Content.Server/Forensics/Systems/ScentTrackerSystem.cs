@@ -14,7 +14,7 @@ using Content.Shared.IdentityManagement;
 
 namespace Content.Server.Forensics
 {
-    public sealed partial class ScentTrackerSystem : EntitySystem
+    public sealed class ScentTrackerSystem : EntitySystem
     {
         [Dependency] private readonly PopupSystem _popupSystem = default!;
         [Dependency] private readonly SharedDoAfterSystem _doAfterSystem = default!;

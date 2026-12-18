@@ -19,7 +19,7 @@ using Robust.Shared.Timing;
 namespace Content.Shared._Lavaland.Body;
 
 // TODO: Use Shitmed instead of Shitcode
-public sealed partial class CursedHeartSystem : EntitySystem
+public sealed class CursedHeartSystem : EntitySystem
 {
     [Dependency] private readonly SharedActionsSystem _actions = default!;
     [Dependency] private readonly SharedAudioSystem _audio = default!;

@@ -35,7 +35,7 @@ using static Robust.Client.UserInterface.Controls.BoxContainer;
 namespace Content.Client.Administration.UI
 {
     [UsedImplicitly]
-    public  PermissionsEui : BaseEui
+    public sealed class PermissionsEui : BaseEui
     {
         private const int NoRank = -1;
 
@@ -309,7 +309,7 @@ namespace Content.Client.Administration.UI
             OpenRankEditWindow(rank);
         }
 
-        private  Menu : DefaultWindow
+        private sealed class Menu : DefaultWindow
         {
             private readonly PermissionsEui _ui;
             public readonly GridContainer AdminsList;
@@ -361,7 +361,7 @@ namespace Content.Client.Administration.UI
             protected override Vector2 ContentsMinimumSize => new Vector2(600, 400);
         }
 
-        private  EditAdminWindow : DefaultWindow
+        private sealed class EditAdminWindow : DefaultWindow
         {
             public readonly PermissionsEuiState.AdminData? SourceData;
             public readonly LineEdit? NameEdit;
@@ -550,7 +550,7 @@ namespace Content.Client.Administration.UI
             }
         }
 
-        private  EditAdminRankWindow : DefaultWindow
+        private sealed class EditAdminRankWindow : DefaultWindow
         {
             public readonly int? SourceId;
             public readonly LineEdit NameEdit;

@@ -23,7 +23,7 @@ using Robust.Shared.Containers;
 
 namespace Content.Server.Power;
 
-public sealed partial class BatteryDrinkerSystem : EntitySystem
+public sealed class BatteryDrinkerSystem : EntitySystem
 {
     [Dependency] private readonly SharedDoAfterSystem _doAfter = default!;
     [Dependency] private readonly SharedAudioSystem _audio = default!;

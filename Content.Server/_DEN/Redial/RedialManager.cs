@@ -12,7 +12,7 @@ namespace Content.Server._DEN.Redial;
 /// <summary>
 /// This handles redialing to a specific server.
 /// </summary>
-public sealed partial class RedialManager
+public sealed class RedialManager
 {
     [Dependency] private readonly INetManager _netManager = null!;
 
@@ -49,7 +49,7 @@ public sealed partial class RedialManager
     public string GetRedialMessage() => _savedRedial == null ? string.Empty : _savedRedial.RedialMessage;
 }
 
-internal sealed partial class SavedRedial(string redialAddress, string redialMessage)
+internal sealed class SavedRedial(string redialAddress, string redialMessage)
 {
     public string RedialAddress = redialAddress;
     public string RedialMessage = redialMessage;

@@ -36,13 +36,13 @@ public enum MagicPaintUiKey : byte
 }
 
 [Serializable, NetSerializable]
-public sealed partial class MagicPaintColorMessage(Color color) : BoundUserInterfaceMessage
+public sealed class MagicPaintColorMessage(Color color) : BoundUserInterfaceMessage
 {
     public readonly Color Color = color;
 }
 
 [Serializable, NetSerializable]
-public sealed partial class MagicPaintInterfaceState(Color color) : BoundUserInterfaceState
+public sealed class MagicPaintInterfaceState(Color color) : BoundUserInterfaceState
 {
     public readonly Color Color = color;
 }

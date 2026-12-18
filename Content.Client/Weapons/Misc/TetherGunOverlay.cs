@@ -9,7 +9,7 @@ using Robust.Shared.Enums;
 
 namespace Content.Client.Weapons.Misc;
 
-public  TetherGunOverlay : Overlay
+public sealed class TetherGunOverlay : Overlay
 {
     public override OverlaySpace Space => OverlaySpace.WorldSpaceBelowFOV;
 

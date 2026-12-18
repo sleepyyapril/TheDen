@@ -12,7 +12,7 @@ using Content.Shared.IdentityManagement;
 
 namespace Content.Server.Silicon.BatteryLocking;
 
-public sealed partial class BatterySlotRequiresLockSystem : EntitySystem
+public sealed class BatterySlotRequiresLockSystem : EntitySystem
 
 {
     [Dependency] private readonly ItemSlotsSystem _itemSlotsSystem = default!;

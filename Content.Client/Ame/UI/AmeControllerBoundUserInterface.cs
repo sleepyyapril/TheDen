@@ -19,7 +19,7 @@ using Robust.Client.UserInterface;
 namespace Content.Client.Ame.UI
 {
     [UsedImplicitly]
-    public  AmeControllerBoundUserInterface : BoundUserInterface
+    public sealed class AmeControllerBoundUserInterface : BoundUserInterface
     {
         private AmeWindow? _window;
 

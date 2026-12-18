@@ -22,7 +22,7 @@ using Robust.Shared.Console;
 namespace Content.Server.Roles
 {
     [AdminCommand(AdminFlags.Admin)]
-    public sealed partial class RemoveRoleCommand : IConsoleCommand
+    public sealed class RemoveRoleCommand : IConsoleCommand
     {
         [Dependency] private readonly IEntityManager _entityManager = default!;
 

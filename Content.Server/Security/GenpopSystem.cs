@@ -7,7 +7,7 @@ using Content.Shared.Security.Systems;
 
 namespace Content.Server.Security;
 
-public sealed partial class GenpopSystem : SharedGenpopSystem
+public sealed class GenpopSystem : SharedGenpopSystem
 {
     protected override void CreateId(Entity<GenpopLockerComponent> ent, string name, float sentence, string crime)
     {

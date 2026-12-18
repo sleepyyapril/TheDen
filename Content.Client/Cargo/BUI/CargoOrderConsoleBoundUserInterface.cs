@@ -36,7 +36,7 @@ using Content.Shared._DEN.ServerContent;
 
 namespace Content.Client.Cargo.BUI
 {
-    public  CargoOrderConsoleBoundUserInterface : BoundUserInterface
+    public sealed class CargoOrderConsoleBoundUserInterface : BoundUserInterface
     {
         [ViewVariables]
         private CargoConsoleMenu? _menu;

@@ -20,7 +20,7 @@ using Content.Shared.EntityTable;
 
 namespace Content.Server._Goobstation.Fishing;
 
-public sealed partial class FishingSystem : SharedFishingSystem
+public sealed class FishingSystem : SharedFishingSystem
 {
     // Here we calculate the start of fishing, because apparently StartCollideEvent
     // works janky on clientside so we can't predict when fishing starts.

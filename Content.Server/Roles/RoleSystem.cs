@@ -21,7 +21,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Server.Roles;
 
-public sealed partial class RoleSystem : SharedRoleSystem
+public sealed class RoleSystem : SharedRoleSystem
 {
     [Dependency] private readonly IChatManager _chat = default!;
     [Dependency] private readonly IPrototypeManager _proto = default!;
@@ -91,7 +91,7 @@ public sealed partial class RoleSystem : SharedRoleSystem
 /// Handlers can either replace or append to the briefing, whichever is more appropriate.
 /// </summary>
 [ByRefEvent]
-public sealed partial class GetBriefingEvent
+public sealed class GetBriefingEvent
 {
     /// <summary>
     /// The text that will be shown on the Character Screen

@@ -10,7 +10,7 @@ using Content.Shared.Charges.Components;
 
 namespace Content.Server.EmpFlashlight;
 
-public sealed partial class EmpOnHitSystem : EntitySystem
+public sealed class EmpOnHitSystem : EntitySystem
 {
 
     [Dependency] private readonly EmpSystem _emp = default!;

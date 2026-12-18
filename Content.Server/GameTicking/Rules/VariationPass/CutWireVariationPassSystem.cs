@@ -16,7 +16,7 @@ namespace Content.Server.GameTicking.Rules.VariationPass;
 /// This system identifies target devices and adds <see cref="CutWireOnMapInitComponent"/> to them.
 /// The actual wire cutting is handled by <see cref="CutWireOnMapInitSystem"/>.
 /// </summary>
-public sealed partial class CutWireVariationPassSystem : VariationPassSystem<CutWireVariationPassComponent>
+public sealed class CutWireVariationPassSystem : VariationPassSystem<CutWireVariationPassComponent>
 {
     [Dependency] private readonly EntityWhitelistSystem _whitelistSystem = default!;
 

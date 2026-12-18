@@ -16,7 +16,7 @@ using Robust.Client.UserInterface;
 
 namespace Content.Client.Medical.CrewMonitoring;
 
-public  CrewMonitoringBoundUserInterface : BoundUserInterface
+public sealed class CrewMonitoringBoundUserInterface : BoundUserInterface
 {
     [ViewVariables]
     private CrewMonitoringWindow? _menu;

@@ -26,7 +26,7 @@ using Robust.Shared.Console;
 namespace Content.Server.Administration.Commands;
 
 [AdminCommand(AdminFlags.Ban)]
-public sealed partial class BanCommand : LocalizedCommands
+public sealed class BanCommand : LocalizedCommands
 {
 
     [Dependency] private readonly IPlayerLocator _locator = default!;

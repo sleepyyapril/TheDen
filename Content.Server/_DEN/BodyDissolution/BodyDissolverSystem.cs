@@ -25,7 +25,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Server.BodyDissolution
 {
-    public sealed partial class BodyDissolutionSystem : EntitySystem
+    public sealed class BodyDissolutionSystem : EntitySystem
     {
         [Dependency] private readonly SharedAudioSystem _sharedAudioSystem = default!;
         [Dependency] private readonly PuddleSystem _puddleSystem = default!;

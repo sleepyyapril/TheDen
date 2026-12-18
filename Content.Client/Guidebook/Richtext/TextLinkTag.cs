@@ -15,7 +15,7 @@ using Robust.Shared.Utility;
 namespace Content.Client.Guidebook.RichText;
 
 [UsedImplicitly]
-public  TextLinkTag : IMarkupTag
+public sealed class TextLinkTag : IMarkupTag
 {
     [Dependency] private readonly IUriOpener _uriOpener = default!; // Den
 

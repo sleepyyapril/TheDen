@@ -11,7 +11,7 @@ using Robust.Shared.Random;
 
 namespace Content.Server.RandomAppearance;
 
-public sealed partial class RandomAppearanceSystem : EntitySystem
+public sealed class RandomAppearanceSystem : EntitySystem
 {
     [Dependency] private readonly IRobustRandom _random = default!;
     [Dependency] private readonly SharedAppearanceSystem _appearance = default!;

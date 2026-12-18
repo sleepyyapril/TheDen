@@ -11,7 +11,7 @@ using Robust.Shared.Random;
 
 namespace Content.Server.Spawners.EntitySystems;
 
-public sealed partial class SpawnerSystem : EntitySystem
+public sealed class SpawnerSystem : EntitySystem
 {
     [Dependency] private readonly IRobustRandom _random = default!;
 

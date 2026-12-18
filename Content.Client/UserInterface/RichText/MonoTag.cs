@@ -14,7 +14,7 @@ namespace Content.Client.UserInterface.RichText;
 /// <summary>
 /// Sets the font to a monospaced variant
 /// </summary>
-public  MonoTag : IMarkupTag
+public sealed class MonoTag : IMarkupTag
 {
     [ValidatePrototypeId<FontPrototype>] public const string MonoFont = "Monospace";
 

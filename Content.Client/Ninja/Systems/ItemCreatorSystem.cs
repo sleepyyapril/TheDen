@@ -7,4 +7,4 @@ using Content.Shared.Ninja.Systems;
 
 namespace Content.Client.Ninja.Systems;
 
-public  ItemCreatorSystem : SharedItemCreatorSystem;
+public sealed class ItemCreatorSystem : SharedItemCreatorSystem;

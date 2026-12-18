@@ -19,7 +19,7 @@ using Content.Shared.Psionics.Glimmer;
 
 namespace Content.Server._DEN.Psionics;
 
-public sealed partial class NoosphereVulnurabilitySystem : EntitySystem
+public sealed class NoosphereVulnurabilitySystem : EntitySystem
 {
     [Dependency] private readonly PsionicAbilitiesSystem _psionics = default!;
     [Dependency] private readonly GlimmerSystem _glimmer = default!;

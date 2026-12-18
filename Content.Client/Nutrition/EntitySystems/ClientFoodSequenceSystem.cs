@@ -9,7 +9,7 @@ using Robust.Client.GameObjects;
 
 namespace Content.Client.Nutrition.EntitySystems;
 
-public  ClientFoodSequenceSystem : SharedFoodSequenceSystem
+public sealed class ClientFoodSequenceSystem : SharedFoodSequenceSystem
 {
     public override void Initialize()
     {

@@ -14,7 +14,7 @@ namespace Content.Server._DEN.Administration.Commands;
 
 
 [AdminCommand(AdminFlags.Admin)]
-sealed partial class SetHighDangerCommand : IConsoleCommand
+sealed class SetHighDangerCommand : IConsoleCommand
 {
     public string Command => "sethighdanger";
     public string Description => "Sets the current round to being that of a high danger nature.";

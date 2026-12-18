@@ -14,7 +14,7 @@ using Robust.Client.GameObjects;
 
 namespace Content.Client.VendingMachines;
 
-public  VendingMachineSystem : SharedVendingMachineSystem
+public sealed class VendingMachineSystem : SharedVendingMachineSystem
 {
     [Dependency] private readonly AnimationPlayerSystem _animationPlayer = default!;
     [Dependency] private readonly SharedAppearanceSystem _appearanceSystem = default!;

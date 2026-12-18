@@ -12,7 +12,7 @@ using Robust.Client.UserInterface;
 
 namespace Content.Client.Pinpointer.UI;
 
-public  StationMapBoundUserInterface : BoundUserInterface
+public sealed class StationMapBoundUserInterface : BoundUserInterface
 {
     [ViewVariables]
     private StationMapWindow? _window;

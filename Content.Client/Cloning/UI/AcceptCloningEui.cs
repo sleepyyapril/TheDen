@@ -16,7 +16,7 @@ using Robust.Client.Graphics;
 namespace Content.Client.Cloning.UI
 {
     [UsedImplicitly]
-    public  AcceptCloningEui : BaseEui
+    public sealed class AcceptCloningEui : BaseEui
     {
         private readonly AcceptCloningWindow _window;
 

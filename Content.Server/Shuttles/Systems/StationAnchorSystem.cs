@@ -11,7 +11,7 @@ using Content.Shared.Popups;
 
 namespace Content.Server.Shuttles.Systems;
 
-public sealed partial class StationAnchorSystem : EntitySystem
+public sealed class StationAnchorSystem : EntitySystem
 {
     [Dependency] private readonly ShuttleSystem _shuttleSystem = default!;
     [Dependency] private readonly PopupSystem _popupSystem = default!;

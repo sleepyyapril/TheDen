@@ -10,7 +10,7 @@ using Robust.Shared.Serialization;
 namespace Content.Shared._DEN.Redial;
 
 
-public sealed partial class MsgRequestRedial : NetMessage
+public sealed class MsgRequestRedial : NetMessage
 {
     public override MsgGroups MsgGroup => MsgGroups.Command;
 

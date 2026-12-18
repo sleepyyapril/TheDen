@@ -16,7 +16,7 @@ using Robust.Shared.Player;
 
 namespace Content.Client.Eye.Blinding;
 
-public  BlindingSystem : EntitySystem
+public sealed class BlindingSystem : EntitySystem
 {
     [Dependency] private readonly IPlayerManager _player = default!;
     [Dependency] private readonly IOverlayManager _overlayMan = default!;

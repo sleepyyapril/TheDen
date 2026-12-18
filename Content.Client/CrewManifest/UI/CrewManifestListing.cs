@@ -14,7 +14,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Client.CrewManifest.UI;
 
-public  CrewManifestListing : BoxContainer
+public sealed class CrewManifestListing : BoxContainer
 {
     [Dependency] private readonly IEntitySystemManager _entitySystem = default!;
     [Dependency] private readonly IPrototypeManager _prototypeManager = default!;

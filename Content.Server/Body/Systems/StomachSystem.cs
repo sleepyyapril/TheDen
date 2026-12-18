@@ -25,7 +25,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Server.Body.Systems
 {
-    public sealed partial class StomachSystem : EntitySystem
+    public sealed class StomachSystem : EntitySystem
     {
         [Dependency] private readonly IGameTiming _gameTiming = default!;
         [Dependency] private readonly SolutionContainerSystem _solutionContainerSystem = default!;

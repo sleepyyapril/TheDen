@@ -7,7 +7,7 @@ using Content.Client.Eui;
 
 namespace Content.Client.Revolutionary.UI;
 
-public  DeconvertedEui : BaseEui
+public sealed class DeconvertedEui : BaseEui
 {
     private readonly DeconvertedMenu _menu;
 

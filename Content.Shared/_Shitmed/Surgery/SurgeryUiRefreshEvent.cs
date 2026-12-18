@@ -9,7 +9,7 @@ using Robust.Shared.Serialization;
 namespace Content.Shared._Shitmed.Medical.Surgery;
 
 [Serializable, NetSerializable]
-public sealed partial class SurgeryUiRefreshEvent : EntityEventArgs
+public sealed class SurgeryUiRefreshEvent : EntityEventArgs
 {
     public NetEntity Uid { get; }
 

@@ -32,7 +32,7 @@ public interface IBuiPreTickUpdate
 /// <summary>
 /// Implements <see cref="BuiPreTickUpdateSystem"/>.
 /// </summary>
-public  BuiPreTickUpdateSystem : EntitySystem
+public sealed class BuiPreTickUpdateSystem : EntitySystem
 {
     [Dependency] private readonly IPlayerManager _playerManager = null!;
     [Dependency] private readonly UserInterfaceSystem _uiSystem = null!;

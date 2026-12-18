@@ -23,7 +23,7 @@ namespace Content.Server.Maps;
 /// <summary>
 ///     Performs basic map migration operations by listening for engine <see cref="MapLoaderSystem"/> events.
 /// </summary>
-public sealed partial class MapMigrationSystem : EntitySystem
+public sealed class MapMigrationSystem : EntitySystem
 {
 #pragma warning disable CS0414
     [Dependency] private readonly IPrototypeManager _protoMan = default!;

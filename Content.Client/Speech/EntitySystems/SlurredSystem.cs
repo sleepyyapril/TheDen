@@ -8,6 +8,6 @@ using Content.Shared.Speech.EntitySystems;
 
 namespace Content.Client.Speech.EntitySystems;
 
-public  SlurredSystem : SharedSlurredSystem
+public sealed class SlurredSystem : SharedSlurredSystem
 {
 }

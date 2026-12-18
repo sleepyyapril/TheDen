@@ -12,7 +12,7 @@ using Robust.Shared.Containers;
 
 namespace Content.Server.Xenoarchaeology.Equipment.Systems;
 
-public sealed partial class SuppressArtifactContainerSystem : EntitySystem
+public sealed class SuppressArtifactContainerSystem : EntitySystem
 {
     [Dependency] private readonly ArtifactSystem _artifact = default!;
 

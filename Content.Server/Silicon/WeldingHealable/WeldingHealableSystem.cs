@@ -22,7 +22,7 @@ using SharedToolSystem = Content.Shared.Tools.Systems.SharedToolSystem;
 
 namespace Content.Server.Silicon.WeldingHealable;
 
-public sealed partial class WeldingHealableSystem : SharedWeldingHealableSystem
+public sealed class WeldingHealableSystem : SharedWeldingHealableSystem
 {
     [Dependency] private readonly SharedToolSystem _toolSystem = default!;
     [Dependency] private readonly DamageableSystem _damageableSystem = default!;

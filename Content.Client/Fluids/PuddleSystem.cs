@@ -13,7 +13,7 @@ using Robust.Shared.Map;
 
 namespace Content.Client.Fluids;
 
-public  PuddleSystem : SharedPuddleSystem
+public sealed class PuddleSystem : SharedPuddleSystem
 {
     [Dependency] private readonly IconSmoothSystem _smooth = default!;
 

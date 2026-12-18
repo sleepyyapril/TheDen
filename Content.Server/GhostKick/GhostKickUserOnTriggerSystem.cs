@@ -13,7 +13,7 @@ using Robust.Shared.Player;
 
 namespace Content.Server.GhostKick;
 
-public sealed partial class GhostKickUserOnTriggerSystem : EntitySystem
+public sealed class GhostKickUserOnTriggerSystem : EntitySystem
 {
     [Dependency] private readonly GhostKickManager _ghostKickManager = default!;
 

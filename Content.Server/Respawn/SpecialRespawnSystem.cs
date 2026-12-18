@@ -27,7 +27,7 @@ using Robust.Shared.Random;
 
 namespace Content.Server.Respawn;
 
-public sealed partial class SpecialRespawnSystem : SharedSpecialRespawnSystem
+public sealed class SpecialRespawnSystem : SharedSpecialRespawnSystem
 {
     [Dependency] private readonly IAdminLogManager _adminLog = default!;
     [Dependency] private readonly ITileDefinitionManager _tileDefinitionManager = default!;

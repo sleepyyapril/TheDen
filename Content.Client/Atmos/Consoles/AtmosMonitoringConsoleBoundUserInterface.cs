@@ -7,7 +7,7 @@ using Content.Shared.Atmos.Components;
 
 namespace Content.Client.Atmos.Consoles;
 
-public  AtmosMonitoringConsoleBoundUserInterface : BoundUserInterface
+public sealed class AtmosMonitoringConsoleBoundUserInterface : BoundUserInterface
 {
     [ViewVariables]
     private AtmosMonitoringConsoleWindow? _menu;

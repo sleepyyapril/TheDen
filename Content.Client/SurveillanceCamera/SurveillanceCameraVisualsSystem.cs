@@ -8,7 +8,7 @@ using Robust.Client.GameObjects;
 
 namespace Content.Client.SurveillanceCamera;
 
-public  SurveillanceCameraVisualsSystem : EntitySystem
+public sealed class SurveillanceCameraVisualsSystem : EntitySystem
 {
     public override void Initialize()
     {

@@ -653,34 +653,34 @@ public sealed partial class ServerApi : IPostInjectInit
 
     #region From Client
 
-    private sealed partial class Actor
+    private sealed class Actor
     {
         public required Guid Guid { get; init; }
         public required string Name { get; init; }
     }
 
-    private sealed partial class KickActionBody
+    private sealed class KickActionBody
     {
         public required Guid Guid { get; init; }
         public string? Reason { get; init; }
     }
 
-    private sealed partial class GameRuleActionBody
+    private sealed class GameRuleActionBody
     {
         public required string GameRuleId { get; init; }
     }
 
-    private sealed partial class PresetActionBody
+    private sealed class PresetActionBody
     {
         public required string PresetId { get; init; }
     }
 
-    private sealed partial class MotdActionBody
+    private sealed class MotdActionBody
     {
         public required string Motd { get; init; }
     }
 
-    public sealed partial class BwoinkActionBody
+    public sealed class BwoinkActionBody
     {
         public required string Text { get; init; }
         public required string Username { get; init; }
@@ -726,7 +726,7 @@ public sealed partial class ServerApi : IPostInjectInit
     /// <summary>
     /// Record used to send the response for the info endpoint.
     /// </summary>
-    private sealed partial class InfoResponse
+    private sealed class InfoResponse
     {
         public required int RoundId { get; init; }
         public required List<Player> Players { get; init; }
@@ -736,7 +736,7 @@ public sealed partial class ServerApi : IPostInjectInit
         public required string? MOTD { get; init; }
         public required Dictionary<string, object> PanicBunker { get; init; }
 
-        public sealed partial class Player
+        public sealed class Player
         {
             public required Guid UserId { get; init; }
             public required string Name { get; init; }
@@ -744,18 +744,18 @@ public sealed partial class ServerApi : IPostInjectInit
             public required bool IsDeadminned { get; init; }
         }
 
-        public sealed partial class MapInfo
+        public sealed class MapInfo
         {
             public required string Id { get; init; }
             public required string Name { get; init; }
         }
     }
 
-    private sealed partial class PresetResponse
+    private sealed class PresetResponse
     {
         public required List<Preset> Presets { get; init; }
 
-        public sealed partial class Preset
+        public sealed class Preset
         {
             public required string Id { get; init; }
             public required string Description { get; init; }
@@ -763,7 +763,7 @@ public sealed partial class ServerApi : IPostInjectInit
         }
     }
 
-    private sealed partial class GameruleResponse
+    private sealed class GameruleResponse
     {
         public required List<string> GameRules { get; init; }
     }

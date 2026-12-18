@@ -17,7 +17,7 @@ using static Content.Shared.Access.Components.AccessOverriderComponent;
 
 namespace Content.Client.Access.UI
 {
-    public  AccessOverriderBoundUserInterface : BoundUserInterface
+    public sealed class AccessOverriderBoundUserInterface : BoundUserInterface
     {
         [Dependency] private readonly IPrototypeManager _prototypeManager = default!;
         private readonly SharedAccessOverriderSystem _accessOverriderSystem = default!;

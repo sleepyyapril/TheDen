@@ -37,7 +37,7 @@ public enum CardUiKey : byte
 }
 
 [Serializable, NetSerializable]
-public sealed partial class CardHandDrawMessage(NetEntity card) : BoundUserInterfaceMessage
+public sealed class CardHandDrawMessage(NetEntity card) : BoundUserInterfaceMessage
 {
     public NetEntity Card = card;
 }

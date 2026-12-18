@@ -7,7 +7,7 @@ using Robust.Shared.Console;
 
 namespace Content.Client.Audio;
 
-public  AmbientOverlayCommand : IConsoleCommand
+public sealed class AmbientOverlayCommand : IConsoleCommand
 {
     public string Command => "showambient";
     public string Description => "Shows all AmbientSoundComponents in the viewport";

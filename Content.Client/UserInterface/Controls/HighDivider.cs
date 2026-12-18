@@ -11,7 +11,7 @@ using Robust.Client.UserInterface.Controls;
 
 namespace Content.Client.UserInterface.Controls
 {
-    public  HighDivider : Control
+    public sealed class HighDivider : Control
     {
         public HighDivider()
         {

@@ -11,7 +11,7 @@ namespace Content.Shared.SSDIndicator;
 /// <summary>
 ///     Handle changing player SSD indicator status
 /// </summary>
-public sealed partial class SSDIndicatorSystem : EntitySystem
+public sealed class SSDIndicatorSystem : EntitySystem
 {
     public override void Initialize()
     {

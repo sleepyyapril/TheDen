@@ -31,7 +31,7 @@ using Color = Robust.Shared.Maths.Color;
 
 namespace Content.Client.Parallax
 {
-    public  ParallaxGenerator
+    public sealed class ParallaxGenerator
     {
         private readonly List<Layer> Layers = new();
 
@@ -116,7 +116,7 @@ namespace Content.Client.Parallax
             }
         }
 
-        private  LayerClear : LayerConversion
+        private sealed class LayerClear : LayerConversion
         {
             private readonly Color Color = Color.Black;
 
@@ -131,7 +131,7 @@ namespace Content.Client.Parallax
             public override Color ConvertColor(Color input) => Color;
         }
 
-        private  LayerToAlpha : LayerConversion
+        private sealed class LayerToAlpha : LayerConversion
         {
             public LayerToAlpha(TomlTable table)
             {
@@ -143,7 +143,7 @@ namespace Content.Client.Parallax
             }
         }
 
-        private  LayerNoise : Layer
+        private sealed class LayerNoise : Layer
         {
             private readonly Color InnerColor = Color.White;
             private readonly Color OuterColor = Color.Black;
@@ -271,7 +271,7 @@ namespace Content.Client.Parallax
             }
         }
 
-        private  LayerPoints : Layer
+        private sealed class LayerPoints : Layer
         {
             private readonly int Seed = 1234;
             private readonly int PointCount = 100;

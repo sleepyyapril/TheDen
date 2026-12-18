@@ -8,7 +8,7 @@ using Robust.Shared.Player;
 
 namespace Content.Client.Players.RateLimiting;
 
-public  PlayerRateLimitManager : SharedPlayerRateLimitManager
+public sealed class PlayerRateLimitManager : SharedPlayerRateLimitManager
 {
     public override RateLimitStatus CountAction(ICommonSession player, string key)
     {

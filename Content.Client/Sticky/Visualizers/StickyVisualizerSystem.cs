@@ -10,7 +10,7 @@ using Robust.Client.GameObjects;
 
 namespace Content.Client.Sticky.Visualizers;
 
-public  StickyVisualizerSystem : VisualizerSystem<StickyVisualizerComponent>
+public sealed class StickyVisualizerSystem : VisualizerSystem<StickyVisualizerComponent>
 {
     public override void Initialize()
     {

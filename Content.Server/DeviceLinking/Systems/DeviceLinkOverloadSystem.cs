@@ -13,7 +13,7 @@ using Content.Shared.DeviceLinking.Events;
 
 namespace Content.Server.DeviceLinking.Systems;
 
-public sealed partial class DeviceLinkOverloadSystem : EntitySystem
+public sealed class DeviceLinkOverloadSystem : EntitySystem
 {
     [Dependency] private readonly AudioSystem _audioSystem = default!;
     public override void Initialize()

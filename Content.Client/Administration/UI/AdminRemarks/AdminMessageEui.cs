@@ -15,7 +15,7 @@ using static Content.Shared.Administration.Notes.AdminMessageEuiMsg;
 namespace Content.Client.Administration.UI.AdminRemarks;
 
 [UsedImplicitly]
-public  AdminMessageEui : BaseEui
+public sealed class AdminMessageEui : BaseEui
 {
     private readonly AdminMessagePopupWindow _popup;
 

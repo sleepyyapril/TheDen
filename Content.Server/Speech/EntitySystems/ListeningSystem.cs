@@ -14,7 +14,7 @@ namespace Content.Server.Speech.EntitySystems;
 /// <summary>
 ///     This system redirects local chat messages to listening entities (e.g., radio microphones).
 /// </summary>
-public sealed partial class ListeningSystem : EntitySystem
+public sealed class ListeningSystem : EntitySystem
 {
     [Dependency] private readonly ChatSystem _chat = default!;
     [Dependency] private readonly SharedTransformSystem _xforms = default!;

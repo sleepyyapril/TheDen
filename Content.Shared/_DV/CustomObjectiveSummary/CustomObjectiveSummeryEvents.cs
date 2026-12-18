@@ -11,7 +11,7 @@ namespace Content.Shared._DV.CustomObjectiveSummary;
 /// <summary>
 ///     Message from the client with what they are updating their summary to.
 /// </summary>
-public sealed partial class CustomObjectiveClientSetObjective : NetMessage
+public sealed class CustomObjectiveClientSetObjective : NetMessage
 {
     public override MsgGroups MsgGroup => MsgGroups.EntityEvent;
 
@@ -37,10 +37,10 @@ public sealed partial class CustomObjectiveClientSetObjective : NetMessage
 ///     Clients listen for this event and when they get it, they open a popup so the player can fill out the objective summary.
 /// </summary>
 [Serializable, NetSerializable]
-public sealed partial class CustomObjectiveSummaryOpenMessage : EntityEventArgs;
+public sealed class CustomObjectiveSummaryOpenMessage : EntityEventArgs;
 
 /// <summary>
 ///     DeltaV event for when the evac shuttle leaves.
 /// </summary>
 [Serializable, NetSerializable]
-public sealed partial class EvacShuttleLeftEvent : EventArgs;
+public sealed class EvacShuttleLeftEvent : EventArgs;

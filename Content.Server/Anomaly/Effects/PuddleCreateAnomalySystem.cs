@@ -16,7 +16,7 @@ namespace Content.Server.Anomaly.Effects;
 /// <summary>
 /// This component allows the anomaly to create puddles from SolutionContainer.
 /// </summary>
-public sealed partial class PuddleCreateAnomalySystem : EntitySystem
+public sealed class PuddleCreateAnomalySystem : EntitySystem
 {
     [Dependency] private readonly PuddleSystem _puddle = default!;
     [Dependency] private readonly SolutionContainerSystem _solutionContainer = default!;

@@ -13,7 +13,7 @@ public enum HandheldRadioUiKey : byte
 }
 
 [Serializable, NetSerializable]
-public sealed partial class HandheldRadioBoundUIState : BoundUserInterfaceState
+public sealed class HandheldRadioBoundUIState : BoundUserInterfaceState
 {
     public bool MicEnabled;
     public bool SpeakerEnabled;
@@ -28,7 +28,7 @@ public sealed partial class HandheldRadioBoundUIState : BoundUserInterfaceState
 }
 
 [Serializable, NetSerializable]
-public sealed partial class ToggleHandheldRadioMicMessage : BoundUserInterfaceMessage
+public sealed class ToggleHandheldRadioMicMessage : BoundUserInterfaceMessage
 {
     public bool Enabled;
 
@@ -39,7 +39,7 @@ public sealed partial class ToggleHandheldRadioMicMessage : BoundUserInterfaceMe
 }
 
 [Serializable, NetSerializable]
-public sealed partial class ToggleHandheldRadioSpeakerMessage : BoundUserInterfaceMessage
+public sealed class ToggleHandheldRadioSpeakerMessage : BoundUserInterfaceMessage
 {
     public bool Enabled;
 
@@ -50,7 +50,7 @@ public sealed partial class ToggleHandheldRadioSpeakerMessage : BoundUserInterfa
 }
 
 [Serializable, NetSerializable]
-public sealed partial class SelectHandheldRadioFrequencyMessage : BoundUserInterfaceMessage
+public sealed class SelectHandheldRadioFrequencyMessage : BoundUserInterfaceMessage
 {
     public int Frequency;
 

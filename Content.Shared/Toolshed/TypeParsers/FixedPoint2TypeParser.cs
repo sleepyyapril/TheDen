@@ -7,7 +7,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Shared.Toolshed.TypeParsers;
 
-public sealed partial class FixedPoint2TypeParser : TypeParser<FixedPoint2>
+public sealed class FixedPoint2TypeParser : TypeParser<FixedPoint2>
 {
     public override bool TryParse(ParserContext ctx, out FixedPoint2 result)
     {

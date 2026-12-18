@@ -10,7 +10,7 @@ using Content.Shared.Mobs;
 using System.Linq;
 namespace Content.Server._DEN.Speech.EntitySystems;
 
-public sealed partial class TajaranAccentSystem : EntitySystem
+public sealed class TajaranAccentSystem : EntitySystem
 {
     [Dependency] private readonly IRobustRandom _random = default!;
     private static readonly Regex RegexLowerR = new("r");

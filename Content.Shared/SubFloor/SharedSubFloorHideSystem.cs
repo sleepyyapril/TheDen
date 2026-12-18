@@ -237,7 +237,7 @@ namespace Content.Shared.SubFloor
         }
 
         [Serializable, NetSerializable]
-        protected sealed partial class ShowSubfloorRequestEvent : EntityEventArgs
+        protected sealed class ShowSubfloorRequestEvent : EntityEventArgs
         {
             public bool Value;
         }

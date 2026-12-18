@@ -13,7 +13,7 @@ using static Robust.Client.UserInterface.Controls.BoxContainer;
 
 namespace Content.Client.Ghost.UI;
 
-public  ReturnToBodyMenu : DefaultWindow
+public sealed class ReturnToBodyMenu : DefaultWindow
 {
     public readonly Button DenyButton;
     public readonly Button AcceptButton;

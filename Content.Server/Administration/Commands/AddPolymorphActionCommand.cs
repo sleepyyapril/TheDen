@@ -15,7 +15,7 @@ using Robust.Shared.Console;
 namespace Content.Server.Administration.Commands;
 
 [AdminCommand(AdminFlags.Fun)]
-public sealed partial class AddPolymorphActionCommand : IConsoleCommand
+public sealed class AddPolymorphActionCommand : IConsoleCommand
 {
     [Dependency] private readonly IEntityManager _entityManager = default!;
 

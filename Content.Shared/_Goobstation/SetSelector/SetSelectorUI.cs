@@ -9,7 +9,7 @@ using Robust.Shared.Utility;
 namespace Content.Shared._Goobstation.SetSelector;
 
 [Serializable, NetSerializable]
-public sealed partial class SetSelectorBoundUserInterfaceState(Dictionary<int, SelectableSetInfo> sets, int max)
+public sealed class SetSelectorBoundUserInterfaceState(Dictionary<int, SelectableSetInfo> sets, int max)
     : BoundUserInterfaceState
 {
     public readonly Dictionary<int, SelectableSetInfo> Sets = sets;
@@ -17,13 +17,13 @@ public sealed partial class SetSelectorBoundUserInterfaceState(Dictionary<int, S
 }
 
 [Serializable, NetSerializable]
-public sealed partial class SetSelectorChangeSetMessage(int setNumber) : BoundUserInterfaceMessage
+public sealed class SetSelectorChangeSetMessage(int setNumber) : BoundUserInterfaceMessage
 {
     public readonly int SetNumber = setNumber;
 }
 
 [Serializable, NetSerializable]
-public sealed partial class SetSelectorApproveMessage : BoundUserInterfaceMessage
+public sealed class SetSelectorApproveMessage : BoundUserInterfaceMessage
 {
 }
 

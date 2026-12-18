@@ -11,7 +11,7 @@ using Robust.Shared.Console;
 namespace Content.Server.Administration.Commands;
 
 [AdminCommand(AdminFlags.Debug)]
-public sealed partial class DirtyCommand : IConsoleCommand
+public sealed class DirtyCommand : IConsoleCommand
 {
     [Dependency] private readonly IEntityManager _entManager = default!;
 

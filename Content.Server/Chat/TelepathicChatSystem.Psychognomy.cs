@@ -173,7 +173,7 @@ public sealed partial class TelepathicChatSystem
         ev.Descriptors.Add(Loc.GetString("p-descriptor-vampiric"));
     }
 }
-public sealed partial class GetPsychognomicDescriptorEvent : EntityEventArgs
+public sealed class GetPsychognomicDescriptorEvent : EntityEventArgs
 {
     public List<String> Descriptors = new List<String>();
 }

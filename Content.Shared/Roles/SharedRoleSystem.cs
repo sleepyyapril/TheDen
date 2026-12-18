@@ -599,7 +599,7 @@ public abstract class SharedRoleSystem : EntitySystem
 /// Raised on the client to update Role Type on the character window, in case it happened to be open.
 /// </summary>
 [Serializable, NetSerializable]
-public sealed partial class MindRoleTypeChangedEvent : EntityEventArgs
+public sealed class MindRoleTypeChangedEvent : EntityEventArgs
 {
 
 }

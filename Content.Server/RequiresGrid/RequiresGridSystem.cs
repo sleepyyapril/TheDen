@@ -7,7 +7,7 @@ using Content.Server.Destructible;
 
 namespace Content.Server.RequiresGrid;
 
-public sealed partial class RequiresGridSystem : EntitySystem
+public sealed class RequiresGridSystem : EntitySystem
 {
     [Dependency] private readonly DestructibleSystem _destructible = default!;
 

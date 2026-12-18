@@ -20,7 +20,7 @@ using System.Linq;
 
 namespace Content.Goobstation.Client.Factory.UI;
 
-public  ConstructorBUI : BoundUserInterface
+public sealed class ConstructorBUI : BoundUserInterface
 {
     [Dependency] private readonly IPrototypeManager _proto = default!;
     private readonly ConstructionSystem _construction;

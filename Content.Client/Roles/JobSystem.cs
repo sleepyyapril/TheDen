@@ -8,7 +8,7 @@ using Content.Shared.Roles.Jobs;
 
 namespace Content.Client.Roles;
 
-public  JobSystem : SharedJobSystem
+public sealed class JobSystem : SharedJobSystem
 {
 
 }

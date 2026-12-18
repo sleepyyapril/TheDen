@@ -6,6 +6,6 @@
 using Content.Shared.Devour;
 
 namespace Content.Client.Devour;
-public  DevourSystem : SharedDevourSystem
+public sealed class DevourSystem : SharedDevourSystem
 {
 }

@@ -28,7 +28,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Shared.Damage.Systems;
 
-public sealed partial class DamageOnHighSpeedImpactSystem : EntitySystem
+public sealed class DamageOnHighSpeedImpactSystem : EntitySystem
 {
     [Dependency] private readonly IGameTiming _gameTiming = default!;
     [Dependency] private readonly IRobustRandom _robustRandom = default!;

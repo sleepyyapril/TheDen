@@ -18,7 +18,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Server.Administration;
 
-public sealed partial class JobWhitelistsEui : BaseEui
+public sealed class JobWhitelistsEui : BaseEui
 {
     [Dependency] private readonly IAdminManager _admin = default!;
     [Dependency] private readonly ILogManager _log = default!;

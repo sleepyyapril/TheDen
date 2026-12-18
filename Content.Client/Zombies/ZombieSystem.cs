@@ -20,7 +20,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Client.Zombies;
 
-public  ZombieSystem : SharedZombieSystem
+public sealed class ZombieSystem : SharedZombieSystem
 {
     [Dependency] private readonly IPrototypeManager _prototype = default!;
 

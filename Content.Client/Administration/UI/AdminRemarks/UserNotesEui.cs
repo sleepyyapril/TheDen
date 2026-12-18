@@ -13,7 +13,7 @@ using JetBrains.Annotations;
 namespace Content.Client.Administration.UI.AdminRemarks;
 
 [UsedImplicitly]
-public  UserNotesEui : BaseEui
+public sealed class UserNotesEui : BaseEui
 {
     public UserNotesEui()
     {

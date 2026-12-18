@@ -18,7 +18,7 @@ namespace Content.Shared.Preferences
     /// <summary>
     /// The client sends this to delete a character profile.
     /// </summary>
-    public sealed partial class MsgDeleteCharacter : NetMessage
+    public sealed class MsgDeleteCharacter : NetMessage
     {
         public override MsgGroups MsgGroup => MsgGroups.Command;
 

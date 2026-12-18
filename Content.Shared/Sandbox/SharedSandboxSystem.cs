@@ -13,21 +13,21 @@ namespace Content.Shared.Sandbox
         [Dependency] protected readonly IPrototypeManager PrototypeManager = default!;
 
         [Serializable, NetSerializable]
-        protected sealed partial class MsgSandboxStatus : EntityEventArgs
+        protected sealed class MsgSandboxStatus : EntityEventArgs
         {
             public bool SandboxAllowed { get; set; }
         }
 
         [Serializable, NetSerializable]
-        protected sealed partial class MsgSandboxRespawn : EntityEventArgs {}
+        protected sealed class MsgSandboxRespawn : EntityEventArgs {}
 
         [Serializable, NetSerializable]
-        protected sealed partial class MsgSandboxGiveAccess : EntityEventArgs {}
+        protected sealed class MsgSandboxGiveAccess : EntityEventArgs {}
 
         [Serializable, NetSerializable]
-        protected sealed partial class MsgSandboxGiveAghost : EntityEventArgs {}
+        protected sealed class MsgSandboxGiveAghost : EntityEventArgs {}
 
         [Serializable, NetSerializable]
-        protected sealed partial class MsgSandboxSuicide : EntityEventArgs {}
+        protected sealed class MsgSandboxSuicide : EntityEventArgs {}
     }
 }

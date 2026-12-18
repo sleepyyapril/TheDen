@@ -31,7 +31,7 @@ public abstract partial class BeforeHyposprayInjectsTargetEvent : CancellableEnt
 ///     This event is raised on the user using the hypospray before the hypospray is injected.
 ///     The event is triggered on the user and all their clothing.
 /// </summary>
-public sealed partial class SelfBeforeHyposprayInjectsEvent : BeforeHyposprayInjectsTargetEvent
+public sealed class SelfBeforeHyposprayInjectsEvent : BeforeHyposprayInjectsTargetEvent
 {
     public SelfBeforeHyposprayInjectsEvent(EntityUid user, EntityUid hypospray, EntityUid target) : base(user, hypospray, target) { }
 }
@@ -40,7 +40,7 @@ public sealed partial class SelfBeforeHyposprayInjectsEvent : BeforeHyposprayInj
 ///     This event is raised on the target before the hypospray is injected.
 ///     The event is triggered on the target itself and all its clothing.
 /// </summary>
-public sealed partial class TargetBeforeHyposprayInjectsEvent  : BeforeHyposprayInjectsTargetEvent
+public sealed class TargetBeforeHyposprayInjectsEvent  : BeforeHyposprayInjectsTargetEvent
 {
     public TargetBeforeHyposprayInjectsEvent (EntityUid user, EntityUid hypospray, EntityUid target) : base(user, hypospray, target) { }
 }

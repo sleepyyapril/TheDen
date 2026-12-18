@@ -7,7 +7,7 @@ using Content.Shared.ReadyManifest;
 
 namespace Content.Client.ReadyManifest;
 
-public  ReadyManifestSystem : EntitySystem
+public sealed class ReadyManifestSystem : EntitySystem
 {
     private HashSet<string> _departments = new();
 

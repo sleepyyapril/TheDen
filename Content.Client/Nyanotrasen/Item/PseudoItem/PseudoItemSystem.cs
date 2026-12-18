@@ -7,6 +7,6 @@ using Content.Shared.Nyanotrasen.Item.PseudoItem;
 
 namespace Content.Client.Nyanotrasen.Item.PseudoItem;
 
-public  PseudoItemSystem : SharedPseudoItemSystem
+public sealed class PseudoItemSystem : SharedPseudoItemSystem
 {
 }

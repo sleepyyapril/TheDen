@@ -13,7 +13,7 @@ namespace Content.Client.Audio;
 /// <summary>
 /// Debug overlay that shows all ambientsound sources in range
 /// </summary>
-public  AmbientSoundOverlay : Overlay
+public sealed class AmbientSoundOverlay : Overlay
 {
     private readonly IEntityManager _entManager;
     private readonly AmbientSoundSystem _ambient;

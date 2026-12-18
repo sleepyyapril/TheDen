@@ -20,7 +20,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Server._Lavaland.Salvage;
 
-public sealed partial class ShelterCapsuleSystem : SharedShelterCapsuleSystem
+public sealed class ShelterCapsuleSystem : SharedShelterCapsuleSystem
 {
     [Dependency] private readonly GridPreloaderSystem _preloader = default!;
     [Dependency] private readonly MapLoaderSystem _mapLoader = default!;

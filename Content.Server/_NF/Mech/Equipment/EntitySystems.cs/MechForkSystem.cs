@@ -35,7 +35,7 @@ namespace Content.Server._NF.Mech.Equipment.EntitySystems;
 /// <summary>
 /// Handles <see cref="MechForkComponent"/> and all related UI logic
 /// </summary>
-public sealed partial class MechForkSystem : EntitySystem
+public sealed class MechForkSystem : EntitySystem
 {
     [Dependency] private readonly SharedContainerSystem _container = default!;
     [Dependency] private readonly MechSystem _mech = default!;

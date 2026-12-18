@@ -37,7 +37,7 @@ public interface IAdminRemarksRecord
     public bool Deleted { get; }
 }
 
-public sealed partial record ServerRoleBanNoteRecord(
+public sealed record ServerRoleBanNoteRecord(
     int Id,
     RoundRecord? Round,
     PlayerRecord? Player,
@@ -54,7 +54,7 @@ public sealed partial record ServerRoleBanNoteRecord(
     PlayerRecord? UnbanningAdmin,
     DateTime? UnbanTime) : IAdminRemarksRecord;
 
-public sealed partial record ServerBanNoteRecord(
+public sealed record ServerBanNoteRecord(
     int Id,
     RoundRecord? Round,
     PlayerRecord? Player,
@@ -70,7 +70,7 @@ public sealed partial record ServerBanNoteRecord(
     PlayerRecord? UnbanningAdmin,
     DateTime? UnbanTime) : IAdminRemarksRecord;
 
-public sealed partial record AdminNoteRecord(
+public sealed record AdminNoteRecord(
     int Id,
     RoundRecord? Round,
     PlayerRecord? Player,
@@ -87,7 +87,7 @@ public sealed partial record AdminNoteRecord(
     DateTimeOffset? DeletedAt,
     bool Secret) : IAdminRemarksRecord;
 
-public sealed partial record AdminWatchlistRecord(
+public sealed record AdminWatchlistRecord(
     int Id,
     RoundRecord? Round,
     PlayerRecord? Player,
@@ -102,7 +102,7 @@ public sealed partial record AdminWatchlistRecord(
     PlayerRecord? DeletedBy,
     DateTimeOffset? DeletedAt) : IAdminRemarksRecord;
 
-public sealed partial record AdminMessageRecord(
+public sealed record AdminMessageRecord(
     int Id,
     RoundRecord? Round,
     PlayerRecord? Player,
@@ -120,7 +120,7 @@ public sealed partial record AdminMessageRecord(
     bool Dismissed) : IAdminRemarksRecord;
 
 
-public sealed partial record PlayerRecord(
+public sealed record PlayerRecord(
     NetUserId UserId,
     DateTimeOffset FirstSeenTime,
     string LastSeenUserName,
@@ -128,6 +128,6 @@ public sealed partial record PlayerRecord(
     IPAddress LastSeenAddress,
     ImmutableTypedHwid? HWId);
 
-public sealed partial record RoundRecord(int Id, DateTimeOffset? StartDate, ServerRecord Server);
+public sealed record RoundRecord(int Id, DateTimeOffset? StartDate, ServerRecord Server);
 
-public sealed partial record ServerRecord(int Id, string Name);
+public sealed record ServerRecord(int Id, string Name);

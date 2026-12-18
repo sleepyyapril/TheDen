@@ -20,7 +20,7 @@ public abstract class SharedFoodGuideDataSystem : EntitySystem
 }
 
 [Serializable, NetSerializable]
-public sealed partial class FoodGuideRegistryChangedEvent : EntityEventArgs
+public sealed class FoodGuideRegistryChangedEvent : EntityEventArgs
 {
     [DataField]
     public List<FoodGuideEntry> Changeset;

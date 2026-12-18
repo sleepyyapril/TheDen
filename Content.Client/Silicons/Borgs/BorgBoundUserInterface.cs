@@ -12,7 +12,7 @@ using Robust.Client.UserInterface;
 namespace Content.Client.Silicons.Borgs;
 
 [UsedImplicitly]
-public  BorgBoundUserInterface : BoundUserInterface
+public sealed class BorgBoundUserInterface : BoundUserInterface
 {
     [ViewVariables]
     private BorgMenu? _menu;

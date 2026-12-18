@@ -21,7 +21,7 @@ namespace Content.Server.Discord.DiscordLink;
 /// <summary>
 /// Represents the arguments for the <see cref="DiscordLink.OnCommandReceived"/> event.
 /// </summary>
-public sealed partial class CommandReceivedEventArgs
+public sealed class CommandReceivedEventArgs
 {
     /// <summary>
     /// The command that was received. This is the first word in the message, after the bot prefix.
@@ -43,7 +43,7 @@ public sealed partial class CommandReceivedEventArgs
 /// <summary>
 /// Handles the connection to Discord and provides methods to interact with it.
 /// </summary>
-public sealed partial class DiscordLink : IPostInjectInit
+public sealed class DiscordLink : IPostInjectInit
 {
     [Dependency] private readonly ILogManager _logManager = default!;
     [Dependency] private readonly IConfigurationManager _configuration = default!;

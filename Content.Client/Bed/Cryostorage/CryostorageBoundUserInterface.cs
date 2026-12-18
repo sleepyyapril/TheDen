@@ -11,7 +11,7 @@ using Robust.Client.UserInterface;
 namespace Content.Client.Bed.Cryostorage;
 
 [UsedImplicitly]
-public  CryostorageBoundUserInterface : BoundUserInterface
+public sealed class CryostorageBoundUserInterface : BoundUserInterface
 {
     [ViewVariables]
     private CryostorageMenu? _menu;

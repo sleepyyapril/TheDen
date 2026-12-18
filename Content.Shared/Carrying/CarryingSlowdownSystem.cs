@@ -9,7 +9,7 @@ using Robust.Shared.GameStates;
 
 namespace Content.Shared.Carrying
 {
-    public sealed partial class CarryingSlowdownSystem : EntitySystem
+    public sealed class CarryingSlowdownSystem : EntitySystem
     {
         [Dependency] private readonly MovementSpeedModifierSystem _movementSpeed = default!;
 

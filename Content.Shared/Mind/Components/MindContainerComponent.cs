@@ -93,7 +93,7 @@ public abstract class MindEvent : EntityEventArgs
 /// <summary>
 /// Event raised directed at a mind-container when a mind gets removed.
 /// </summary>
-public sealed partial class MindRemovedMessage : MindEvent
+public sealed class MindRemovedMessage : MindEvent
 {
     public MindRemovedMessage(Entity<MindComponent> mind, Entity<MindContainerComponent> container)
         : base(mind, container)
@@ -104,7 +104,7 @@ public sealed partial class MindRemovedMessage : MindEvent
 /// <summary>
 /// Event raised directed at a mind when it gets removed from a mind-container.
 /// </summary>
-public sealed partial class MindGotRemovedEvent : MindEvent
+public sealed class MindGotRemovedEvent : MindEvent
 {
     public MindGotRemovedEvent(Entity<MindComponent> mind, Entity<MindContainerComponent> container)
         : base(mind, container)
@@ -115,7 +115,7 @@ public sealed partial class MindGotRemovedEvent : MindEvent
 /// <summary>
 /// Event raised directed at a mind-container when a mind gets added.
 /// </summary>
-public sealed partial class MindAddedMessage : MindEvent
+public sealed class MindAddedMessage : MindEvent
 {
     public MindAddedMessage(Entity<MindComponent> mind, Entity<MindContainerComponent> container)
         : base(mind, container)
@@ -126,7 +126,7 @@ public sealed partial class MindAddedMessage : MindEvent
 /// <summary>
 /// Event raised directed at a mind when it gets added to a mind-container.
 /// </summary>
-public sealed partial class MindGotAddedEvent : MindEvent
+public sealed class MindGotAddedEvent : MindEvent
 {
     public MindGotAddedEvent(Entity<MindComponent> mind, Entity<MindContainerComponent> container)
         : base(mind, container)

@@ -13,7 +13,7 @@ using Robust.Shared.Animations;
 namespace Content.Client.Gravity;
 
 /// <inheritdoc/>
-public  FloatingVisualizerSystem : SharedFloatingVisualizerSystem
+public sealed class FloatingVisualizerSystem : SharedFloatingVisualizerSystem
 {
     [Dependency] private readonly AnimationPlayerSystem AnimationSystem = default!;
 

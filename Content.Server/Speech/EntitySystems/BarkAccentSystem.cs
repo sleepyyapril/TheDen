@@ -17,7 +17,7 @@ using Robust.Shared.Random;
 
 namespace Content.Server.Speech.EntitySystems
 {
-    public sealed partial class BarkAccentSystem : EntitySystem
+    public sealed class BarkAccentSystem : EntitySystem
     {
         [Dependency] private readonly IRobustRandom _random = default!;
 

@@ -54,7 +54,7 @@ using Robust.Shared.Audio;
 
 namespace Content.Shared.Wieldable;
 
-public sealed partial class WieldableSystem : EntitySystem
+public sealed class WieldableSystem : EntitySystem
 {
     [Dependency] private readonly SharedVirtualItemSystem _virtualItemSystem = default!;
     [Dependency] private readonly SharedHandsSystem _handsSystem = default!;

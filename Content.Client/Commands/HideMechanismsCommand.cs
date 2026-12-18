@@ -20,7 +20,7 @@ using Robust.Shared.Containers;
 
 namespace Content.Client.Commands;
 
-public  HideMechanismsCommand : LocalizedCommands
+public sealed class HideMechanismsCommand : LocalizedCommands
 {
     [Dependency] private readonly IEntityManager _entityManager = default!;
 

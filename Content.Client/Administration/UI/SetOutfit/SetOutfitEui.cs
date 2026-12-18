@@ -15,7 +15,7 @@ using JetBrains.Annotations;
 namespace Content.Client.Administration.UI.SetOutfit
 {
     [UsedImplicitly]
-    public  SetOutfitEui : BaseEui
+    public sealed class SetOutfitEui : BaseEui
     {
         private readonly SetOutfitMenu _window;
         private IEntityManager _entManager;

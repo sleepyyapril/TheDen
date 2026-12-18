@@ -22,7 +22,7 @@ namespace Content.Shared.Throwing
     /// <summary>
     /// Raised when a thrown entity is no longer moving.
     /// </summary>
-    public sealed partial class StopThrowEvent : EntityEventArgs
+    public sealed class StopThrowEvent : EntityEventArgs
     {
         public EntityUid? User;
     }

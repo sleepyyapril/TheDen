@@ -7,6 +7,6 @@ using Content.Shared.PneumaticCannon;
 
 namespace Content.Client.PneumaticCannon;
 
-public  PneumaticCannonSystem : SharedPneumaticCannonSystem
+public sealed class PneumaticCannonSystem : SharedPneumaticCannonSystem
 {
 }

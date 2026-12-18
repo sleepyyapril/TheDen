@@ -9,7 +9,7 @@ using Content.Shared.Inventory.Events;
 
 namespace Content.Client.Clothing.Systems;
 
-public  WaddleClothingSystem : EntitySystem
+public sealed class WaddleClothingSystem : EntitySystem
 {
     public override void Initialize()
     {

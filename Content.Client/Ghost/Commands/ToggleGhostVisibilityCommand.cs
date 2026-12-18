@@ -7,7 +7,7 @@ using Robust.Shared.Console;
 
 namespace Content.Client.Ghost.Commands;
 
-public  ToggleGhostVisibilityCommand : IConsoleCommand
+public sealed class ToggleGhostVisibilityCommand : IConsoleCommand
 {
     [Dependency] private readonly IEntitySystemManager _entSysMan = default!;
 

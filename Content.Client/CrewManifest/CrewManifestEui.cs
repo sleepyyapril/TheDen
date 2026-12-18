@@ -13,7 +13,7 @@ using JetBrains.Annotations;
 namespace Content.Client.CrewManifest;
 
 [UsedImplicitly]
-public  CrewManifestEui : BaseEui
+public sealed class CrewManifestEui : BaseEui
 {
     private readonly CrewManifestUi _window;
 

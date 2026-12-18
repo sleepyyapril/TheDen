@@ -12,7 +12,7 @@ using Robust.Shared.Configuration;
 
 namespace Content.Client.OfferItem;
 
-public  OfferItemSystem : SharedOfferItemSystem
+public sealed class OfferItemSystem : SharedOfferItemSystem
 {
     [Dependency] private readonly IOverlayManager _overlayManager = default!;
     [Dependency] private readonly IPlayerManager _playerManager = default!;

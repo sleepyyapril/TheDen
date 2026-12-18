@@ -681,7 +681,7 @@ namespace Content.Server.Administration.Managers
             OnPermsChanged?.Invoke(new AdminPermsChangedEventArgs(session, flags));
         }
 
-        private sealed partial class AdminReg
+        private sealed class AdminReg
         {
             public readonly ICommonSession Session;
 

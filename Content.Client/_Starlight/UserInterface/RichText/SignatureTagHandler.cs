@@ -17,7 +17,7 @@ namespace Content.Client.UserInterface.RichText;
 /// <summary>
 /// Converts [signature] tags into clickable buttons that sign with the player's name.
 /// </summary>
-public  SignatureTagHandler : IMarkupTagHandler
+public sealed class SignatureTagHandler : IMarkupTagHandler
 {
     public string Name => "signature";
     private static int _signatureCounter = 0;

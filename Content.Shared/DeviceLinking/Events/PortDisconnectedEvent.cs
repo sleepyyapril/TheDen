@@ -10,7 +10,7 @@
 
 namespace Content.Shared.DeviceLinking.Events
 {
-    public sealed partial class PortDisconnectedEvent : EntityEventArgs
+    public sealed class PortDisconnectedEvent : EntityEventArgs
     {
         public readonly string Port;
         public readonly EntityUid RemovedPortUid;

@@ -23,7 +23,7 @@ namespace Content.Client.Popups;
 /// <summary>
 /// Draws popup text, either in world or on screen.
 /// </summary>
-public  PopupOverlay : Overlay
+public sealed class PopupOverlay : Overlay
 {
     private readonly IConfigurationManager _configManager;
     private readonly IEntityManager _entManager;

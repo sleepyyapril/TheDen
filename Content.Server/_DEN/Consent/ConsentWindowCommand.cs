@@ -16,7 +16,7 @@ using Robust.Shared.Utility;
 namespace Content.Server._DEN.Consent;
 
 [AnyCommand]
-sealed partial class ConsentWindowCommand : IConsoleCommand
+sealed class ConsentWindowCommand : IConsoleCommand
 {
     [Dependency] private readonly EuiManager _eui = default!;
 

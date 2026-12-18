@@ -51,7 +51,7 @@ using Content.Server.Shuttles.Components;
 
 namespace Content.Server.Salvage;
 
-public sealed partial class SpawnSalvageMissionJob : Job<bool>
+public sealed class SpawnSalvageMissionJob : Job<bool>
 {
     private readonly IEntityManager _entManager;
     private readonly IGameTiming _timing;

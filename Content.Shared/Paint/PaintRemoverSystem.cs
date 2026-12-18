@@ -16,7 +16,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Shared.Paint;
 
-public sealed partial class PaintRemoverSystem : SharedPaintSystem
+public sealed class PaintRemoverSystem : SharedPaintSystem
 {
     [Dependency] private readonly SharedPopupSystem _popup = default!;
     [Dependency] private readonly SharedDoAfterSystem _doAfter = default!;

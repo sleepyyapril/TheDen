@@ -40,7 +40,7 @@ using Robust.Shared.Enums;
 namespace Content.Server.Chat.Commands;
 /*
 [AnyCommand]
-internal sealed partial class SuicideCommand : IConsoleCommand
+internal sealed class SuicideCommand : IConsoleCommand
 {
     [Dependency] private readonly IEntityManager _entityManager = default!;
 

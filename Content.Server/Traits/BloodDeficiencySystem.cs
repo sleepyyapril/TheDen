@@ -12,7 +12,7 @@ using Content.Shared.FixedPoint;
 
 namespace Content.Server.Traits;
 
-public sealed partial class BloodDeficiencySystem : EntitySystem
+public sealed class BloodDeficiencySystem : EntitySystem
 {
     public override void Initialize()
     {

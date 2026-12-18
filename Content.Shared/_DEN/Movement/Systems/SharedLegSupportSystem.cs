@@ -98,7 +98,7 @@ public abstract class SharedLegSupportSystem : EntitySystem
         => args.ModifyPenalty(comp.WalkSpeedPenaltyReduction, comp.SprintSpeedPenaltyReduction);
 }
 
-public sealed partial class ModifyLegLossSpeedPenaltyEvent : EntityEventArgs
+public sealed class ModifyLegLossSpeedPenaltyEvent : EntityEventArgs
 {
     public float WalkPenaltyReduction = 0f;
     public float SprintPenaltyReduction = 0f;

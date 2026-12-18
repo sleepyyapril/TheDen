@@ -15,7 +15,7 @@ using Robust.Client.UserInterface;
 namespace Content.Client.Shuttles.BUI;
 
 [UsedImplicitly]
-public  IFFConsoleBoundUserInterface : BoundUserInterface
+public sealed class IFFConsoleBoundUserInterface : BoundUserInterface
 {
     [ViewVariables]
     private IFFConsoleWindow? _window;

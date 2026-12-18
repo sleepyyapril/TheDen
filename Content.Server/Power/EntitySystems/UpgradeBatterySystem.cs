@@ -16,7 +16,7 @@ using JetBrains.Annotations;
 namespace Content.Server.Power.EntitySystems
 {
     [UsedImplicitly]
-    public sealed partial class UpgradeBatterySystem : EntitySystem
+    public sealed class UpgradeBatterySystem : EntitySystem
     {
         [Dependency] private readonly BatterySystem _batterySystem = default!;
 

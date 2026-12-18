@@ -7,7 +7,7 @@ using Robust.Shared.Map;
 
 namespace Content.Server.NPC.Pathfinding;
 
-public sealed partial class PathfindingRequestEvent : EntityEventArgs
+public sealed class PathfindingRequestEvent : EntityEventArgs
 {
     public EntityCoordinates Start;
     public EntityCoordinates End;

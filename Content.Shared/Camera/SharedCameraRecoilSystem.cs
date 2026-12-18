@@ -84,7 +84,7 @@ public abstract class SharedCameraRecoilSystem : EntitySystem
 
 [Serializable]
 [NetSerializable]
-public sealed partial class CameraKickEvent : EntityEventArgs
+public sealed class CameraKickEvent : EntityEventArgs
 {
     public readonly NetEntity NetEntity;
     public readonly Vector2 Recoil;

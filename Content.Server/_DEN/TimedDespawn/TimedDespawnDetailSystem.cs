@@ -11,7 +11,7 @@ namespace Content.Server._DEN.TimedDespawn;
 /// <summary>
 /// This handles the <see cref="TimedDespawnDetailedComponent"/>
 /// </summary>
-public sealed partial class TimedDespawnDetailedSystem : EntitySystem
+public sealed class TimedDespawnDetailedSystem : EntitySystem
 {
     [Dependency] private readonly AudioSystem _audioSystem = default!;
     [Dependency] private readonly IGameTiming _gameTiming = default!;

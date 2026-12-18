@@ -12,7 +12,7 @@ namespace Content.Shared.Item.ItemToggle;
 /// <summary>
 /// Adds a verb for toggling something with <see cref="ToggleVerbComponent"/>.
 /// </summary>
-public sealed partial class ToggleVerbSystem : EntitySystem
+public sealed class ToggleVerbSystem : EntitySystem
 {
     [Dependency] private readonly ItemToggleSystem _toggle = default!;
 

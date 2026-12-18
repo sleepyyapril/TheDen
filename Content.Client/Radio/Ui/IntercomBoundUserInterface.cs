@@ -15,7 +15,7 @@ using Robust.Client.UserInterface;
 namespace Content.Client.Radio.Ui;
 
 [UsedImplicitly]
-public  IntercomBoundUserInterface : BoundUserInterface
+public sealed class IntercomBoundUserInterface : BoundUserInterface
 {
     [ViewVariables]
     private IntercomMenu? _menu;

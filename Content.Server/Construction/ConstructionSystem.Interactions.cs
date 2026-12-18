@@ -651,7 +651,7 @@ namespace Content.Server.Construction
 
     #endregion
 
-    public sealed partial class OnConstructionTemperatureEvent : HandledEntityEventArgs
+    public sealed class OnConstructionTemperatureEvent : HandledEntityEventArgs
     {
         public HandleResult? Result;
     }

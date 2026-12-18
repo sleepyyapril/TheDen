@@ -10,7 +10,7 @@ using Content.Shared.Mobs;
 
 namespace Content.Server.Xenoarchaeology.XenoArtifacts.Triggers.Systems;
 
-public sealed partial class ArtifactDeathTriggerSystem : EntitySystem
+public sealed class ArtifactDeathTriggerSystem : EntitySystem
 {
     [Dependency] private readonly ArtifactSystem _artifact = default!;
 

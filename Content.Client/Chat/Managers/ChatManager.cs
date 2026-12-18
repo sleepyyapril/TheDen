@@ -45,7 +45,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Client.Chat.Managers
 {
-    internal  ChatManager : IChatManager
+    internal sealed class ChatManager : IChatManager
     {
         [Dependency] private readonly IClientConsoleHost _consoleHost = default!;
         [Dependency] private readonly IClientAdminManager _adminMgr = default!;

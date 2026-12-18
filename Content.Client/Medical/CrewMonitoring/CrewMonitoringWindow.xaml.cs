@@ -495,7 +495,7 @@ public sealed partial class CrewMonitoringWindow : FancyWindow
     }
 }
 
-public  CrewMonitoringButton : Button
+public sealed class CrewMonitoringButton : Button
 {
     public int IndexInTable;
     public NetEntity SuitSensorUid;

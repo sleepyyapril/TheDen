@@ -9,4 +9,4 @@ using Content.Shared.Ninja.Systems;
 
 namespace Content.Client.Ninja.Systems;
 
-public  NinjaSuitSystem : SharedNinjaSuitSystem;
+public sealed class NinjaSuitSystem : SharedNinjaSuitSystem;

@@ -47,7 +47,7 @@ using Robust.Shared.Random;
 
 namespace Content.Server.Wires;
 
-public sealed partial class WiresSystem : SharedWiresSystem
+public sealed class WiresSystem : SharedWiresSystem
 {
     [Dependency] private readonly IPrototypeManager _protoMan = default!;
     [Dependency] private readonly SharedDoAfterSystem _doAfter = default!;
@@ -371,7 +371,7 @@ public sealed partial class WiresSystem : SharedWiresSystem
         }
     }
 
-    private sealed partial class ActiveWireAction
+    private sealed class ActiveWireAction
     {
         /// <summary>
         ///     The wire action's ID. This is so that once the action is finished,
@@ -895,7 +895,7 @@ public sealed partial class WiresSystem : SharedWiresSystem
     #endregion
 }
 
-public sealed partial class Wire
+public sealed class Wire
 {
     /// <summary>
     /// The entity that registered the wire.
@@ -955,7 +955,7 @@ public delegate void WireActionDelegate(Wire wire);
 
 // callbacks over the event bus,
 // because async is banned
-public sealed partial class TimedWireEvent : EntityEventArgs
+public sealed class TimedWireEvent : EntityEventArgs
 {
     /// <summary>
     ///     The function to be called once
@@ -975,7 +975,7 @@ public sealed partial class TimedWireEvent : EntityEventArgs
     }
 }
 
-public sealed partial class WireLayout
+public sealed class WireLayout
 {
     // why is this an <int, WireData>?
     // List<T>.Insert panics,
@@ -988,7 +988,7 @@ public sealed partial class WireLayout
         Specifications = specifications;
     }
 
-    public sealed partial class WireData
+    public sealed class WireData
     {
         public WireLetter Letter { get; }
         public WireColor Color { get; }

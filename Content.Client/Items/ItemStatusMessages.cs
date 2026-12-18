@@ -16,7 +16,7 @@ namespace Content.Client.Items
     /// Handlers should add any controls they want to add to <see cref="Controls"/>.
     /// </remarks>
     /// <seealso cref="ItemStatusRegisterExt"/>
-    public  ItemStatusCollectMessage : EntityEventArgs
+    public sealed class ItemStatusCollectMessage : EntityEventArgs
     {
         /// <summary>
         /// A list of controls that will be displayed on the HUD. Handlers should add their controls here.

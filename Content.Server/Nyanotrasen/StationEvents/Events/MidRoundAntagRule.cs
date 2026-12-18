@@ -13,7 +13,7 @@ using Robust.Shared.Random;
 
 namespace Content.Server.StationEvents.Events;
 
-public sealed partial class MidRoundAntagRule : StationEventSystem<MidRoundAntagRuleComponent>
+public sealed class MidRoundAntagRule : StationEventSystem<MidRoundAntagRuleComponent>
 {
     protected override void Started(EntityUid uid, MidRoundAntagRuleComponent component, GameRuleComponent gameRule, GameRuleStartedEvent args)
     {

@@ -15,7 +15,7 @@ namespace Content.Server.Worldgen.Systems;
 /// <summary>
 ///     This handles the noise index.
 /// </summary>
-public sealed partial class NoiseIndexSystem : EntitySystem
+public sealed class NoiseIndexSystem : EntitySystem
 {
     [Dependency] private readonly IPrototypeManager _prototype = default!;
     [Dependency] private readonly IRobustRandom _random = default!;

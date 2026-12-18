@@ -8,4 +8,4 @@ using Content.Shared.Station;
 
 namespace Content.Client.Station;
 
-public  StationSpawningSystem : SharedStationSpawningSystem;
+public sealed class StationSpawningSystem : SharedStationSpawningSystem;

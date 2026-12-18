@@ -12,7 +12,7 @@ namespace Content.Shared.DiscordAuth;
 /// <summary>
 ///     Client sends this event to force server check player Discord verification state
 /// </summary>
-public sealed partial class DiscordAuthCheckMessage : NetMessage
+public sealed class DiscordAuthCheckMessage : NetMessage
 {
     public override MsgGroups MsgGroup => MsgGroups.Command;
 

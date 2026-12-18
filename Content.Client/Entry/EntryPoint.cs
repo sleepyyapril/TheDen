@@ -112,7 +112,7 @@ using Content.Client._RMC14.Xenonids.Screech; // RMC14
 
 namespace Content.Client.Entry
 {
-    public  EntryPoint : GameClient
+    public sealed class EntryPoint : GameClient
     {
         [Dependency] private readonly IBaseClient _baseClient = default!;
         [Dependency] private readonly IGameController _gameController = default!;

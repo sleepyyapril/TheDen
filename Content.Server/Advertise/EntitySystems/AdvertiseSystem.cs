@@ -16,7 +16,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Server.Advertise.EntitySystems;
 
-public sealed partial class AdvertiseSystem : EntitySystem
+public sealed class AdvertiseSystem : EntitySystem
 {
     [Dependency] private readonly IPrototypeManager _prototypeManager = default!;
     [Dependency] private readonly IRobustRandom _random = default!;

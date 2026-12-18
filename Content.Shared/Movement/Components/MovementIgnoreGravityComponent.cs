@@ -40,7 +40,7 @@ namespace Content.Shared.Movement.Components
     }
 
     [NetSerializable, Serializable]
-    public sealed partial class MovementIgnoreGravityComponentState : ComponentState
+    public sealed class MovementIgnoreGravityComponentState : ComponentState
     {
         public bool Weightless;
 

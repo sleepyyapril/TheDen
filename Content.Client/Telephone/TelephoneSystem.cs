@@ -7,7 +7,7 @@ using Content.Shared.Telephone;
 
 namespace Content.Client.Telephone;
 
-public  TelephoneSystem : SharedTelephoneSystem
+public sealed class TelephoneSystem : SharedTelephoneSystem
 {
 
 }

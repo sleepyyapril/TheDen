@@ -8,7 +8,7 @@ using Robust.Shared.Physics.Events;
 
 namespace Content.Shared._Goobstation.Projectiles.ProjectileIgnoreTransparent;
 
-public sealed partial class ProjectileIgnoreTransparentSystem : EntitySystem
+public sealed class ProjectileIgnoreTransparentSystem : EntitySystem
 {
     public override void Initialize()
     {

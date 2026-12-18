@@ -7,7 +7,7 @@ using Content.Shared.TurretController;
 
 namespace Content.Client.TurretController;
 
-public  DeployableTurretControllerSystem : SharedDeployableTurretControllerSystem
+public sealed class DeployableTurretControllerSystem : SharedDeployableTurretControllerSystem
 {
 
 }

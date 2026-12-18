@@ -13,7 +13,7 @@ namespace Content.Shared.Chat.V2.Moderation;
 /// <summary>
 /// A basic censor. Not bullet-proof.
 /// </summary>
-public sealed partial class SimpleCensor : IChatCensor
+public sealed class SimpleCensor : IChatCensor
 {
     // Common substitution symbols are replaced with one of the characters they commonly substitute.
     private bool _shouldSanitizeLeetspeak;

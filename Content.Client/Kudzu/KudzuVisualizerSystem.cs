@@ -10,7 +10,7 @@ using Robust.Client.GameObjects;
 
 namespace Content.Client.Kudzu;
 
-public  KudzuVisualsSystem : VisualizerSystem<KudzuVisualsComponent>
+public sealed class KudzuVisualsSystem : VisualizerSystem<KudzuVisualsComponent>
 {
     protected override void OnAppearanceChange(EntityUid uid, KudzuVisualsComponent component, ref AppearanceChangeEvent args)
     {

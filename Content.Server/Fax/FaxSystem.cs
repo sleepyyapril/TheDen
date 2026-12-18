@@ -74,7 +74,7 @@ using Content.Shared.NameModifier.Components;
 
 namespace Content.Server.Fax;
 
-public sealed partial class FaxSystem : EntitySystem
+public sealed class FaxSystem : EntitySystem
 {
     [Dependency] private readonly IChatManager _chat = default!;
     [Dependency] private readonly IAdminManager _adminManager = default!;

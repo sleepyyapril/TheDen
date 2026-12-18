@@ -8,7 +8,7 @@ using Content.Shared.Implants;
 
 namespace Content.Shared.Implants.AddComponentsImplant;
 
-public sealed partial class AddComponentsImplantSystem : EntitySystem
+public sealed class AddComponentsImplantSystem : EntitySystem
 {
     [Dependency] private readonly IComponentFactory _factory = default!;
     public override void Initialize()

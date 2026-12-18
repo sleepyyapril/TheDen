@@ -11,7 +11,7 @@ using Robust.Shared.Prototypes;
 namespace Content.Client.BarSign.Ui;
 
 [UsedImplicitly]
-public  BarSignBoundUserInterface(EntityUid owner, Enum uiKey) : BoundUserInterface(owner, uiKey)
+public sealed class BarSignBoundUserInterface(EntityUid owner, Enum uiKey) : BoundUserInterface(owner, uiKey)
 {
     [Dependency] private readonly IPrototypeManager _prototype = default!;
 

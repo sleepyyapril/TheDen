@@ -15,7 +15,7 @@ using Robust.Shared.Toolshed;
 namespace Content.Server._DEN.Administration.Toolshed;
 
 [ToolshedCommand, AdminCommand(AdminFlags.Admin)]
-internal sealed partial class ConsentCommand : ToolshedCommand
+internal sealed class ConsentCommand : ToolshedCommand
 {
     private ConsentSystem? _consentSystem;
 

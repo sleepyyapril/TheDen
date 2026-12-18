@@ -20,7 +20,7 @@ using Content.Shared.Timing;
 
 namespace Content.Server.DeviceLinking.Systems;
 
-public sealed partial class SignallerSystem : EntitySystem
+public sealed class SignallerSystem : EntitySystem
 {
     [Dependency] private readonly DeviceLinkSystem _link = default!;
     [Dependency] private readonly UseDelaySystem _useDelay = default!;

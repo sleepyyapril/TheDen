@@ -23,7 +23,7 @@ using System.Security.Principal;
 
 namespace Content.Server._Lavaland.Shuttles.Systems;
 
-public sealed partial class DockingShuttleSystem : SharedDockingShuttleSystem
+public sealed class DockingShuttleSystem : SharedDockingShuttleSystem
 {
     [Dependency] private readonly DockingConsoleSystem _console = default!;
     [Dependency] private readonly EntityWhitelistSystem _whitelist = default!;
@@ -199,7 +199,7 @@ public sealed partial class DockingShuttleSystem : SharedDockingShuttleSystem
     }
 }
 
-public sealed partial class ShuttleAddStationEvent : EntityEventArgs
+public sealed class ShuttleAddStationEvent : EntityEventArgs
 {
     public readonly EntityUid MapUid;
     public readonly MapId MapId;
@@ -212,7 +212,7 @@ public sealed partial class ShuttleAddStationEvent : EntityEventArgs
     }
 }
 
-public sealed partial class ShuttleLocationChangeEvent : EntityEventArgs
+public sealed class ShuttleLocationChangeEvent : EntityEventArgs
 {
     public readonly int currentlocation;
     public ShuttleLocationChangeEvent(int location)

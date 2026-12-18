@@ -17,7 +17,7 @@ using Robust.Server.GameObjects;
 
 namespace Content.Server.WhiteDream.BloodCult.Items.BloodSpear;
 
-public sealed partial class BloodSpearSystem : EntitySystem
+public sealed class BloodSpearSystem : EntitySystem
 {
     [Dependency] private readonly ActionsSystem _actions = default!;
     [Dependency] private readonly AudioSystem _audio = default!;

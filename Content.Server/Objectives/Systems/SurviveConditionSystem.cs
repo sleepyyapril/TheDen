@@ -13,7 +13,7 @@ namespace Content.Server.Objectives.Systems;
 /// <summary>
 /// Handles progress for the survive objective condition.
 /// </summary>
-public sealed partial class SurviveConditionSystem : EntitySystem
+public sealed class SurviveConditionSystem : EntitySystem
 {
     [Dependency] private readonly SharedMindSystem _mind = default!;
 

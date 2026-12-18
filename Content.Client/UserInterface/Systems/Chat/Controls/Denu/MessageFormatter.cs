@@ -13,7 +13,7 @@ using System.Text;
 namespace Content.Client.UserInterface.Systems.Chat.Controls.Denu;
 
 
-public  MessageFormatter
+public sealed class MessageFormatter
 {
     private const char EscapeCharacter = '\\';
 

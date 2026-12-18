@@ -11,7 +11,7 @@ using Content.Shared.Weapons.Melee.Events;
 
 namespace Content.Server._Goobstation.Chemistry.HyposprayBlockNonMobInjection;
 
-public sealed partial class HyposprayBlockNonMobInjectionSystem : EntitySystem
+public sealed class HyposprayBlockNonMobInjectionSystem : EntitySystem
 {
     public override void Initialize()
     {

@@ -44,7 +44,7 @@ namespace Content.Server._DV.ParadoxAnomaly.Systems;
 /// 90% of the work is done by exterminator since its a reskin.
 /// All the logic here is spawning since thats tricky.
 /// </summary>
-public sealed partial class ParadoxAnomalySystem : EntitySystem
+public sealed class ParadoxAnomalySystem : EntitySystem
 {
     [Dependency] private readonly ConsentSystem _consent = default!;
     [Dependency] private readonly GenericAntagSystem _genericAntag = default!;

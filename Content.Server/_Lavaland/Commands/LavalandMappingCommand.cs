@@ -13,7 +13,7 @@ using Robust.Shared.Prototypes;
 namespace Content.Server._Lavaland.Commands;
 
 [AdminCommand(AdminFlags.Mapping)]
-public sealed partial class LavalandMappingCommand : IConsoleCommand
+public sealed class LavalandMappingCommand : IConsoleCommand
 {
     [Dependency] private readonly IPrototypeManager _proto = default!;
     [Dependency] private readonly IEntityManager _entityManager = default!;

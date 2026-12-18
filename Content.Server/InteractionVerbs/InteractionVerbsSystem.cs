@@ -13,7 +13,7 @@ using Robust.Shared.Player;
 
 namespace Content.Server.InteractionVerbs;
 
-public sealed partial class InteractionVerbsSystem : SharedInteractionVerbsSystem
+public sealed class InteractionVerbsSystem : SharedInteractionVerbsSystem
 {
     [Dependency] private readonly IChatManager _chatManager = default!;
     [Dependency] private readonly SharedInteractionSystem _interactions = default!;

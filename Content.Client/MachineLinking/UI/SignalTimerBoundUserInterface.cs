@@ -12,7 +12,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Client.MachineLinking.UI;
 
-public  SignalTimerBoundUserInterface : BoundUserInterface
+public sealed class SignalTimerBoundUserInterface : BoundUserInterface
 {
     [Dependency] private readonly IGameTiming _gameTiming = default!;
 

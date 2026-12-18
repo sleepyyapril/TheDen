@@ -18,7 +18,7 @@ using Robust.Shared.Containers;
 namespace Content.Server.Storage.EntitySystems
 {
     [UsedImplicitly]
-    public sealed partial class ItemCounterSystem : SharedItemCounterSystem
+    public sealed class ItemCounterSystem : SharedItemCounterSystem
     {
         [Dependency] private readonly EntityWhitelistSystem _whitelistSystem = default!;
         protected override int? GetCount(ContainerModifiedMessage msg, ItemCounterComponent itemCounter)

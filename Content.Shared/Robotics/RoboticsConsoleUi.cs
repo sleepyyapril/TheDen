@@ -18,7 +18,7 @@ public enum RoboticsConsoleUiKey : byte
 }
 
 [Serializable, NetSerializable]
-public sealed partial class RoboticsConsoleState : BoundUserInterfaceState
+public sealed class RoboticsConsoleState : BoundUserInterfaceState
 {
     /// <summary>
     /// Map of device network addresses to cyborg data.
@@ -41,7 +41,7 @@ public sealed partial class RoboticsConsoleState : BoundUserInterfaceState
 /// Message to disable the selected cyborg.
 /// </summary>
 [Serializable, NetSerializable]
-public sealed partial class RoboticsConsoleDisableMessage : BoundUserInterfaceMessage
+public sealed class RoboticsConsoleDisableMessage : BoundUserInterfaceMessage
 {
     public readonly string Address;
 
@@ -55,7 +55,7 @@ public sealed partial class RoboticsConsoleDisableMessage : BoundUserInterfaceMe
 /// Message to destroy the selected cyborg.
 /// </summary>
 [Serializable, NetSerializable]
-public sealed partial class RoboticsConsoleDestroyMessage : BoundUserInterfaceMessage
+public sealed class RoboticsConsoleDestroyMessage : BoundUserInterfaceMessage
 {
     public readonly string Address;
 

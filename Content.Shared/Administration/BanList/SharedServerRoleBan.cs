@@ -9,7 +9,7 @@ using Robust.Shared.Serialization;
 namespace Content.Shared.Administration.BanList;
 
 [Serializable, NetSerializable]
-public sealed partial record SharedServerRoleBan(
+public sealed record SharedServerRoleBan(
     int? Id,
     NetUserId? UserId,
     (string address, int cidrMask)? Address,

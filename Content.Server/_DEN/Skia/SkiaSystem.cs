@@ -25,7 +25,7 @@ using Content.Shared._DEN.Actions;
 
 namespace Contnet.Server._DEN.Skia;
 
-public sealed partial class SkiaSystem : SharedSkiaSystem
+public sealed class SkiaSystem : SharedSkiaSystem
 {
 
     private const string SKIA_REAP_MOOD_PROTO_ID = "SkiaReaped";

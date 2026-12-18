@@ -9,7 +9,7 @@ using System.Linq;
 
 namespace Content.Server._EE.Supermatter.Console.Systems;
 
-public sealed partial class SupermatterConsoleSystem : SharedSupermatterConsoleSystem
+public sealed class SupermatterConsoleSystem : SharedSupermatterConsoleSystem
 {
     [Dependency] private readonly UserInterfaceSystem _userInterfaceSystem = default!;
     [Dependency] private readonly SharedAppearanceSystem _appearance = default!;

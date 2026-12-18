@@ -16,7 +16,7 @@ using Robust.Client.UserInterface;
 namespace Content.Client.Administration.UI.BanList;
 
 [UsedImplicitly]
-public  BanListEui : BaseEui
+public sealed class BanListEui : BaseEui
 {
     [Dependency] private readonly IUserInterfaceManager _ui = default!;
 

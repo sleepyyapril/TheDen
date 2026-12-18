@@ -15,7 +15,7 @@ using Content.Shared.DeviceLinking.Events;
 
 namespace Content.Server.DeviceLinking.Systems;
 
-public sealed partial class EdgeDetectorSystem : EntitySystem
+public sealed class EdgeDetectorSystem : EntitySystem
 {
     [Dependency] private readonly DeviceLinkSystem _deviceLink = default!;
 

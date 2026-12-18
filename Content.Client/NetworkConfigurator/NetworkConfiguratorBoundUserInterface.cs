@@ -17,7 +17,7 @@ using Robust.Client.UserInterface.Controls;
 
 namespace Content.Client.NetworkConfigurator;
 
-public  NetworkConfiguratorBoundUserInterface : BoundUserInterface
+public sealed class NetworkConfiguratorBoundUserInterface : BoundUserInterface
 {
     private readonly NetworkConfiguratorSystem _netConfig;
 

@@ -22,7 +22,7 @@ namespace Content.Server.GameTicking.Rules;
 /// <summary>
 /// This handles calling out kills from <see cref="KillTrackingSystem"/>
 /// </summary>
-public sealed partial class KillCalloutRuleSystem : GameRuleSystem<KillCalloutRuleComponent>
+public sealed class KillCalloutRuleSystem : GameRuleSystem<KillCalloutRuleComponent>
 {
     [Dependency] private readonly IChatManager _chatManager = default!;
     [Dependency] private readonly IPlayerManager _playerManager = default!;

@@ -10,7 +10,7 @@ using Robust.Client.UserInterface;
 
 namespace Content.Client.Silicons.StationAi;
 
-public  StationAiBoundUserInterface(EntityUid owner, Enum uiKey) : BoundUserInterface(owner, uiKey)
+public sealed class StationAiBoundUserInterface(EntityUid owner, Enum uiKey) : BoundUserInterface(owner, uiKey)
 {
     private SimpleRadialMenu? _menu;
 

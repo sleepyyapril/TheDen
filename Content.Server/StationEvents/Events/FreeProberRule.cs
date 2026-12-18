@@ -19,7 +19,7 @@ using Robust.Shared.Map.Components;
 
 namespace Content.Server.StationEvents.Events;
 
-internal sealed partial class FreeProberRule : StationEventSystem<FreeProberRuleComponent>
+internal sealed class FreeProberRule : StationEventSystem<FreeProberRuleComponent>
 {
     [Dependency] private readonly IRobustRandom _robustRandom = default!;
     [Dependency] private readonly SharedMapSystem _sharedMapSystem = default!;

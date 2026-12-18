@@ -88,7 +88,7 @@ public sealed partial class StoreWithdrawWindow : DefaultWindow
         }
     }
 
-    private  CurrencyWithdrawButton : Button
+    private sealed class CurrencyWithdrawButton : Button
     {
         public string? Id;
         public FixedPoint2 Amount = FixedPoint2.Zero;

@@ -15,7 +15,7 @@ using Robust.Shared.Map;
 
 namespace Content.Server.FloofStation;
 
-public sealed partial class TheDarkSystem : EntitySystem
+public sealed class TheDarkSystem : EntitySystem
 {
     [Dependency] private readonly IMapManager _mapManager = default!;
     [Dependency] private readonly MapLoaderSystem _loader = default!;

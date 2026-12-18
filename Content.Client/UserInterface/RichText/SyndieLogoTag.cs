@@ -17,7 +17,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Client.UserInterface.RichText;
 
-public  SyndieLogoTag : IMarkupTag
+public sealed class SyndieLogoTag : IMarkupTag
 {
     [Dependency] private readonly IPrototypeManager _prototype = default!;
     [Dependency] private readonly IEntitySystemManager _entitySystem = default!;

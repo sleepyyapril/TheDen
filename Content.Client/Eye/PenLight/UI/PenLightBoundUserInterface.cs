@@ -23,7 +23,7 @@ using Robust.Client.GameObjects;
 namespace Content.Client.Eye.PenLight.UI
 {
     [UsedImplicitly]
-    public  PenLightBoundUserInterface : BoundUserInterface
+    public sealed class PenLightBoundUserInterface : BoundUserInterface
     {
         [ViewVariables]
         private PenLightWindow? _window;

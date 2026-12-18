@@ -12,7 +12,7 @@ using Robust.Shared.Console;
 
 namespace Content.Client.Access.Commands;
 
-public  ShowAccessReadersCommand : IConsoleCommand
+public sealed class ShowAccessReadersCommand : IConsoleCommand
 {
     public string Command => "showaccessreaders";
 

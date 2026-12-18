@@ -14,7 +14,7 @@ using Content.Shared.Humanoid;
 
 namespace Content.Server.Silicon.Death;
 
-public sealed partial class SiliconDeathSystem : EntitySystem
+public sealed class SiliconDeathSystem : EntitySystem
 {
     [Dependency] private readonly SleepingSystem _sleep = default!;
     [Dependency] private readonly SiliconChargeSystem _silicon = default!;
@@ -84,7 +84,7 @@ public sealed partial class SiliconDeathSystem : EntitySystem
 ///     This probably shouldn't be modified unless you intend to fill the Silicon's battery,
 ///     as otherwise it'll just be triggered again next frame.
 /// </remarks>
-public sealed partial class SiliconChargeDyingEvent : CancellableEntityEventArgs
+public sealed class SiliconChargeDyingEvent : CancellableEntityEventArgs
 {
     public EntityUid SiliconUid { get; }
     public BatteryComponent? BatteryComp { get; }
@@ -101,7 +101,7 @@ public sealed partial class SiliconChargeDyingEvent : CancellableEntityEventArgs
 /// <summary>
 ///     An event raised after a Silicon has gone down due to charge.
 /// </summary>
-public sealed partial class SiliconChargeDeathEvent : EntityEventArgs
+public sealed class SiliconChargeDeathEvent : EntityEventArgs
 {
     public EntityUid SiliconUid { get; }
     public BatteryComponent? BatteryComp { get; }
@@ -118,7 +118,7 @@ public sealed partial class SiliconChargeDeathEvent : EntityEventArgs
 /// <summary>
 ///     An event raised after a Silicon has reawoken due to an increase in charge.
 /// </summary>
-public sealed partial class SiliconChargeAliveEvent : EntityEventArgs
+public sealed class SiliconChargeAliveEvent : EntityEventArgs
 {
     public EntityUid SiliconUid { get; }
     public BatteryComponent? BatteryComp { get; }

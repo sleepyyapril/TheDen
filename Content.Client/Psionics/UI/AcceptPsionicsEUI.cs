@@ -18,7 +18,7 @@ using Robust.Client.Graphics;
 namespace Content.Client.Psionics.UI
 {
     [UsedImplicitly]
-    public  AcceptPsionicsEui : BaseEui
+    public sealed class AcceptPsionicsEui : BaseEui
     {
         private readonly AcceptPsionicsWindow _window;
 

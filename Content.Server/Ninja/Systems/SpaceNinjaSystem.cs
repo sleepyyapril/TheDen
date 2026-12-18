@@ -41,7 +41,7 @@ namespace Content.Server.Ninja.Systems;
 /// <summary>
 /// Main ninja system that handles ninja setup, provides helper methods for the rest of the code to use.
 /// </summary>
-public sealed partial class SpaceNinjaSystem : SharedSpaceNinjaSystem
+public sealed class SpaceNinjaSystem : SharedSpaceNinjaSystem
 {
     [Dependency] private readonly AlertsSystem _alerts = default!;
     [Dependency] private readonly BatterySystem _battery = default!;

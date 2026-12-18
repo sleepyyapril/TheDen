@@ -18,7 +18,7 @@ using TimedDespawnComponent = Robust.Shared.Spawners.TimedDespawnComponent;
 
 namespace Content.Client.Salvage;
 
-public  FultonSystem : SharedFultonSystem
+public sealed class FultonSystem : SharedFultonSystem
 {
     [Dependency] private readonly ISerializationManager _serManager = default!;
     [Dependency] private readonly AnimationPlayerSystem _player = default!;

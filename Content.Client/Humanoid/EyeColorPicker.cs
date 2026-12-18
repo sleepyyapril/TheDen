@@ -8,7 +8,7 @@ using Robust.Client.UserInterface.Controls;
 
 namespace Content.Client.Humanoid;
 
-public  EyeColorPicker : Control
+public sealed class EyeColorPicker : Control
 {
     public event Action<Color>? OnEyeColorPicked;
 

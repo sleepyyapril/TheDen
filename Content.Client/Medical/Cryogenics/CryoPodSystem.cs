@@ -18,7 +18,7 @@ using DrawDepth = Content.Shared.DrawDepth.DrawDepth;
 
 namespace Content.Client.Medical.Cryogenics;
 
-public  CryoPodSystem: SharedCryoPodSystem
+public sealed class CryoPodSystem: SharedCryoPodSystem
 {
     [Dependency] private readonly SharedAppearanceSystem _appearance = default!;
 

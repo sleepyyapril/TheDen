@@ -12,7 +12,7 @@ using Robust.Shared.Configuration;
 
 namespace Content.Client.Audio;
 
-public  AudioUIController : UIController
+public sealed class AudioUIController : UIController
 {
     [Dependency] private readonly IAudioManager _audioManager = default!;
     [Dependency] private readonly IConfigurationManager _configManager = default!;

@@ -14,7 +14,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Client.Stack;
 
-public  StackStatusControl : Control
+public sealed class StackStatusControl : Control
 {
     private readonly StackComponent _parent;
     private readonly RichTextLabel _label;

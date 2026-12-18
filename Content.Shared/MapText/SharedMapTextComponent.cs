@@ -44,7 +44,7 @@ public abstract partial class SharedMapTextComponent : Component
 }
 
 [Serializable, NetSerializable]
-public sealed partial class MapTextComponentState : ComponentState
+public sealed class MapTextComponentState : ComponentState
 {
     public string? Text { get; init;}
     public LocId LocText { get; init;}

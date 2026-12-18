@@ -66,7 +66,7 @@ public sealed partial class DepartmentPrototype : IPrototype
 /// Sorts <see cref="DepartmentPrototype"/> appropriately for display in the UI,
 /// respecting their <see cref="DepartmentPrototype.Weight"/>.
 /// </summary>
-public sealed partial class DepartmentUIComparer : IComparer<DepartmentPrototype>
+public sealed class DepartmentUIComparer : IComparer<DepartmentPrototype>
 {
     public static readonly DepartmentUIComparer Instance = new();
 

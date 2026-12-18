@@ -10,7 +10,7 @@ using Robust.Client.GameObjects;
 
 namespace Content.Client.Radio.EntitySystems;
 
-public  RadioDeviceSystem : EntitySystem
+public sealed class RadioDeviceSystem : EntitySystem
 {
     [Dependency] private readonly UserInterfaceSystem _ui = default!;
 

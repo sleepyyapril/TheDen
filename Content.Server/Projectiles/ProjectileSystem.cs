@@ -42,7 +42,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Server.Projectiles;
 
-public sealed partial class ProjectileSystem : SharedProjectileSystem
+public sealed class ProjectileSystem : SharedProjectileSystem
 {
     [Dependency] private readonly IAdminLogManager _adminLogger = default!;
     [Dependency] private readonly ColorFlashEffectSystem _color = default!;

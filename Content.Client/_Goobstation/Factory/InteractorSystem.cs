@@ -9,4 +9,4 @@ using Content.Goobstation.Shared.Factory;
 
 namespace Content.Goobstation.Client.Factory;
 
-public  InteractorSystem : SharedInteractorSystem;
+public sealed class InteractorSystem : SharedInteractorSystem;

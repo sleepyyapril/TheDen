@@ -13,7 +13,7 @@ using Robust.Shared.Random;
 
 namespace Content.Server.Containers;
 
-public sealed partial class ThrowInsertContainerSystem : EntitySystem
+public sealed class ThrowInsertContainerSystem : EntitySystem
 {
     [Dependency] private readonly IAdminLogManager _adminLogger = default!;
     [Dependency] private readonly SharedAudioSystem _audio = default!;

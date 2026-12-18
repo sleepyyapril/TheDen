@@ -13,7 +13,7 @@ using Content.Server.Chat.Systems;
 
 namespace Content.Server.Speech
 {
-    public sealed partial class AccentSystem : EntitySystem
+    public sealed class AccentSystem : EntitySystem
     {
         public static readonly Regex SentenceRegex = new(@"(?<=[\.!\?])", RegexOptions.Compiled);
 
@@ -31,7 +31,7 @@ namespace Content.Server.Speech
         }
     }
 
-    public sealed partial class AccentGetEvent : EntityEventArgs
+    public sealed class AccentGetEvent : EntityEventArgs
     {
         /// <summary>
         ///     The entity to apply the accent to.

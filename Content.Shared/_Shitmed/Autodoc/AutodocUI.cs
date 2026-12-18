@@ -14,25 +14,25 @@ public enum AutodocUiKey : byte
 }
 
 [Serializable, NetSerializable]
-public sealed partial class AutodocCreateProgramMessage(string title) : BoundUserInterfaceMessage
+public sealed class AutodocCreateProgramMessage(string title) : BoundUserInterfaceMessage
 {
     public readonly string Title = title;
 }
 
 [Serializable, NetSerializable]
-public sealed partial class AutodocToggleProgramSafetyMessage(int program) : BoundUserInterfaceMessage
+public sealed class AutodocToggleProgramSafetyMessage(int program) : BoundUserInterfaceMessage
 {
     public readonly int Program = program;
 }
 
 [Serializable, NetSerializable]
-public sealed partial class AutodocRemoveProgramMessage(int program) : BoundUserInterfaceMessage
+public sealed class AutodocRemoveProgramMessage(int program) : BoundUserInterfaceMessage
 {
     public readonly int Program = program;
 }
 
 [Serializable, NetSerializable]
-public sealed partial class AutodocAddStepMessage(int program, IAutodocStep step, int index) : BoundUserInterfaceMessage
+public sealed class AutodocAddStepMessage(int program, IAutodocStep step, int index) : BoundUserInterfaceMessage
 {
     public readonly int Program = program;
     public readonly IAutodocStep Step = step;
@@ -40,17 +40,17 @@ public sealed partial class AutodocAddStepMessage(int program, IAutodocStep step
 }
 
 [Serializable, NetSerializable]
-public sealed partial class AutodocRemoveStepMessage(int program, int step) : BoundUserInterfaceMessage
+public sealed class AutodocRemoveStepMessage(int program, int step) : BoundUserInterfaceMessage
 {
     public readonly int Program = program;
     public readonly int Step = step;
 }
 
 [Serializable, NetSerializable]
-public sealed partial class AutodocStartMessage(int program) : BoundUserInterfaceMessage
+public sealed class AutodocStartMessage(int program) : BoundUserInterfaceMessage
 {
     public readonly int Program = program;
 }
 
 [Serializable, NetSerializable]
-public sealed partial class AutodocStopMessage : BoundUserInterfaceMessage;
+public sealed class AutodocStopMessage : BoundUserInterfaceMessage;

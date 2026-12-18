@@ -16,7 +16,7 @@ namespace Content.Shared._Goobstation.SetSelector;
 /// <see cref="SetSelectorComponent"/>
 /// this system links the interface to the logic, and will spawn sets selected by the player in the interface
 /// </summary>
-public sealed partial class SetSelectorSystem : EntitySystem
+public sealed class SetSelectorSystem : EntitySystem
 {
     [Dependency] private readonly SharedAudioSystem _audio = default!;
     [Dependency] private readonly SharedContainerSystem _container = default!;

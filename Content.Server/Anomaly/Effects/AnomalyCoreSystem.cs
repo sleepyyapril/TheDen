@@ -13,7 +13,7 @@ namespace Content.Server.Anomaly.Effects;
 /// <summary>
 /// This component reduces the value of the entity during decay
 /// </summary>
-public sealed partial class AnomalyCoreSystem : EntitySystem
+public sealed class AnomalyCoreSystem : EntitySystem
 {
     [Dependency] private readonly IGameTiming _gameTiming = default!;
 

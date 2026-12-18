@@ -23,7 +23,7 @@ using Robust.Shared.Console;
 namespace Content.Server.Disposal
 {
     [AdminCommand(AdminFlags.Debug)]
-    public sealed partial class TubeConnectionsCommand : IConsoleCommand
+    public sealed class TubeConnectionsCommand : IConsoleCommand
     {
         [Dependency] private readonly IEntityManager _entities = default!;
 

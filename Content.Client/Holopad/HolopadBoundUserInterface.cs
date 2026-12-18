@@ -12,7 +12,7 @@ using System.Numerics;
 
 namespace Content.Client.Holopad;
 
-public  HolopadBoundUserInterface : BoundUserInterface
+public sealed class HolopadBoundUserInterface : BoundUserInterface
 {
     [Dependency] private readonly ISharedPlayerManager _playerManager = default!;
     [Dependency] private readonly IClyde _displayManager = default!;

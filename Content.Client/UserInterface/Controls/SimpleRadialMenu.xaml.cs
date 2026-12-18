@@ -310,13 +310,13 @@ public abstract record RadialMenuIconSpecifier
 }
 
 /// <summary> Marker that <see cref="SpriteView"/> should be used to display radial menu icon. </summary>
-public sealed partial record RadialMenuEntityIconSpecifier(EntityUid Entity) : RadialMenuIconSpecifier;
+public sealed record RadialMenuEntityIconSpecifier(EntityUid Entity) : RadialMenuIconSpecifier;
 
 /// <summary> Marker that <see cref="TextureRect"/> should be used to display radial menu icon. </summary>
-public sealed partial record RadialMenuTextureIconSpecifier(SpriteSpecifier Sprite) : RadialMenuIconSpecifier;
+public sealed record RadialMenuTextureIconSpecifier(SpriteSpecifier Sprite) : RadialMenuIconSpecifier;
 
 /// <summary> Marker that <see cref="EntityPrototypeView"/> should be used to display radial menu icon. </summary>
-public sealed partial record RadialMenuEntityPrototypeIconSpecifier(EntProtoId ProtoId) : RadialMenuIconSpecifier;
+public sealed record RadialMenuEntityPrototypeIconSpecifier(EntProtoId ProtoId) : RadialMenuIconSpecifier;
 
 /// <summary> Container for common options for radial menu button. </summary>
 public abstract class RadialMenuOptionBase
@@ -350,14 +350,14 @@ public abstract class RadialMenuActionOptionBase(Action onPressed) : RadialMenuO
 }
 
 /// <summary> Strong-typed model for radial menu button with action, stores provided data to be used upon button press. </summary>
-public  RadialMenuActionOption<T>(Action<T> onPressed, T data) : RadialMenuActionOptionBase(onPressed: () => onPressed(data));
+public sealed class RadialMenuActionOption<T>(Action<T> onPressed, T data) : RadialMenuActionOptionBase(onPressed: () => onPressed(data));
 
 /// <summary>
 /// Model for radial menu button that represents reference for next layer of radial buttons.
 /// </summary>
 /// <param name="nested">List of button models for next layer of menu.</param>
 /// <param name="containerRadius">Radius for radial menu buttons of next layer.</param>
-public  RadialMenuNestedLayerOption(IReadOnlyCollection<RadialMenuOptionBase> nested, float containerRadius = 100) : RadialMenuOptionBase
+public sealed class RadialMenuNestedLayerOption(IReadOnlyCollection<RadialMenuOptionBase> nested, float containerRadius = 100) : RadialMenuOptionBase
 {
     /// <summary> Radius for radial menu buttons of next layer. </summary>
     public float? ContainerRadius { get; } = containerRadius;
@@ -369,7 +369,7 @@ public  RadialMenuNestedLayerOption(IReadOnlyCollection<RadialMenuOptionBase> ne
 /// <summary>
 /// Additional settings for radial menu render.
 /// </summary>
-public  SimpleRadialMenuSettings
+public sealed class SimpleRadialMenuSettings
 {
     /// <summary>
     /// Default container draw radius. Is going to be further affected by per sector increment.

@@ -29,7 +29,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Server.SurveillanceCamera;
 
-public sealed partial class SurveillanceCameraSystem : EntitySystem
+public sealed class SurveillanceCameraSystem : EntitySystem
 {
     [Dependency] private readonly IPrototypeManager _prototypeManager = default!;
     [Dependency] private readonly ActionBlockerSystem _actionBlocker = default!;
@@ -419,18 +419,18 @@ public sealed partial class SurveillanceCameraSystem : EntitySystem
     }
 }
 
-public sealed partial class OnSurveillanceCameraViewerAddEvent : EntityEventArgs
+public sealed class OnSurveillanceCameraViewerAddEvent : EntityEventArgs
 {
 
 }
 
-public sealed partial class OnSurveillanceCameraViewerRemoveEvent : EntityEventArgs
+public sealed class OnSurveillanceCameraViewerRemoveEvent : EntityEventArgs
 {
 
 }
 
 // What happens when a camera deactivates.
-public sealed partial class SurveillanceCameraDeactivateEvent : EntityEventArgs
+public sealed class SurveillanceCameraDeactivateEvent : EntityEventArgs
 {
     public EntityUid Camera { get; }
 

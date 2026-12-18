@@ -16,7 +16,7 @@ using Robust.Shared.Utility;
 namespace Content.Client._Floof.Examine;
 
 
-public  CustomExamineSystem : SharedCustomExamineSystem
+public sealed class CustomExamineSystem : SharedCustomExamineSystem
 {
     [Dependency] private IPlayerManager _player = default!;
     [Dependency] private readonly IEntityManager _entityManager = default!;

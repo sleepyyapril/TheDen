@@ -26,7 +26,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Server.Medical.CPR;
 
-public sealed partial class CPRSystem : EntitySystem
+public sealed class CPRSystem : EntitySystem
 {
     [Dependency] private readonly PopupSystem _popupSystem = default!;
     [Dependency] private readonly DoAfterSystem _doAfterSystem = default!;

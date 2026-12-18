@@ -212,7 +212,7 @@ public abstract partial class SharedStationAiSystem
 /// Also handles AI action validation.
 /// </summary>
 [Serializable, NetSerializable]
-public sealed partial class StationAiRadialMessage : BoundUserInterfaceMessage
+public sealed class StationAiRadialMessage : BoundUserInterfaceMessage
 {
     public BaseStationAiAction Event = default!;
 }
@@ -221,7 +221,7 @@ public sealed partial class StationAiRadialMessage : BoundUserInterfaceMessage
 /// <summary>
 /// Raised on client to get the relevant data for radial actions.
 /// </summary>
-public sealed partial class StationAiRadial : BaseStationAiAction
+public sealed class StationAiRadial : BaseStationAiAction
 {
     public SpriteSpecifier? Sprite;
 

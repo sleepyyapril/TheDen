@@ -31,13 +31,13 @@ public enum RuneDrawerBuiKey
 }
 
 [Serializable, NetSerializable]
-public sealed partial class RuneDrawerMenuState(List<ProtoId<RuneSelectorPrototype>> availalbeRunes) : BoundUserInterfaceState
+public sealed class RuneDrawerMenuState(List<ProtoId<RuneSelectorPrototype>> availalbeRunes) : BoundUserInterfaceState
 {
     public List<ProtoId<RuneSelectorPrototype>> AvailalbeRunes { get; private set; } = availalbeRunes;
 }
 
 [Serializable, NetSerializable]
-public sealed partial class RuneDrawerSelectedMessage(ProtoId<RuneSelectorPrototype> selectedRune) : BoundUserInterfaceMessage
+public sealed class RuneDrawerSelectedMessage(ProtoId<RuneSelectorPrototype> selectedRune) : BoundUserInterfaceMessage
 {
     public ProtoId<RuneSelectorPrototype> SelectedRune { get; private set; } = selectedRune;
 }

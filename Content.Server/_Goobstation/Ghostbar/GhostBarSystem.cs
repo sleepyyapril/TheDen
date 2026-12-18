@@ -31,7 +31,7 @@ using Robust.Shared.Utility; // Einstein Engines - use JobComponent
 
 namespace Content.Server._Goobstation.Ghostbar;
 
-public sealed partial class GhostBarSystem : EntitySystem
+public sealed class GhostBarSystem : EntitySystem
 {
     [Dependency] private readonly SharedMapSystem _mapSystem = default!;
     [Dependency] private readonly MapLoaderSystem _mapLoader = default!;

@@ -8,7 +8,7 @@ using Robust.Shared.Serialization;
 namespace Content.Shared._Impstation.Thaven;
 
 [Serializable, NetSerializable]
-public sealed partial class ThavenMoodsEuiState : EuiStateBase
+public sealed class ThavenMoodsEuiState : EuiStateBase
 {
     public List<ThavenMood> Moods { get; }
     public bool FollowsShared { get; }
@@ -22,7 +22,7 @@ public sealed partial class ThavenMoodsEuiState : EuiStateBase
 }
 
 [Serializable, NetSerializable]
-public sealed partial class ThavenMoodsSaveMessage : EuiMessageBase
+public sealed class ThavenMoodsSaveMessage : EuiMessageBase
 {
     public List<ThavenMood> Moods { get; }
     public bool FollowShared { get; }

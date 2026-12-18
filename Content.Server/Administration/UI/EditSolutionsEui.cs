@@ -25,7 +25,7 @@ namespace Content.Server.Administration.UI
     ///     Admin Eui for displaying and editing the reagents in a solution.
     /// </summary>
     [UsedImplicitly]
-    public sealed partial class EditSolutionsEui : BaseEui
+    public sealed class EditSolutionsEui : BaseEui
     {
         [Dependency] private readonly IEntityManager _entityManager = default!;
         [Dependency] private readonly IGameTiming _gameTiming = default!;

@@ -16,7 +16,7 @@ namespace Content.Shared.Atmos.Piping.Binary.Components
     }
 
     [Serializable, NetSerializable]
-    public sealed partial class GasPressurePumpBoundUserInterfaceState : BoundUserInterfaceState
+    public sealed class GasPressurePumpBoundUserInterfaceState : BoundUserInterfaceState
     {
         public string PumpLabel { get; }
         public float OutputPressure { get; }
@@ -31,7 +31,7 @@ namespace Content.Shared.Atmos.Piping.Binary.Components
     }
 
     [Serializable, NetSerializable]
-    public sealed partial class GasPressurePumpToggleStatusMessage : BoundUserInterfaceMessage
+    public sealed class GasPressurePumpToggleStatusMessage : BoundUserInterfaceMessage
     {
         public bool Enabled { get; }
 
@@ -42,7 +42,7 @@ namespace Content.Shared.Atmos.Piping.Binary.Components
     }
 
     [Serializable, NetSerializable]
-    public sealed partial class GasPressurePumpChangeOutputPressureMessage : BoundUserInterfaceMessage
+    public sealed class GasPressurePumpChangeOutputPressureMessage : BoundUserInterfaceMessage
     {
         public float Pressure { get; }
 

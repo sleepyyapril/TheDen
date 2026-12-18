@@ -11,7 +11,7 @@ using Content.Shared.Roles;
 namespace Content.Server._DEN.Paper;
 
 
-public sealed partial class SignTagSystem : EntitySystem
+public sealed class SignTagSystem : EntitySystem
 {
     [Dependency] private readonly PaperSystem _paperSystem = default!;
 

@@ -24,7 +24,7 @@ namespace Content.Shared.Ninja.Systems;
 /// <summary>
 /// Handles dashing logic including charge consumption and checking attempt events.
 /// </summary>
-public sealed partial class DashAbilitySystem : EntitySystem
+public sealed class DashAbilitySystem : EntitySystem
 {
     [Dependency] private readonly ActionContainerSystem _actionContainer = default!;
     [Dependency] private readonly IGameTiming _timing = default!;

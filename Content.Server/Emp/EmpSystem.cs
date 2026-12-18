@@ -21,7 +21,7 @@ using Robust.Shared.Map;
 
 namespace Content.Server.Emp;
 
-public sealed partial class EmpSystem : SharedEmpSystem
+public sealed class EmpSystem : SharedEmpSystem
 {
     [Dependency] private readonly EntityLookupSystem _lookup = default!;
     [Dependency] private readonly TransformSystem _transform = default!;

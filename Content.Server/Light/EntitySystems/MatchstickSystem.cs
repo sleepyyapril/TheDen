@@ -36,7 +36,7 @@ using Robust.Shared.Player;
 
 namespace Content.Server.Light.EntitySystems
 {
-    public sealed partial class MatchstickSystem : SharedMatchstickSystem
+    public sealed class MatchstickSystem : SharedMatchstickSystem
     {
         [Dependency] private readonly AtmosphereSystem _atmosphereSystem = default!;
         [Dependency] private readonly SharedAppearanceSystem _appearance = default!;

@@ -24,7 +24,7 @@ using Content.Shared.Roles;
 
 namespace Content.Shared.Paper;
 
-public sealed partial class PaperSystem : EntitySystem
+public sealed class PaperSystem : EntitySystem
 {
     [Dependency] private readonly ISharedAdminLogManager _adminLogger = default!;
     [Dependency] private readonly SharedAppearanceSystem _appearance = default!;

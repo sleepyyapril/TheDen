@@ -11,7 +11,7 @@ using Content.Shared.Psionics.Glimmer;
 
 namespace Content.Server.StationEvents.Events;
 
-public sealed partial class GlimmerEventSystem : StationEventSystem<GlimmerEventComponent>
+public sealed class GlimmerEventSystem : StationEventSystem<GlimmerEventComponent>
 {
     [Dependency] private readonly GlimmerSystem _glimmerSystem = default!;
 
@@ -27,7 +27,7 @@ public sealed partial class GlimmerEventSystem : StationEventSystem<GlimmerEvent
     }
 }
 
-public sealed partial class GlimmerEventEndedEvent : EntityEventArgs
+public sealed class GlimmerEventEndedEvent : EntityEventArgs
 {
     public string Message = "";
     public int GlimmerBurned = 0;

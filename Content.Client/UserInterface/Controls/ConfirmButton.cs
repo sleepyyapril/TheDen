@@ -19,7 +19,7 @@ namespace Content.Client.UserInterface.Controls;
 /// <remarks>
 /// Colors for the different states need to be set in the stylesheet
 /// </remarks>
-public  ConfirmButton : Button
+public sealed class ConfirmButton : Button
 {
     [Dependency] private readonly IGameTiming _gameTiming = default!;
 

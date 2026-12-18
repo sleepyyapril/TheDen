@@ -24,7 +24,7 @@ using Robust.Shared.Physics.Events;
 namespace Content.Server.Stunnable.Systems;
 
 [UsedImplicitly]
-internal sealed partial class StunOnCollideSystem : EntitySystem
+internal sealed class StunOnCollideSystem : EntitySystem
 {
     [Dependency] private readonly StunSystem _stunSystem = default!;
     [Dependency] private readonly EntityWhitelistSystem _entityWhitelist = default!;

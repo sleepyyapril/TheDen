@@ -31,7 +31,7 @@ using Robust.Client.UserInterface;
 namespace Content.Client.Lathe.UI
 {
     [UsedImplicitly]
-    public  LatheBoundUserInterface : BoundUserInterface
+    public sealed class LatheBoundUserInterface : BoundUserInterface
     {
         [ViewVariables]
         private LatheMenu? _menu;

@@ -24,7 +24,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Client.UserInterface.Systems.Alerts.Controls
 {
-    public  AlertControl : BaseButton
+    public sealed class AlertControl : BaseButton
     {
         public AlertPrototype Alert { get; }
 

@@ -19,7 +19,7 @@ using Robust.Shared.Console;
 namespace Content.Server.GameTicking.Commands
 {
     [AnyCommand]
-    sealed partial class ObserveCommand : IConsoleCommand
+    sealed class ObserveCommand : IConsoleCommand
     {
         public string Command => "observe";
         public string Description => "";

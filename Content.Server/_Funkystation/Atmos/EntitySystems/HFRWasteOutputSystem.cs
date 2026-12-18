@@ -12,7 +12,7 @@ using Content.Server._Funkystation.Atmos.HFR.Systems;
 
 namespace Content.Server._Funkystation.Atmos.Systems;
 
-public sealed partial class HFRWasteOutputSystem : EntitySystem
+public sealed class HFRWasteOutputSystem : EntitySystem
 {
     [Dependency] private readonly SharedMapSystem _mapSystem = default!;
     [Dependency] private readonly SharedTransformSystem _transformSystem = default!;

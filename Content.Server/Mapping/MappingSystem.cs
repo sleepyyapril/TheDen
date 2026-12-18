@@ -28,7 +28,7 @@ namespace Content.Server.Mapping;
 /// <summary>
 ///     Handles autosaving maps.
 /// </summary>
-public sealed partial class MappingSystem : EntitySystem
+public sealed class MappingSystem : EntitySystem
 {
     [Dependency] private readonly IConsoleHost _conHost = default!;
     [Dependency] private readonly IGameTiming _timing = default!;

@@ -10,7 +10,7 @@ using Robust.Client.GameObjects;
 
 namespace Content.Client.Singularity.Visualizers;
 
-public  RadiationCollectorSystem : VisualizerSystem<RadiationCollectorComponent>
+public sealed class RadiationCollectorSystem : VisualizerSystem<RadiationCollectorComponent>
 {
     public override void Initialize()
     {

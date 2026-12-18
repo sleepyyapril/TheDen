@@ -5,4 +5,4 @@
 
 namespace Content.Shared.Overlays.Switchable;
 
-public sealed partial class NightVisionSystem : SwitchableOverlaySystem<NightVisionComponent, ToggleNightVisionEvent>;
+public sealed class NightVisionSystem : SwitchableOverlaySystem<NightVisionComponent, ToggleNightVisionEvent>;

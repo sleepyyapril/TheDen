@@ -11,7 +11,7 @@ using Robust.Shared.Random;
 
 namespace Content.Server.Coordinates;
 
-public sealed partial class SpawnRandomOffsetSystem : EntitySystem
+public sealed class SpawnRandomOffsetSystem : EntitySystem
 {
     [Dependency] private readonly RandomHelperSystem _randomHelper = default!;
 

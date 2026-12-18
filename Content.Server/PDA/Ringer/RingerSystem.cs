@@ -45,7 +45,7 @@ using Robust.Server.Audio;
 
 namespace Content.Server.PDA.Ringer
 {
-    public sealed partial class RingerSystem : SharedRingerSystem
+    public sealed class RingerSystem : SharedRingerSystem
     {
         [Dependency] private readonly PdaSystem _pda = default!;
         [Dependency] private readonly IGameTiming _gameTiming = default!;

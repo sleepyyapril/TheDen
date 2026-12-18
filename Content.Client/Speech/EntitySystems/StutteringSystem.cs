@@ -8,7 +8,7 @@ using Content.Shared.Speech.EntitySystems;
 
 namespace Content.Client.Speech.EntitySystems
 {
-    public  StutteringSystem : SharedStutteringSystem
+    public sealed class StutteringSystem : SharedStutteringSystem
     {
 
     }

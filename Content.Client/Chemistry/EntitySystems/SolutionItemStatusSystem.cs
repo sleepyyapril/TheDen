@@ -14,7 +14,7 @@ namespace Content.Client.Chemistry.EntitySystems;
 /// Wires up item status logic for <see cref="SolutionItemStatusComponent"/>.
 /// </summary>
 /// <seealso cref="SolutionStatusControl"/>
-public  SolutionItemStatusSystem : EntitySystem
+public sealed class SolutionItemStatusSystem : EntitySystem
 {
     [Dependency] private readonly SharedSolutionContainerSystem _solutionContainerSystem = default!;
 

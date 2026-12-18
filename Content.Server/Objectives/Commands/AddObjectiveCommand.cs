@@ -24,7 +24,7 @@ using Robust.Shared.Prototypes;
 namespace Content.Server.Objectives.Commands;
 
 [AdminCommand(AdminFlags.Admin)]
-public sealed partial class AddObjectiveCommand : LocalizedEntityCommands
+public sealed class AddObjectiveCommand : LocalizedEntityCommands
 {
     [Dependency] private readonly IPlayerManager _players = default!;
     [Dependency] private readonly IPrototypeManager _prototypes = default!;

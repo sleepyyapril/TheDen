@@ -17,7 +17,7 @@ using Robust.Shared.Utility;
 namespace Content.Server.Psionics.NPC;
 
 // TODO this is nyanotrasen shitcode. It works, but it needs to be refactored to be more generic.
-public sealed partial class PsionicNpcCombatSystem : EntitySystem
+public sealed class PsionicNpcCombatSystem : EntitySystem
 {
     [Dependency] private readonly IGameTiming _timing = default!;
     [Dependency] private readonly IPrototypeManager _protoMan = default!;

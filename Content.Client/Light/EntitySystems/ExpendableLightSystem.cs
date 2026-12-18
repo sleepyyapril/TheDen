@@ -19,7 +19,7 @@ using Robust.Shared.Audio.Systems;
 
 namespace Content.Client.Light.EntitySystems;
 
-public  ExpendableLightSystem : VisualizerSystem<ExpendableLightComponent>
+public sealed class ExpendableLightSystem : VisualizerSystem<ExpendableLightComponent>
 {
     [Dependency] private readonly PointLightSystem _pointLightSystem = default!;
     [Dependency] private readonly SharedAudioSystem _audioSystem = default!;

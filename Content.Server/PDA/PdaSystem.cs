@@ -59,7 +59,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Server.PDA
 {
-    public sealed partial class PdaSystem : SharedPdaSystem
+    public sealed class PdaSystem : SharedPdaSystem
     {
         [Dependency] private readonly CartridgeLoaderSystem _cartridgeLoader = default!;
         [Dependency] private readonly InstrumentSystem _instrument = default!;

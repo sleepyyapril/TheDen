@@ -13,7 +13,7 @@ using Robust.Shared.Serialization;
 namespace Content.Shared.CartridgeLoader.Cartridges;
 
 [Serializable, NetSerializable]
-public sealed partial class LogProbeUiState : BoundUserInterfaceState
+public sealed class LogProbeUiState : BoundUserInterfaceState
 {
     /// <summary>
     /// The name of the scanned entity.
@@ -39,7 +39,7 @@ public sealed partial class LogProbeUiState : BoundUserInterfaceState
 }
 
 [Serializable, NetSerializable, DataRecord]
-public sealed partial class PulledAccessLog
+public sealed class PulledAccessLog
 {
     public readonly TimeSpan Time;
     public readonly string Accessor;

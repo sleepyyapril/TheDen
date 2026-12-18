@@ -26,7 +26,7 @@ using Content.Shared.Toilet.Systems;
 
 namespace Content.Server.Toilet;
 
-public sealed partial class ToiletSystem : SharedToiletSystem
+public sealed class ToiletSystem : SharedToiletSystem
 {
 
 }

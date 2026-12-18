@@ -7,7 +7,7 @@ using Content.Shared.Sound;
 
 namespace Content.Client.Sound;
 
-public  EmitSoundSystem : SharedEmitSoundSystem
+public sealed class EmitSoundSystem : SharedEmitSoundSystem
 {
 
 }

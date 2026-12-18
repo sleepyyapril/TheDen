@@ -10,7 +10,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Server.Radiation.EntitySystems;
 
-public sealed partial class RadiationProtectionSystem : EntitySystem
+public sealed class RadiationProtectionSystem : EntitySystem
 {
     [Dependency] private readonly IPrototypeManager _prototypeManager = default!;
 

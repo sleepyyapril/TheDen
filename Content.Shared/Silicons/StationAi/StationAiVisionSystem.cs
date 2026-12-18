@@ -11,7 +11,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Shared.Silicons.StationAi;
 
-public sealed partial class StationAiVisionSystem : EntitySystem
+public sealed class StationAiVisionSystem : EntitySystem
 {
     /*
      * This class handles 2 things:

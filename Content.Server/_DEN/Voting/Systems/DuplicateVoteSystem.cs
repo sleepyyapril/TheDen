@@ -16,7 +16,7 @@ namespace Content.Server._DEN.Voting.Systems;
 /// <summary>
 /// This handles preventing duplicate votes
 /// </summary>
-public sealed partial class DuplicateVoteSystem : EntitySystem
+public sealed class DuplicateVoteSystem : EntitySystem
 {
     [Dependency] private readonly GameTicker _gameTicker = default!;
     [Dependency] private readonly IConfigurationManager _cfg = default!;

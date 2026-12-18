@@ -14,7 +14,7 @@ using Robust.Shared.Physics.Systems;
 
 namespace Content.Server.Salvage;
 
-public sealed partial class RestrictedRangeSystem : SharedRestrictedRangeSystem
+public sealed class RestrictedRangeSystem : SharedRestrictedRangeSystem
 {
     [Dependency] private readonly FixtureSystem _fixtures = default!;
     [Dependency] private readonly SharedPhysicsSystem _physics = default!;

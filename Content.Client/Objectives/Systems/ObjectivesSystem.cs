@@ -8,6 +8,6 @@ using Content.Shared.Objectives.Systems;
 
 namespace Content.Client.Objectives.Systems;
 
-public  ObjectivesSystem : SharedObjectivesSystem
+public sealed class ObjectivesSystem : SharedObjectivesSystem
 {
 }

@@ -9,4 +9,4 @@ using Content.Shared.Ninja.Systems;
 
 namespace Content.Client.Ninja.Systems;
 
-public  NinjaGlovesSystem : SharedNinjaGlovesSystem;
+public sealed class NinjaGlovesSystem : SharedNinjaGlovesSystem;

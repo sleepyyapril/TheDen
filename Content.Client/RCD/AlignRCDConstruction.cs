@@ -19,7 +19,7 @@ using Robust.Shared.Map.Components;
 
 namespace Content.Client.RCD;
 
-public  AlignRCDConstruction : PlacementMode
+public sealed class AlignRCDConstruction : PlacementMode
 {
     [Dependency] private readonly IEntityManager _entityManager = default!;
     [Dependency] private readonly IMapManager _mapManager = default!;

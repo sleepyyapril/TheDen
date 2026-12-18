@@ -27,7 +27,7 @@ using Robust.Shared.Random;
 namespace Content.Server.Body.Commands
 {
     [AdminCommand(AdminFlags.Fun)]
-    public sealed partial class RemoveHandCommand : IConsoleCommand
+    public sealed class RemoveHandCommand : IConsoleCommand
     {
         [Dependency] private readonly IEntityManager _entManager = default!;
         [Dependency] private readonly IRobustRandom _random = default!;

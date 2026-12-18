@@ -13,7 +13,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Shared.Projectiles;
 
-public sealed partial class EmbedPassiveDamageSystem : EntitySystem
+public sealed class EmbedPassiveDamageSystem : EntitySystem
 {
     [Dependency] private readonly DamageableSystem _damageable = default!;
     [Dependency] private readonly IGameTiming _timing = default!;

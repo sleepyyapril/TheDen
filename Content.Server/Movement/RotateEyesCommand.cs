@@ -11,7 +11,7 @@ using Robust.Shared.Console;
 namespace Content.Server.Movement;
 
 [AdminCommand(AdminFlags.Fun)]
-public sealed partial class RotateEyesCommand : IConsoleCommand
+public sealed class RotateEyesCommand : IConsoleCommand
 {
     public string Command => "rotateeyes";
     public string Description => Loc.GetString("rotateeyes-command-description");

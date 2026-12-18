@@ -44,7 +44,7 @@ using System.Numerics;
 namespace Content.Server.Chemistry.EntitySystems
 {
     [UsedImplicitly]
-    internal sealed partial class VaporSystem : EntitySystem
+    internal sealed class VaporSystem : EntitySystem
     {
         [Dependency] private readonly IPrototypeManager _protoManager = default!;
         [Dependency] private readonly SharedMapSystem _map = default!;

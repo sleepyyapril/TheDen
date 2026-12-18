@@ -17,7 +17,7 @@ namespace Content.Shared.Eui
     /// <summary>
     ///     Sent server -> client to signal that the client should open an EUI.
     /// </summary>
-    public sealed partial class MsgEuiCtl : NetMessage
+    public sealed class MsgEuiCtl : NetMessage
     {
         public override MsgGroups MsgGroup => MsgGroups.Command;
         public override NetDeliveryMethod DeliveryMethod => NetDeliveryMethod.ReliableOrdered;

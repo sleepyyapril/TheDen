@@ -12,7 +12,7 @@ using Robust.Shared.Random;
 
 namespace Content.Server.Atmos.EntitySystems;
 
-public sealed partial class AtmosPlaqueSystem : EntitySystem
+public sealed class AtmosPlaqueSystem : EntitySystem
 {
     [Dependency] private readonly IRobustRandom _random = default!;
     [Dependency] private readonly SharedAppearanceSystem _appearance = default!;

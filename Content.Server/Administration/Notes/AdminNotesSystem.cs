@@ -26,7 +26,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Server.Administration.Notes;
 
-public sealed partial class AdminNotesSystem : EntitySystem
+public sealed class AdminNotesSystem : EntitySystem
 {
     [Dependency] private readonly IConsoleHost _console = default!;
     [Dependency] private readonly IAdminNotesManager _notes = default!;

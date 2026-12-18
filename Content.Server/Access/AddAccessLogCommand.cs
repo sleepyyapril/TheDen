@@ -13,7 +13,7 @@ using Robust.Shared.Toolshed.Syntax;
 namespace Content.Server.Access;
 
 [ToolshedCommand, AdminCommand(AdminFlags.Mapping)]
-public sealed partial class AddAccessLogCommand : ToolshedCommand
+public sealed class AddAccessLogCommand : ToolshedCommand
 {
     [CommandImplementation]
     public void AddAccessLog(IInvocationContext ctx, EntityUid input, float seconds, string accessor)

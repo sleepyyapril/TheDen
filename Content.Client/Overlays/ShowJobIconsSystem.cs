@@ -15,7 +15,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Client.Overlays;
 
-public  ShowJobIconsSystem : EquipmentHudSystem<ShowJobIconsComponent>
+public sealed class ShowJobIconsSystem : EquipmentHudSystem<ShowJobIconsComponent>
 {
     [Dependency] private readonly IPrototypeManager _prototype = default!;
     [Dependency] private readonly AccessReaderSystem _accessReader = default!;

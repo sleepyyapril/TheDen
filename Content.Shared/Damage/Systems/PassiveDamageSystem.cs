@@ -12,7 +12,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Shared.Damage;
 
-public sealed partial class PassiveDamageSystem : EntitySystem
+public sealed class PassiveDamageSystem : EntitySystem
 {
     [Dependency] private readonly DamageableSystem _damageable = default!;
     [Dependency] private readonly IGameTiming _timing = default!;

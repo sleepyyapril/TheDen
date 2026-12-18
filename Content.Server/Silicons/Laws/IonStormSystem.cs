@@ -18,7 +18,7 @@ using System.Linq;
 
 namespace Content.Server.Silicons.Laws;
 
-public sealed partial class IonStormSystem : EntitySystem
+public sealed class IonStormSystem : EntitySystem
 {
     [Dependency] private readonly IPrototypeManager _proto = default!;
     [Dependency] private readonly ISharedAdminLogManager _adminLogger = default!;

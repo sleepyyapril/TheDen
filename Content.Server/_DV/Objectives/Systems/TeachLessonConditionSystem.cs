@@ -16,7 +16,7 @@ namespace Content.Server._DV.Objectives.Systems;
 /// <summary>
 /// Handles teach a lesson condition logic, does not assign target.
 /// </summary>
-public sealed partial class TeachLessonConditionSystem : EntitySystem
+public sealed class TeachLessonConditionSystem : EntitySystem
 {
     [Dependency] private readonly CodeConditionSystem _codeCondition = default!;
     [Dependency] private readonly SharedTransformSystem _transform = default!;

@@ -14,7 +14,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Client._Goobstation.Clothing;
 
-public  ToggleableClothingBoundUserInterface : BoundUserInterface
+public sealed class ToggleableClothingBoundUserInterface : BoundUserInterface
 {
     [Dependency] private readonly IPrototypeManager _protoMan = default!;
 

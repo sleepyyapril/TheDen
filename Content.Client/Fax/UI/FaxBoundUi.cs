@@ -18,7 +18,7 @@ using Robust.Client.UserInterface;
 namespace Content.Client.Fax.UI;
 
 [UsedImplicitly]
-public  FaxBoundUi : BoundUserInterface
+public sealed class FaxBoundUi : BoundUserInterface
 {
     [Dependency] private readonly IFileDialogManager _fileDialogManager = default!;
 

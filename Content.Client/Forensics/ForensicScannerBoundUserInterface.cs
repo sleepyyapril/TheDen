@@ -14,7 +14,7 @@ using Robust.Client.UserInterface;
 
 namespace Content.Client.Forensics
 {
-    public  ForensicScannerBoundUserInterface : BoundUserInterface
+    public sealed class ForensicScannerBoundUserInterface : BoundUserInterface
     {
         [Dependency] private readonly IGameTiming _gameTiming = default!;
 

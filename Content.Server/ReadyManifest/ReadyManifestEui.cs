@@ -8,7 +8,7 @@ using Content.Shared.ReadyManifest;
 
 namespace Content.Server.ReadyManifest;
 
-public sealed partial class ReadyManifestEui : BaseEui
+public sealed class ReadyManifestEui : BaseEui
 {
     private readonly ReadyManifestSystem _readyManifest;
 

@@ -9,7 +9,7 @@ using Robust.Shared.Serialization;
 namespace Content.Shared._Goobstation.MartialArts.Events;
 
 [Serializable,NetSerializable]
-public sealed partial class ComboBeingPerformedEvent(ProtoId<ComboPrototype> protoId) : EntityEventArgs
+public sealed class ComboBeingPerformedEvent(ProtoId<ComboPrototype> protoId) : EntityEventArgs
 {
     public ProtoId<ComboPrototype> ProtoId = protoId;
 }

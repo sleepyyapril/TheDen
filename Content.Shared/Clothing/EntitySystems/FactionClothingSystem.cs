@@ -13,7 +13,7 @@ namespace Content.Shared.Clothing.EntitySystems;
 /// <summary>
 /// Handles <see cref="FactionClothingComponent"/> faction adding and removal.
 /// </summary>
-public sealed partial class FactionClothingSystem : EntitySystem
+public sealed class FactionClothingSystem : EntitySystem
 {
     [Dependency] private readonly NpcFactionSystem _faction = default!;
 

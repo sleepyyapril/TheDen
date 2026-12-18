@@ -30,7 +30,7 @@ namespace Content.Shared._Funkystation.Atmos.Components
     /// Represents a <see cref="BluespaceVendorComponent"/> state that can be sent to the client
     /// </summary>
     [Serializable, NetSerializable]
-    public sealed partial class BluespaceVendorBoundUserInterfaceState : BoundUserInterfaceState
+    public sealed class BluespaceVendorBoundUserInterfaceState : BoundUserInterfaceState
     {
         public string BluespaceVendorLabel { get; }
         public string? TankLabel { get; }
@@ -53,28 +53,28 @@ namespace Content.Shared._Funkystation.Atmos.Components
     }
 
     [Serializable, NetSerializable]
-    public sealed partial class BluespaceVendorHoldingTankEjectMessage : BoundUserInterfaceMessage
+    public sealed class BluespaceVendorHoldingTankEjectMessage : BoundUserInterfaceMessage
     {
         public BluespaceVendorHoldingTankEjectMessage()
         {}
     }
 
     [Serializable, NetSerializable]
-    public sealed partial class BluespaceSenderConnectedMessage : BoundUserInterfaceMessage
+    public sealed class BluespaceSenderConnectedMessage : BoundUserInterfaceMessage
     {
         public BluespaceSenderConnectedMessage()
         {}
     }
 
     [Serializable, NetSerializable]
-    public sealed partial class BluespaceVendorHoldingTankEmptyMessage : BoundUserInterfaceMessage
+    public sealed class BluespaceVendorHoldingTankEmptyMessage : BoundUserInterfaceMessage
     {
         public BluespaceVendorHoldingTankEmptyMessage()
         {}
     }
 
     [Serializable, NetSerializable]
-    public sealed partial class BluespaceVendorFillTankMessage : BoundUserInterfaceMessage
+    public sealed class BluespaceVendorFillTankMessage : BoundUserInterfaceMessage
     {
         public int Index { get; }
         public BluespaceVendorFillTankMessage(int index)
@@ -84,7 +84,7 @@ namespace Content.Shared._Funkystation.Atmos.Components
     }
 
     [Serializable, NetSerializable]
-    public sealed partial class BluespaceVendorChangeRetrieveMessage : BoundUserInterfaceMessage
+    public sealed class BluespaceVendorChangeRetrieveMessage : BoundUserInterfaceMessage
     {
         public int Index { get; }
         public BluespaceVendorChangeRetrieveMessage(int index)
@@ -94,7 +94,7 @@ namespace Content.Shared._Funkystation.Atmos.Components
     }
 
     [Serializable, NetSerializable]
-    public sealed partial class BluespaceVendorChangeReleasePressureMessage : BoundUserInterfaceMessage
+    public sealed class BluespaceVendorChangeReleasePressureMessage : BoundUserInterfaceMessage
     {
         public float Pressure { get; }
         public BluespaceVendorChangeReleasePressureMessage(float pressure)

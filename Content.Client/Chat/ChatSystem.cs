@@ -9,4 +9,4 @@ using Content.Shared.Chat;
 
 namespace Content.Client.Chat;
 
-public  ChatSystem : SharedChatSystem {}
+public sealed class ChatSystem : SharedChatSystem {}

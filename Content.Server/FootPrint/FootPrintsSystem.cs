@@ -21,7 +21,7 @@ using Robust.Shared.Random;
 namespace Content.Server.FootPrint;
 
 
-public sealed partial class FootPrintsSystem : EntitySystem
+public sealed class FootPrintsSystem : EntitySystem
 {
     [Dependency] private readonly IRobustRandom _random = default!;
     [Dependency] private readonly IPrototypeManager _protoMan = default!;

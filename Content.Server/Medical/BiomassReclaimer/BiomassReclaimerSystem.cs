@@ -56,7 +56,7 @@ using Robust.Shared.Random;
 
 namespace Content.Server.Medical.BiomassReclaimer
 {
-    public sealed partial class BiomassReclaimerSystem : EntitySystem
+    public sealed class BiomassReclaimerSystem : EntitySystem
     {
         [Dependency] private readonly IConfigurationManager _configManager = default!;
         [Dependency] private readonly MobStateSystem _mobState = default!;

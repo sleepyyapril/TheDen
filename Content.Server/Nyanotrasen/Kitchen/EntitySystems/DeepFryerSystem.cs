@@ -722,7 +722,7 @@ public sealed partial class DeepFryerSystem : SharedDeepfryerSystem
     }
 }
 
-public sealed partial class DeepFryAttemptEvent : CancellableEntityEventArgs
+public sealed class DeepFryAttemptEvent : CancellableEntityEventArgs
 {
     public EntityUid DeepFryer { get; }
 
@@ -732,7 +732,7 @@ public sealed partial class DeepFryAttemptEvent : CancellableEntityEventArgs
     }
 }
 
-public sealed partial class BeingDeepFriedEvent : EntityEventArgs
+public sealed class BeingDeepFriedEvent : EntityEventArgs
 {
     public EntityUid DeepFryer { get; }
     public EntityUid Item { get; }

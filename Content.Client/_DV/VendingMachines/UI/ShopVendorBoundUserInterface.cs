@@ -9,7 +9,7 @@ using Robust.Client.UserInterface;
 
 namespace Content.Client._DV.VendingMachines.UI;
 
-public  ShopVendorBoundUserInterface : BoundUserInterface
+public sealed class ShopVendorBoundUserInterface : BoundUserInterface
 {
     [ViewVariables]
     private ShopVendorWindow? _window;

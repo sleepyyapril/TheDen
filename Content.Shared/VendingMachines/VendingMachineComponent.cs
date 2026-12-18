@@ -203,7 +203,7 @@ namespace Content.Shared.VendingMachines
     }
 
     [Serializable, NetSerializable]
-    public sealed partial class VendingMachineInventoryEntry
+    public sealed class VendingMachineInventoryEntry
     {
         [ViewVariables(VVAccess.ReadWrite)]
         public InventoryType Type;

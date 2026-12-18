@@ -24,7 +24,7 @@ namespace Content.Server.DiscordAuth;
 /// <summary>
 ///     Manage Discord linking with SS14 account through external API
 /// </summary>
-public sealed partial class DiscordAuthManager
+public sealed class DiscordAuthManager
 {
     [Dependency] private readonly IServerNetManager _net = default!;
     [Dependency] private readonly IPlayerManager _player = default!;
@@ -129,6 +129,6 @@ public sealed partial class DiscordAuthManager
     }
 
 
-    [UsedImplicitly] private sealed partial record DiscordGenerateLinkResponse(string Url);
-    [UsedImplicitly] private sealed partial record DiscordAuthInfoResponse(bool IsLinked);
+    [UsedImplicitly] private sealed record DiscordGenerateLinkResponse(string Url);
+    [UsedImplicitly] private sealed record DiscordAuthInfoResponse(bool IsLinked);
 }

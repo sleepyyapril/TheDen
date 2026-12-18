@@ -7,7 +7,7 @@ using Robust.Shared.Network;
 
 namespace Content.Client._DEN.Redial;
 
-public  RedialManager
+public sealed class RedialManager
 {
     [Dependency] private readonly INetManager _netManager = null!;
 

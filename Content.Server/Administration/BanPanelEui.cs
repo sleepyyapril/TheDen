@@ -21,7 +21,7 @@ using Robust.Shared.Network;
 
 namespace Content.Server.Administration;
 
-public sealed partial class BanPanelEui : BaseEui
+public sealed class BanPanelEui : BaseEui
 {
     [Dependency] private readonly IBanManager _banManager = default!;
     [Dependency] private readonly IEntityManager _entities = default!;

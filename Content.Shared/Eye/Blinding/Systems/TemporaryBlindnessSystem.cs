@@ -10,7 +10,7 @@ using Content.Shared.StatusEffect;
 
 namespace Content.Shared.Eye.Blinding.Systems;
 
-public sealed partial class TemporaryBlindnessSystem : EntitySystem
+public sealed class TemporaryBlindnessSystem : EntitySystem
 {
     [ValidatePrototypeId<StatusEffectPrototype>]
     public const string BlindingStatusEffect = "TemporaryBlindness";

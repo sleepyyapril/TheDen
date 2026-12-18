@@ -23,7 +23,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Server.SurveillanceCamera;
 
-public sealed partial class SurveillanceCameraRouterSystem : EntitySystem
+public sealed class SurveillanceCameraRouterSystem : EntitySystem
 {
     [Dependency] private readonly DeviceNetworkSystem _deviceNetworkSystem = default!;
     [Dependency] private readonly ActionBlockerSystem _actionBlocker = default!;

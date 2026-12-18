@@ -33,7 +33,7 @@ using Robust.Shared.Configuration;
 
 namespace Content.Server.Objectives;
 
-public sealed partial class ObjectivesSystem : SharedObjectivesSystem
+public sealed class ObjectivesSystem : SharedObjectivesSystem
 {
     [Dependency] private readonly GameTicker _gameTicker = default!;
     [Dependency] private readonly IPrototypeManager _prototypeManager = default!;

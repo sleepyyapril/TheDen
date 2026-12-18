@@ -29,7 +29,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Server.Sticky.Systems;
 
-public sealed partial class StickySystem : EntitySystem
+public sealed class StickySystem : EntitySystem
 {
     [Dependency] private readonly SharedDoAfterSystem _doAfterSystem = default!;
     [Dependency] private readonly PopupSystem _popupSystem = default!;

@@ -8,7 +8,7 @@ using Robust.Shared.Map.Components;
 
 namespace Content.Client.SubFloor;
 
-public  TrayScanRevealSystem : EntitySystem
+public sealed class TrayScanRevealSystem : EntitySystem
 {
     [Dependency] private readonly SharedTransformSystem _transform = default!;
     [Dependency] private readonly SharedMapSystem _map = default!;

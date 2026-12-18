@@ -26,7 +26,7 @@ public enum WarConditionStatus : byte
 }
 
 [Serializable, NetSerializable]
-public sealed partial class WarDeclaratorBoundUserInterfaceState : BoundUserInterfaceState
+public sealed class WarDeclaratorBoundUserInterfaceState : BoundUserInterfaceState
 {
     public WarConditionStatus? Status;
     public TimeSpan ShuttleDisabledTime;
@@ -42,7 +42,7 @@ public sealed partial class WarDeclaratorBoundUserInterfaceState : BoundUserInte
 }
 
 [Serializable, NetSerializable]
-public sealed partial class WarDeclaratorActivateMessage : BoundUserInterfaceMessage
+public sealed class WarDeclaratorActivateMessage : BoundUserInterfaceMessage
 {
     public string Message { get; }
 

@@ -24,7 +24,7 @@ using Content.Server.Bible.Components; // #IMP
 
 namespace Content.Server.Pinpointer;
 
-public sealed partial class PinpointerSystem : SharedPinpointerSystem
+public sealed class PinpointerSystem : SharedPinpointerSystem
 {
     [Dependency] private readonly SharedTransformSystem _transform = default!;
     [Dependency] private readonly SharedAppearanceSystem _appearance = default!;

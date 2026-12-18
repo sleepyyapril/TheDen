@@ -9,7 +9,7 @@ using Robust.Shared.Prototypes;
 namespace Content.Server._DEN.Markings;
 
 [Serializable]
-public sealed partial class AnimatedToggleEvent : EntityEventArgs
+public sealed class AnimatedToggleEvent : EntityEventArgs
 {
     public EntityUid? ActionEntity;
     public ProtoId<MarkingPrototype> OldMarkingId;

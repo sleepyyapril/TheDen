@@ -19,7 +19,7 @@ using Robust.Client.GameObjects;
 
 namespace Content.Client.Doors;
 
-public  AirlockSystem : SharedAirlockSystem
+public sealed class AirlockSystem : SharedAirlockSystem
 {
     [Dependency] private readonly AppearanceSystem _appearanceSystem = default!;
 

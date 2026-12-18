@@ -21,7 +21,7 @@ using Robust.Shared.Console;
 namespace Content.Server.Verbs.Commands
 {
     [AdminCommand(AdminFlags.Admin)]
-    public sealed partial class InvokeVerbCommand : IConsoleCommand
+    public sealed class InvokeVerbCommand : IConsoleCommand
     {
         [Dependency] private readonly IEntityManager _entManager = default!;
 

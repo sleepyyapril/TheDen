@@ -25,7 +25,7 @@ using Robust.Shared.Player;
 
 namespace Content.Server.Communications;
 
-public sealed partial class CommsHackerSystem : SharedCommsHackerSystem
+public sealed class CommsHackerSystem : SharedCommsHackerSystem
 {
     [Dependency] private readonly ChatSystem _chat = default!;
     [Dependency] private readonly GameTicker _gameTicker = default!;

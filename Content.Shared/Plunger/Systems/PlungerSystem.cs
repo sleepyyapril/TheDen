@@ -23,7 +23,7 @@ namespace Content.Shared.Plunger.Systems;
 /// <summary>
 /// Plungers can be used to unblock entities with PlungerUseComponent.
 /// </summary>
-public sealed partial class PlungerSystem : EntitySystem
+public sealed class PlungerSystem : EntitySystem
 {
     [Dependency] private readonly IPrototypeManager _proto = default!;
     [Dependency] private readonly IRobustRandom _random = default!;

@@ -19,7 +19,7 @@ using Robust.Shared.Player;
 
 namespace Content.Client.Audio;
 
-public  ClientGlobalSoundSystem : SharedGlobalSoundSystem
+public sealed class ClientGlobalSoundSystem : SharedGlobalSoundSystem
 {
     [Dependency] private readonly IConfigurationManager _cfg = default!;
     [Dependency] private readonly SharedAudioSystem _audio = default!;

@@ -20,7 +20,7 @@ namespace Content.Shared.Traits.Assorted.Systems;
 /// <summary>
 /// This handles permanent blindness, both the examine and the actual effect.
 /// </summary>
-public sealed partial class PermanentBlindnessSystem : EntitySystem
+public sealed class PermanentBlindnessSystem : EntitySystem
 {
     [Dependency] private readonly INetManager _net = default!;
     [Dependency] private readonly IEntityManager _entityManager = default!;

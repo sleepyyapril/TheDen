@@ -50,7 +50,7 @@ using System.Diagnostics.CodeAnalysis;
 
 namespace Content.Server.Mind;
 
-public sealed partial class MindSystem : SharedMindSystem
+public sealed class MindSystem : SharedMindSystem
 {
     [Dependency] private readonly GameTicker _gameTicker = default!;
     [Dependency] private readonly IAdminLogManager _adminLogger = default!;

@@ -13,7 +13,7 @@ using Robust.Shared.Console;
 namespace Content.Server.Administration.Commands;
 
 [AdminCommand(AdminFlags.Admin)]
-public sealed partial class FaxUiCommand : IConsoleCommand
+public sealed class FaxUiCommand : IConsoleCommand
 {
     public string Command => "faxui";
 

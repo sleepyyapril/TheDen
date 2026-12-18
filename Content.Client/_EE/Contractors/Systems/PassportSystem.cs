@@ -13,7 +13,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Client._EE.Contractors.Systems;
 
-public  PassportSystem : EntitySystem
+public sealed class PassportSystem : EntitySystem
 {
     [Dependency] private readonly IEntityManager _entityManager = default!;
     [Dependency] private readonly IClientGameTiming _timing = default!;

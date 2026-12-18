@@ -25,7 +25,7 @@ using Content.Server.Psionics.Glimmer;
 using Content.Shared.Psionics.Glimmer;
 namespace Content.Server.StationEvents;
 
-public sealed partial class EventManagerSystem : EntitySystem
+public sealed class EventManagerSystem : EntitySystem
 {
     [Dependency] private readonly IConfigurationManager _configurationManager = default!;
     [Dependency] private readonly IPlayerManager _playerManager = default!;

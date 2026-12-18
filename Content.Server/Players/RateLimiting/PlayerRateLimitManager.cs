@@ -17,7 +17,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Server.Players.RateLimiting;
 
-public sealed partial class PlayerRateLimitManager : SharedPlayerRateLimitManager
+public sealed class PlayerRateLimitManager : SharedPlayerRateLimitManager
 {
     [Dependency] private readonly IAdminLogManager _adminLog = default!;
     [Dependency] private readonly IGameTiming _gameTiming = default!;
@@ -122,7 +122,7 @@ public sealed partial class PlayerRateLimitManager : SharedPlayerRateLimitManage
             _rateLimitData.Remove(e.Session);
     }
 
-    private sealed partial class RegistrationData
+    private sealed class RegistrationData
     {
         public required RateLimitRegistration Registration { get; init; }
         public TimeSpan LimitPeriod { get; set; }

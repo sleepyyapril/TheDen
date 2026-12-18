@@ -83,7 +83,7 @@ public enum ThavenMoodsUiKey : byte
 /// BUI state to tell the client what the shared moods are.
 /// </summary>
 [Serializable, NetSerializable]
-public sealed partial class ThavenMoodsBuiState(List<ThavenMood> sharedMoods) : BoundUserInterfaceState
+public sealed class ThavenMoodsBuiState(List<ThavenMood> sharedMoods) : BoundUserInterfaceState
 {
     public readonly List<ThavenMood> SharedMoods = sharedMoods;
 }

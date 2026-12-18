@@ -8,7 +8,7 @@ using Robust.Shared.Serialization;
 namespace Content.Shared.Stacks
 {
     [Serializable, NetSerializable]
-    public sealed partial class StackCustomSplitAmountMessage : BoundUserInterfaceMessage
+    public sealed class StackCustomSplitAmountMessage : BoundUserInterfaceMessage
     {
         public int Amount;
 

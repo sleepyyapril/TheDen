@@ -15,7 +15,7 @@ using Robust.Shared.Animations;
 
 namespace Content.Client.Light.EntitySystems;
 
-public  LightBehaviorSystem : EntitySystem
+public sealed class LightBehaviorSystem : EntitySystem
 {
     [Dependency] private readonly IRobustRandom _random = default!;
     [Dependency] private readonly AnimationPlayerSystem _player = default!;

@@ -21,7 +21,7 @@ using Content.Shared.Movement.Systems;
 
 namespace Content.Client.Eye.Blinding
 {
-    public  BlindOverlay : Overlay
+    public sealed class BlindOverlay : Overlay
     {
         [Dependency] private readonly IPrototypeManager _prototypeManager = default!;
         [Dependency] private readonly IPlayerManager _playerManager = default!;

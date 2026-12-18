@@ -14,7 +14,7 @@ using Content.Shared.DeviceLinking.Events;
 
 namespace Content.Server.Atmos.Piping.Binary.EntitySystems;
 
-public sealed partial class SignalControlledValveSystem : EntitySystem
+public sealed class SignalControlledValveSystem : EntitySystem
 {
     [Dependency] private readonly DeviceLinkSystem _signal = default!;
     [Dependency] private readonly GasValveSystem _valve = default!;

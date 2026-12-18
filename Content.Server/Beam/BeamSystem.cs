@@ -25,7 +25,7 @@ using Robust.Shared.Physics.Systems;
 
 namespace Content.Server.Beam;
 
-public sealed partial class BeamSystem : SharedBeamSystem
+public sealed class BeamSystem : SharedBeamSystem
 {
     [Dependency] private readonly FixtureSystem _fixture = default!;
     [Dependency] private readonly TransformSystem _transform = default!;

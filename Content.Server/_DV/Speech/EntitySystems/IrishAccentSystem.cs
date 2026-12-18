@@ -11,7 +11,7 @@ using System.Text.RegularExpressions;
 
 namespace Content.Server._DV.Speech.EntitySystems;
 
-public sealed partial class IrishAccentSystem : EntitySystem
+public sealed class IrishAccentSystem : EntitySystem
 {
     [Dependency] private readonly ReplacementAccentSystem _replacement = default!;
 

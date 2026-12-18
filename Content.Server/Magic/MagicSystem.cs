@@ -36,7 +36,7 @@ using Content.Shared.Magic.Events;
 
 namespace Content.Server.Magic;
 
-public sealed partial class MagicSystem : SharedMagicSystem
+public sealed class MagicSystem : SharedMagicSystem
 {
     [Dependency] private readonly ChatSystem _chat = default!;
 

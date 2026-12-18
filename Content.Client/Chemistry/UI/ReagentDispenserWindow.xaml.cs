@@ -151,7 +151,7 @@ namespace Content.Client.Chemistry.UI
         }
     }
 
-    public  DispenseReagentButton : Button
+    public sealed class DispenseReagentButton : Button
     {
         public string ReagentId { get; }
 
@@ -163,7 +163,7 @@ namespace Content.Client.Chemistry.UI
         }
     }
 
-    public  EjectJugButton : Button
+    public sealed class EjectJugButton : Button
     {
         public string ReagentId { get; }
 

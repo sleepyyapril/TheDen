@@ -12,7 +12,7 @@ namespace Content.Shared.Item;
 /// <summary>
 ///     Raised on a *mob* when it tries to pickup something
 /// </summary>
-public sealed partial class PickupAttemptEvent : BasePickupAttemptEvent
+public sealed class PickupAttemptEvent : BasePickupAttemptEvent
 {
     public PickupAttemptEvent(EntityUid user, EntityUid item) : base(user, item) { }
 }
@@ -20,7 +20,7 @@ public sealed partial class PickupAttemptEvent : BasePickupAttemptEvent
 /// <summary>
 ///     Raised directed at entity being picked up when someone tries to pick it up
 /// </summary>
-public sealed partial class GettingPickedUpAttemptEvent : BasePickupAttemptEvent
+public sealed class GettingPickedUpAttemptEvent : BasePickupAttemptEvent
 {
     public GettingPickedUpAttemptEvent(EntityUid user, EntityUid item) : base(user, item) { }
 }

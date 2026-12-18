@@ -227,7 +227,7 @@ public sealed partial class DrawEvent : SimpleDoAfterEvent
 {
 }
 
-public sealed partial class AddImplantAttemptEvent : CancellableEntityEventArgs
+public sealed class AddImplantAttemptEvent : CancellableEntityEventArgs
 {
     public readonly EntityUid User;
     public readonly EntityUid Target;

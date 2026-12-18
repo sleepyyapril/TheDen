@@ -7,6 +7,6 @@ using Content.Shared.Explosion.EntitySystems;
 
 namespace Content.Client.Explosion;
 
-public  SmokeOnTriggerSystem : SharedSmokeOnTriggerSystem
+public sealed class SmokeOnTriggerSystem : SharedSmokeOnTriggerSystem
 {
 }

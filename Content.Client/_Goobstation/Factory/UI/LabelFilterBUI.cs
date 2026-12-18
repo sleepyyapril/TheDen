@@ -10,7 +10,7 @@ using Robust.Client.UserInterface;
 
 namespace Content.Client._Goobstation.Factory.UI;
 
-public  LabelFilterBUI : BoundUserInterface
+public sealed class LabelFilterBUI : BoundUserInterface
 {
     private LabelFilterWindow? _window;
 

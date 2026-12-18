@@ -50,7 +50,7 @@ using Content.Shared.Throwing;
 namespace Content.Server.Destructible
 {
     [UsedImplicitly]
-    public sealed partial class DestructibleSystem : SharedDestructibleSystem
+    public sealed class DestructibleSystem : SharedDestructibleSystem
     {
         [Dependency] public readonly IRobustRandom Random = default!;
         public new IEntityManager EntityManager => base.EntityManager;
@@ -176,7 +176,7 @@ namespace Content.Server.Destructible
     /// <summary>
     ///     Event raised when a <see cref="DamageThreshold"/> is reached.
     /// </summary>
-    public sealed partial class DamageThresholdReached : EntityEventArgs
+    public sealed class DamageThresholdReached : EntityEventArgs
     {
         public readonly DestructibleComponent Parent;
 

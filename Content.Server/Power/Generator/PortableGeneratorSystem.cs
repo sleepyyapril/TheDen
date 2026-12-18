@@ -32,7 +32,7 @@ namespace Content.Server.Power.Generator;
 /// Implements logic for portable generators (the PACMAN). Primarily UI & power switching behavior.
 /// </summary>
 /// <seealso cref="PortableGeneratorComponent"/>
-public sealed partial class PortableGeneratorSystem : SharedPortableGeneratorSystem
+public sealed class PortableGeneratorSystem : SharedPortableGeneratorSystem
 {
     [Dependency] private readonly UserInterfaceSystem _uiSystem = default!;
     [Dependency] private readonly PopupSystem _popup = default!;

@@ -18,7 +18,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Server._DV.Objectives.Systems;
 
-public sealed partial class RerollAfterCompletionSystem : EntitySystem
+public sealed class RerollAfterCompletionSystem : EntitySystem
 {
     [Dependency] private readonly ObjectivesSystem _objectives = default!;
     [Dependency] private readonly SharedPopupSystem _popup = default!;

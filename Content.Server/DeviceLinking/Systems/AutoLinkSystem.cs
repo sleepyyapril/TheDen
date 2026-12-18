@@ -14,7 +14,7 @@ namespace Content.Server.DeviceLinking.Systems;
 /// <summary>
 /// This handles automatically linking autolinked entities at round-start.
 /// </summary>
-public sealed partial class AutoLinkSystem : EntitySystem
+public sealed class AutoLinkSystem : EntitySystem
 {
     [Dependency] private readonly DeviceLinkSystem _deviceLinkSystem = default!;
 

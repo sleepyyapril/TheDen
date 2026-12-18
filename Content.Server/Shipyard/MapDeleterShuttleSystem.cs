@@ -7,7 +7,7 @@ using Content.Server.Shuttles.Events;
 
 namespace Content.Server.Shipyard;
 
-public sealed partial class MapDeleterShuttleSystem : EntitySystem
+public sealed class MapDeleterShuttleSystem : EntitySystem
 {
     public override void Initialize()
     {

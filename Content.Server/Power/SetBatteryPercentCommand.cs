@@ -18,7 +18,7 @@ using Robust.Shared.Console;
 namespace Content.Server.Power
 {
     [AdminCommand(AdminFlags.Debug)]
-    public sealed partial class SetBatteryPercentCommand : IConsoleCommand
+    public sealed class SetBatteryPercentCommand : IConsoleCommand
     {
         [Dependency] private readonly IEntityManager _entManager = default!;
 

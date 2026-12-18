@@ -9,7 +9,7 @@ namespace Content.Server.GameTicking
     /// <summary>
     ///     Describes an entry in the crew manifest.
     /// </summary>
-    public sealed partial class ManifestEntry
+    public sealed class ManifestEntry
     {
         public ManifestEntry(string characterName, string jobId)
         {

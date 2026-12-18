@@ -20,7 +20,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Client.Crayon;
 
-public  CrayonSystem : SharedCrayonSystem
+public sealed class CrayonSystem : SharedCrayonSystem
 {
     // Didn't do in shared because I don't think most of the server stuff can be predicted.
     public override void Initialize()
@@ -42,7 +42,7 @@ public  CrayonSystem : SharedCrayonSystem
         component.UIUpdateNeeded = true;
     }
 
-    private  StatusControl : Control
+    private sealed class StatusControl : Control
     {
         private readonly CrayonComponent _parent;
         private readonly RichTextLabel _label;

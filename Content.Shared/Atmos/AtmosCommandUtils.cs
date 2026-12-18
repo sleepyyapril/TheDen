@@ -9,7 +9,7 @@
 
 namespace Content.Shared.Atmos
 {
-    public sealed partial class AtmosCommandUtils
+    public sealed class AtmosCommandUtils
     {
         /// <summary>
         /// Gas ID parser for atmospherics commands.

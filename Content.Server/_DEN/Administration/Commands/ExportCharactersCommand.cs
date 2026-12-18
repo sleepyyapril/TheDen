@@ -15,7 +15,7 @@ using Robust.Shared.Utility;
 namespace Content.Server._DEN.Administration.Commands;
 
 [AdminCommand(AdminFlags.Host)]
-public sealed partial class ExportCharactersCommand : IConsoleCommand
+public sealed class ExportCharactersCommand : IConsoleCommand
 {
     public const string CommandName = "exportcharacters";
 

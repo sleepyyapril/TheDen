@@ -9,4 +9,4 @@ using Content.Shared.Ninja.Systems;
 
 namespace Content.Client.Ninja.Systems;
 
-public  SpaceNinjaSystem : SharedSpaceNinjaSystem;
+public sealed class SpaceNinjaSystem : SharedSpaceNinjaSystem;

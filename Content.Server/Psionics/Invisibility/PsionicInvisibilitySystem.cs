@@ -21,7 +21,7 @@ using Content.Shared.NPC.Systems;
 
 namespace Content.Server.Psionics
 {
-    public sealed partial class PsionicInvisibilitySystem : EntitySystem
+    public sealed class PsionicInvisibilitySystem : EntitySystem
     {
         [Dependency] private readonly VisibilitySystem _visibilitySystem = default!;
         [Dependency] private readonly PsionicInvisibilityPowerSystem _invisSystem = default!;

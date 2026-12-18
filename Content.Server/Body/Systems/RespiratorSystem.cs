@@ -57,7 +57,7 @@ using Content.Shared.Movement.Pulling.Systems;
 namespace Content.Server.Body.Systems;
 
 [UsedImplicitly]
-public sealed partial class RespiratorSystem : EntitySystem
+public sealed class RespiratorSystem : EntitySystem
 {
     [Dependency] private readonly IAdminLogManager _adminLogger = default!;
     [Dependency] private readonly IGameTiming _gameTiming = default!;

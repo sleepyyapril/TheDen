@@ -18,7 +18,7 @@ using Robust.Shared.Console;
 namespace Content.Server.Administration.Commands
 {
     [AdminCommand(AdminFlags.Admin)]
-    public sealed partial class AddMechanismCommand : IConsoleCommand
+    public sealed class AddMechanismCommand : IConsoleCommand
     {
         [Dependency] private readonly IEntityManager _entManager = default!;
 

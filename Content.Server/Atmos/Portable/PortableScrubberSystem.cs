@@ -37,7 +37,7 @@ using Content.Shared.Power;
 
 namespace Content.Server.Atmos.Portable
 {
-    public sealed partial class PortableScrubberSystem : EntitySystem
+    public sealed class PortableScrubberSystem : EntitySystem
     {
         [Dependency] private readonly GasVentScrubberSystem _scrubberSystem = default!;
         [Dependency] private readonly GasCanisterSystem _canisterSystem = default!;

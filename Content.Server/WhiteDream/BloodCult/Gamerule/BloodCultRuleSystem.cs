@@ -47,7 +47,7 @@ using Content.Shared.NPC.Systems;
 
 namespace Content.Server.WhiteDream.BloodCult.Gamerule;
 
-public sealed partial class BloodCultRuleSystem : GameRuleSystem<BloodCultRuleComponent>
+public sealed class BloodCultRuleSystem : GameRuleSystem<BloodCultRuleComponent>
 {
     [Dependency] private readonly IRobustRandom _random = default!;
 

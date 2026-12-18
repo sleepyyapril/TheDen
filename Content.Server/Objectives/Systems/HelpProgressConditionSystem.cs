@@ -19,7 +19,7 @@ namespace Content.Server.Objectives.Systems;
 /// <summary>
 /// Handles help progress condition logic and picking random help targets.
 /// </summary>
-public sealed partial class HelpProgressConditionSystem : EntitySystem
+public sealed class HelpProgressConditionSystem : EntitySystem
 {
     [Dependency] private readonly IRobustRandom _random = default!;
     [Dependency] private readonly SharedObjectivesSystem _objectives = default!;

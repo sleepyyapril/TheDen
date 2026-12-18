@@ -10,7 +10,7 @@ using Robust.Shared.Physics.Events;
 
 namespace Content.Shared.Slippery;
 
-public sealed partial class SlidingSystem : EntitySystem
+public sealed class SlidingSystem : EntitySystem
 {
     public override void Initialize()
     {

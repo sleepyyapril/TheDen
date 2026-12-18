@@ -8,7 +8,7 @@ using Content.Server.Implants.Components;
 
 namespace Content.Server.Implants;
 
-public sealed partial class AutoImplantSystem : EntitySystem
+public sealed class AutoImplantSystem : EntitySystem
 {
     [Dependency] private readonly SubdermalImplantSystem _subdermalImplant = default!;
 

@@ -38,7 +38,7 @@ public sealed partial class HolopadUserComponent : Component
 /// A networked event raised when the visual state of a hologram is being updated
 /// </summary>
 [Serializable, NetSerializable]
-public sealed partial class HolopadHologramVisualsUpdateEvent : EntityEventArgs
+public sealed class HolopadHologramVisualsUpdateEvent : EntityEventArgs
 {
     /// <summary>
     /// The hologram being updated
@@ -61,7 +61,7 @@ public sealed partial class HolopadHologramVisualsUpdateEvent : EntityEventArgs
 /// A networked event raised when the visual state of a hologram is being updated
 /// </summary>
 [Serializable, NetSerializable]
-public sealed partial class HolopadUserTypingChangedEvent : EntityEventArgs
+public sealed class HolopadUserTypingChangedEvent : EntityEventArgs
 {
     /// <summary>
     /// The hologram being updated
@@ -84,7 +84,7 @@ public sealed partial class HolopadUserTypingChangedEvent : EntityEventArgs
 /// A networked event raised by the server to request the current visual state of a target player entity
 /// </summary>
 [Serializable, NetSerializable]
-public sealed partial class PlayerSpriteStateRequest : EntityEventArgs
+public sealed class PlayerSpriteStateRequest : EntityEventArgs
 {
     /// <summary>
     /// The player entity in question
@@ -101,7 +101,7 @@ public sealed partial class PlayerSpriteStateRequest : EntityEventArgs
 /// The client's response to a <see cref="PlayerSpriteStateRequest"/>
 /// </summary>
 [Serializable, NetSerializable]
-public sealed partial class PlayerSpriteStateMessage : EntityEventArgs
+public sealed class PlayerSpriteStateMessage : EntityEventArgs
 {
     public readonly NetEntity SpriteEntity;
 

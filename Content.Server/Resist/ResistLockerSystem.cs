@@ -25,7 +25,7 @@ using Content.Shared.Tools.Systems;
 
 namespace Content.Server.Resist;
 
-public sealed partial class ResistLockerSystem : EntitySystem
+public sealed class ResistLockerSystem : EntitySystem
 {
     [Dependency] private readonly EntityStorageSystem _entityStorage = default!;
     [Dependency] private readonly LockSystem _lockSystem = default!;

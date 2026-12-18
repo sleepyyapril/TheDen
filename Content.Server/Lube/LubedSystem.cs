@@ -15,7 +15,7 @@ using Robust.Shared.Random;
 
 namespace Content.Server.Lube;
 
-public sealed partial class LubedSystem : EntitySystem
+public sealed class LubedSystem : EntitySystem
 {
     [Dependency] private readonly ThrowingSystem _throwing = default!;
     [Dependency] private readonly IRobustRandom _random = default!;

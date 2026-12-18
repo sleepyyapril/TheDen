@@ -10,7 +10,7 @@ namespace Content.Server.Power.Events;
 ///     Invoked on a target entity, when it was pulsed with an energy.
 ///     For instance, interacted with an active stun baton.
 /// </summary>
-public sealed partial class PowerPulseEvent : EntityEventArgs
+public sealed class PowerPulseEvent : EntityEventArgs
 {
     public EntityUid? User;
     public EntityUid? Used;

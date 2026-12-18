@@ -32,7 +32,7 @@ namespace Content.Server.GameTicking.Rules;
 /// <summary>
 /// This handles logic and interactions related to <see cref="RespawnDeadRuleComponent"/>
 /// </summary>
-public sealed partial class RespawnRuleSystem : GameRuleSystem<RespawnDeadRuleComponent>
+public sealed class RespawnRuleSystem : GameRuleSystem<RespawnDeadRuleComponent>
 {
     [Dependency] private readonly IChatManager _chatManager = default!;
     [Dependency] private readonly IGameTiming _timing = default!;

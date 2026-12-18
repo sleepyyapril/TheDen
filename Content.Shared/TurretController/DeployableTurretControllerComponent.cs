@@ -52,7 +52,7 @@ public sealed partial class DeployableTurretControllerComponent : Component
 }
 
 [Serializable, NetSerializable]
-public sealed partial class DeployableTurretControllerBoundInterfaceMessage : BoundUserInterfaceMessage
+public sealed class DeployableTurretControllerBoundInterfaceMessage : BoundUserInterfaceMessage
 {
     public List<(string, string)> TurretStates;
 
@@ -63,7 +63,7 @@ public sealed partial class DeployableTurretControllerBoundInterfaceMessage : Bo
 }
 
 [Serializable, NetSerializable]
-public sealed partial class DeployableTurretControllerBoundInterfaceState : BoundUserInterfaceState
+public sealed class DeployableTurretControllerBoundInterfaceState : BoundUserInterfaceState
 {
     public List<(string, string)> TurretStates;
 
@@ -74,7 +74,7 @@ public sealed partial class DeployableTurretControllerBoundInterfaceState : Boun
 }
 
 [Serializable, NetSerializable]
-public sealed partial class DeployableTurretArmamentSettingChangedMessage : BoundUserInterfaceMessage
+public sealed class DeployableTurretArmamentSettingChangedMessage : BoundUserInterfaceMessage
 {
     public int ArmamentState;
 
@@ -85,7 +85,7 @@ public sealed partial class DeployableTurretArmamentSettingChangedMessage : Boun
 }
 
 [Serializable, NetSerializable]
-public sealed partial class DeployableTurretExemptAccessLevelChangedMessage : BoundUserInterfaceMessage
+public sealed class DeployableTurretExemptAccessLevelChangedMessage : BoundUserInterfaceMessage
 {
     public HashSet<ProtoId<AccessLevelPrototype>> AccessLevels;
     public bool Enabled;

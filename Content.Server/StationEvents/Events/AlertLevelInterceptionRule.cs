@@ -10,7 +10,7 @@ using Content.Server.AlertLevel;
 
 namespace Content.Server.StationEvents.Events;
 
-public sealed partial class AlertLevelInterceptionRule : StationEventSystem<AlertLevelInterceptionRuleComponent>
+public sealed class AlertLevelInterceptionRule : StationEventSystem<AlertLevelInterceptionRuleComponent>
 {
     [Dependency] private readonly AlertLevelSystem _alertLevelSystem = default!;
 

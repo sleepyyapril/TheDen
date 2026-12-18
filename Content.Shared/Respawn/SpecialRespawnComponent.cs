@@ -36,7 +36,7 @@ public sealed partial class SpecialRespawnComponent: Component
     public string Prototype = "";
 }
 
-public sealed partial class SpecialRespawnSetupEvent : EntityEventArgs
+public sealed class SpecialRespawnSetupEvent : EntityEventArgs
 {
     public EntityUid Entity;
 

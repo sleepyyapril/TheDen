@@ -6,5 +6,5 @@ using Content.Shared._DEN.Movement.Systems;
 
 namespace Content.Server._DEN.Movement.Systems;
 
-public sealed partial class SupportStandingSystem : SharedSupportStandingSystem
+public sealed class SupportStandingSystem : SharedSupportStandingSystem
 { }

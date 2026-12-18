@@ -19,7 +19,7 @@ using Robust.Shared.Random;
 
 namespace Content.Server._Lavaland.Weather;
 
-public sealed partial class LavalandWeatherSystem : EntitySystem
+public sealed class LavalandWeatherSystem : EntitySystem
 {
     [Dependency] private readonly IRobustRandom _random = default!;
     [Dependency] private readonly WeatherSystem _weather = default!;
@@ -31,7 +31,7 @@ public sealed partial class LavalandWeatherSystem : EntitySystem
     private const double LavalandWeatherJobTime = 0.005;
     private readonly JobQueue _lavalandWeatherJobQueue = new(LavalandWeatherJobTime);
 
-    private sealed partial class LavalandWeatherJob(
+    private sealed class LavalandWeatherJob(
         LavalandWeatherSystem self,
         Entity<DamageableComponent> ent,
         Entity<LavalandStormedMapComponent> parent,

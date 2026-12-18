@@ -7,7 +7,7 @@ namespace Content.Client._AS.UserInterface.Controls;
 /// <summary>
 /// Used for consent cards.
 /// </summary>
-public  CardButton : ContainerButton
+public sealed class CardButton : ContainerButton
 {
     // Default style constants
     private const float DefaultImageScale = 1.5f;

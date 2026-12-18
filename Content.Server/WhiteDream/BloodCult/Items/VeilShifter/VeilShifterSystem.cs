@@ -18,7 +18,7 @@ using Robust.Shared.Random;
 
 namespace Content.Server.WhiteDream.BloodCult.Items.VeilShifter;
 
-public sealed partial class VeilShifterSystem : EntitySystem
+public sealed class VeilShifterSystem : EntitySystem
 {
     [Dependency] private readonly IRobustRandom _random = default!;
 

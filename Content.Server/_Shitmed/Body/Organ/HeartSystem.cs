@@ -12,7 +12,7 @@ using Content.Server._Shitmed.DelayedDeath;
 
 namespace Content.Server._Shitmed.Body.Organ;
 
-public sealed partial class HeartSystem : EntitySystem
+public sealed class HeartSystem : EntitySystem
 {
     [Dependency] private readonly SharedBodySystem _bodySystem = default!;
     public override void Initialize()

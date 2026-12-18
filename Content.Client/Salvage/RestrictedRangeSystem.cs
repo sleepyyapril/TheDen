@@ -7,6 +7,6 @@ using Content.Shared.Salvage;
 
 namespace Content.Client.Salvage;
 
-public  RestrictedRangeSystem : SharedRestrictedRangeSystem
+public sealed class RestrictedRangeSystem : SharedRestrictedRangeSystem
 {
 }

@@ -15,7 +15,7 @@ using Robust.Shared.Audio.Systems;
 
 namespace Content.Server.LandMines;
 
-public sealed partial class LandMineSystem : EntitySystem
+public sealed class LandMineSystem : EntitySystem
 {
     [Dependency] private readonly SharedAudioSystem _audioSystem = default!;
     [Dependency] private readonly SharedPopupSystem _popupSystem = default!;

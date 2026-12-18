@@ -20,7 +20,7 @@ using Robust.Shared.Prototypes;
 namespace Content.Client.WhiteDream.BloodCult.UI;
 
 [UsedImplicitly]
-public  BloodRitesUi : BoundUserInterface
+public sealed class BloodRitesUi : BoundUserInterface
 {
     [Dependency] private readonly IClyde _displayManager = default!;
     [Dependency] private readonly IInputManager _inputManager = default!;

@@ -28,7 +28,7 @@ using Robust.Shared.Prototypes;
 namespace Content.Client.UserInterface.Systems.Ghost.Controls.Roles
 {
     [UsedImplicitly]
-    public  GhostRolesEui : BaseEui
+    public sealed class GhostRolesEui : BaseEui
     {
         private readonly GhostRolesWindow _window;
         private GhostRoleRulesWindow? _windowRules = null;

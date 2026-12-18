@@ -29,7 +29,7 @@ using Robust.Shared.Serialization.TypeSerializers.Interfaces;
 namespace Content.Shared.Body.Prototypes;
 
 [TypeSerializer]
-public sealed partial class BodyPrototypeSerializer : ITypeReader<BodyPrototype, MappingDataNode>
+public sealed class BodyPrototypeSerializer : ITypeReader<BodyPrototype, MappingDataNode>
 {
     private (ValidationNode Node, List<string> Connections) ValidateSlot(MappingDataNode slot, IDependencyCollection dependencies)
     {

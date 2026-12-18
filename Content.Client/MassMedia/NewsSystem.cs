@@ -7,7 +7,7 @@ using Content.Shared.MassMedia.Systems;
 
 namespace Content.Client.MassMedia;
 
-public  NewsSystem : SharedNewsSystem
+public sealed class NewsSystem : SharedNewsSystem
 {
 
 }

@@ -5,7 +5,7 @@
 
 namespace Content.Shared.Preferences.Loadouts.Effects;
 
-public sealed partial class SpeciesLoadoutEffect
+public sealed class SpeciesLoadoutEffect
 {
     
 }

@@ -13,7 +13,7 @@ using NoosphericMoodComponent = Content.Shared._DEN.Traits.Components.Noospheric
 namespace Content.Server._DEN.Psionics;
 
 
-public sealed partial class NoosphericMoodSystem : SharedNoosphericMoodSystem
+public sealed class NoosphericMoodSystem : SharedNoosphericMoodSystem
 {
     [Dependency] private readonly IGameTiming _gameTiming = default!;
     [Dependency] private readonly GlimmerSystem _glimmer = default!;

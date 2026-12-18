@@ -25,7 +25,7 @@ using Robust.Shared.Map.Components;
 
 namespace Content.Server._Funkystation.Atmos.Systems
 {
-    public sealed partial class CrystallizerSystem : EntitySystem
+    public sealed class CrystallizerSystem : EntitySystem
     {
         [Dependency] private readonly UserInterfaceSystem _userInterfaceSystem = default!;
         [Dependency] private readonly PowerReceiverSystem _power = default!;

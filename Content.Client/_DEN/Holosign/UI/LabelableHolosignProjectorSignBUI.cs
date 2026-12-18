@@ -15,7 +15,7 @@ using Robust.Shared.Utility;
 namespace Content.Client._DEN.Holosign.UI;
 
 [UsedImplicitly]
-public  LabelableHolosignProjectorSignBUI : BoundUserInterface
+public sealed class LabelableHolosignProjectorSignBUI : BoundUserInterface
 {
     [Dependency] private readonly IEntityManager _entManager = default!;
     [Dependency] private readonly IPrototypeManager _protoManager = default!;

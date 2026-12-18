@@ -16,7 +16,7 @@ using Robust.Shared.Prototypes;
 using Robust.Shared.Timing;
 namespace Content.Shared._DV.Salvage.Systems;
 
-public sealed partial class MiningVoucherSystem : EntitySystem
+public sealed class MiningVoucherSystem : EntitySystem
 {
     [Dependency] private readonly EntityWhitelistSystem _whitelist = default!;
     [Dependency] private readonly IGameTiming _timing = default!;

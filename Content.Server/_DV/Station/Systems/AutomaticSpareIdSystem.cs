@@ -17,7 +17,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Server._DV.Station.Systems;
 
-public sealed partial class AutomaticSpareIdSystem : EntitySystem
+public sealed class AutomaticSpareIdSystem : EntitySystem
 {
     [Dependency] private readonly ChatSystem _chat = default!;
     [Dependency] private readonly IConfigurationManager _cfg = default!;

@@ -184,7 +184,7 @@ namespace Content.Server.Nutrition.EntitySystems
     /// <summary>
     ///     Directed event raised when the smokable solution is empty.
     /// </summary>
-    public sealed partial class SmokableSolutionEmptyEvent : EntityEventArgs
+    public sealed class SmokableSolutionEmptyEvent : EntityEventArgs
     {
     }
 }

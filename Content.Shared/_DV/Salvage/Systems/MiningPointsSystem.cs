@@ -11,7 +11,7 @@ using Robust.Shared.Audio.Systems;
 
 namespace Content.Shared._DV.Salvage.Systems;
 
-public sealed partial class MiningPointsSystem : EntitySystem
+public sealed class MiningPointsSystem : EntitySystem
 {
     [Dependency] private readonly SharedAudioSystem _audio = default!;
     [Dependency] private readonly SharedIdCardSystem _idCard = default!;

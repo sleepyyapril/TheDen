@@ -12,7 +12,7 @@ using Timer = Robust.Shared.Timing.Timer;
 
 namespace Content.Client.DiscordAuth;
 
-public  DiscordAuthState : State
+public sealed class DiscordAuthState : State
 {
     [Dependency] private readonly IUserInterfaceManager _userInterface = default!;
     [Dependency] private readonly IClientNetManager _net = default!;

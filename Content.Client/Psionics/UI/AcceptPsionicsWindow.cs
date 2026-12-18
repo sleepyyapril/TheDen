@@ -22,7 +22,7 @@ using static Robust.Client.UserInterface.Controls.BoxContainer;
 
 namespace Content.Client.Psionics.UI
 {
-    public  AcceptPsionicsWindow : DefaultWindow
+    public sealed class AcceptPsionicsWindow : DefaultWindow
     {
         public readonly Button DenyButton;
         public readonly Button AcceptButton;

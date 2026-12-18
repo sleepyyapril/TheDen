@@ -22,7 +22,7 @@ namespace Content.Shared._EstacaoPirata.Cards.Card;
 /// <summary>
 /// This handles...
 /// </summary>
-public sealed partial class CardSystem : EntitySystem
+public sealed class CardSystem : EntitySystem
 {
     [Dependency] private readonly INetManager _net = default!;
     [Dependency] private readonly CardStackSystem _cardStack = default!;

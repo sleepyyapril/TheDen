@@ -26,7 +26,7 @@ namespace Content.Server.Medical;
 /// <summary>
 ///     This stores the eye exam system for <see cref="PenLightComponent"/>
 /// </summary>
-public sealed partial class PenLightSystem : EntitySystem
+public sealed class PenLightSystem : EntitySystem
 {
     [Dependency] private readonly IEntityManager _entityManager = default!;
     [Dependency] private readonly DoAfterSystem _doAfter = default!;

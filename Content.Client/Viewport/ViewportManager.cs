@@ -15,7 +15,7 @@ namespace Content.Client.Viewport
     ///     Event proxy for <see cref="MainViewport"/> to listen to config events.
     /// </summary>
     // ReSharper disable once ClassNeverInstantiated.Global
-    public  ViewportManager
+    public sealed class ViewportManager
     {
         [Dependency] private readonly IConfigurationManager _cfg = default!;
 

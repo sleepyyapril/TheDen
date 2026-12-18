@@ -19,7 +19,7 @@ using Robust.Shared.Random;
 
 namespace Content.Server.Audio;
 
-public sealed partial class ContentAudioSystem : SharedContentAudioSystem
+public sealed class ContentAudioSystem : SharedContentAudioSystem
 {
     [ValidatePrototypeId<SoundCollectionPrototype>]
     private const string LobbyMusicCollection = "LobbyMusic";

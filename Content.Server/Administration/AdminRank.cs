@@ -9,7 +9,7 @@ using Content.Shared.Administration;
 
 namespace Content.Server.Administration
 {
-    public sealed partial class AdminRank
+    public sealed class AdminRank
     {
         public AdminRank(string name, AdminFlags flags)
         {

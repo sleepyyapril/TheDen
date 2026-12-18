@@ -13,7 +13,7 @@ using Robust.Shared.Map;
 
 namespace Content.Server._DV.Silicons;
 
-public sealed partial class StationAiShopSystem : SharedStationAiShopSystem
+public sealed class StationAiShopSystem : SharedStationAiShopSystem
 {
     [Dependency] private readonly StoreSystem _store = default!;
     [Dependency] private readonly IMapManager _map = default!;

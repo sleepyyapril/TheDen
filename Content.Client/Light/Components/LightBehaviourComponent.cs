@@ -384,7 +384,7 @@ namespace Content.Client.Light.Components
 
         public const string KeyPrefix = nameof(LightBehaviourComponent);
 
-        public  AnimationContainer
+        public sealed class AnimationContainer
         {
             public AnimationContainer(int key, Animation animation, LightBehaviourAnimationTrack track)
             {

@@ -18,7 +18,7 @@ using Robust.Shared.Containers;
 
 namespace Content.Server.Storage.EntitySystems;
 
-public sealed partial class CursedEntityStorageSystem : EntitySystem
+public sealed class CursedEntityStorageSystem : EntitySystem
 {
     [Dependency] private readonly IRobustRandom _random = default!;
     [Dependency] private readonly SharedContainerSystem _container = default!;

@@ -12,7 +12,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Server._RMC14.Examine;
 
-public sealed partial class RMCSetPoseSystem : SharedRMCSetPoseSystem
+public sealed class RMCSetPoseSystem : SharedRMCSetPoseSystem
 {
     [Dependency] private readonly QuickDialogSystem _quickDialog = default!;
 

@@ -12,7 +12,7 @@ using Content.Shared.Popups;
 
 namespace Content.Server.Ninja.Systems;
 
-public sealed partial class ItemCreatorSystem : SharedItemCreatorSystem
+public sealed class ItemCreatorSystem : SharedItemCreatorSystem
 {
     [Dependency] private readonly BatterySystem _battery = default!;
     [Dependency] private readonly SharedHandsSystem _hands = default!;

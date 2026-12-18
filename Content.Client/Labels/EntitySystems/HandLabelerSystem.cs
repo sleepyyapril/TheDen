@@ -10,7 +10,7 @@ using Content.Shared.Labels.EntitySystems;
 
 namespace Content.Client.Labels.EntitySystems;
 
-public  HandLabelerSystem : SharedHandLabelerSystem
+public sealed class HandLabelerSystem : SharedHandLabelerSystem
 {
     protected override void UpdateUI(Entity<HandLabelerComponent> ent)
     {

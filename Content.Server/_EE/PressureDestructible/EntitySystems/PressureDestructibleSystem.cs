@@ -17,7 +17,7 @@ namespace Content.Server._EE.PressureDestructible.EntitySystems;
 /// <summary>
 /// This handles destroying entities based on pressure if it has a PressureDestructible component
 /// </summary>
-public sealed partial class PressureDestructibleSystem : EntitySystem
+public sealed class PressureDestructibleSystem : EntitySystem
 {
     [Dependency] private TransformSystem _transform = default!;
     [Dependency] private AtmosphereSystem _atmosphere = default!;

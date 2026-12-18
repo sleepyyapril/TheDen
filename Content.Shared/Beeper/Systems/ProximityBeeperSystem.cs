@@ -16,7 +16,7 @@ namespace Content.Shared.Beeper.Systems;
 /// <summary>
 /// This handles controlling a beeper from proximity detector events.
 /// </summary>
-public sealed partial class ProximityBeeperSystem : EntitySystem
+public sealed class ProximityBeeperSystem : EntitySystem
 {
     [Dependency] private readonly SharedAppearanceSystem _appearance = default!;
     [Dependency] private readonly ProximityDetectionSystem _proximity = default!;

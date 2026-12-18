@@ -9,7 +9,7 @@ using Robust.Shared.Serialization;
 namespace Content.Shared.Shuttles.Events;
 
 [Serializable, NetSerializable]
-public sealed partial class IFFShowVesselMessage : BoundUserInterfaceMessage
+public sealed class IFFShowVesselMessage : BoundUserInterfaceMessage
 {
     public bool Show;
 }

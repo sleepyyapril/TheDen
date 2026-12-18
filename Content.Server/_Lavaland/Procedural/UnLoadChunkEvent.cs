@@ -8,7 +8,7 @@ namespace Content.Server._Lavaland.Procedural;
 /// <summary>
 /// Lavaland: Raised when biome chunk is about to unload.
 /// </summary>
-public sealed partial class UnLoadChunkEvent : CancellableEntityEventArgs
+public sealed class UnLoadChunkEvent : CancellableEntityEventArgs
 {
     public Vector2i Chunk { get; set; }
 

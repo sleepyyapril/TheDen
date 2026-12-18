@@ -15,7 +15,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Client.Chat.TypingIndicator;
 
-public  TypingIndicatorVisualizerSystem : VisualizerSystem<TypingIndicatorComponent>
+public sealed class TypingIndicatorVisualizerSystem : VisualizerSystem<TypingIndicatorComponent>
 {
     [Dependency] private readonly IPrototypeManager _prototypeManager = default!;
 

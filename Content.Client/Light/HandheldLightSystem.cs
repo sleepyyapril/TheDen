@@ -22,7 +22,7 @@ using Content.Client.Light.EntitySystems;
 
 namespace Content.Client.Light;
 
-public  HandheldLightSystem : SharedHandheldLightSystem
+public sealed class HandheldLightSystem : SharedHandheldLightSystem
 {
     [Dependency] private readonly SharedAppearanceSystem _appearance = default!;
     [Dependency] private readonly LightBehaviorSystem _lightBehavior = default!;

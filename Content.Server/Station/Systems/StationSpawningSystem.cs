@@ -71,7 +71,7 @@ namespace Content.Server.Station.Systems;
 /// Also provides helpers for spawning in the player's mob.
 /// </summary>
 [PublicAPI]
-public sealed partial class StationSpawningSystem : SharedStationSpawningSystem
+public sealed class StationSpawningSystem : SharedStationSpawningSystem
 {
     [Dependency] private readonly IPrototypeManager _prototypeManager = default!;
     [Dependency] private readonly IRobustRandom _random = default!;
@@ -276,7 +276,7 @@ public sealed partial class StationSpawningSystem : SharedStationSpawningSystem
 /// This event is designed to use ordered handling. You probably want SpawnPointSystem to be the last handler.
 /// </summary>
 [PublicAPI]
-public sealed partial class PlayerSpawningEvent : EntityEventArgs
+public sealed class PlayerSpawningEvent : EntityEventArgs
 {
     /// <summary>
     /// The entity spawned, if any. You should set this if you succeed at spawning the character, and leave it alone if it's not null.

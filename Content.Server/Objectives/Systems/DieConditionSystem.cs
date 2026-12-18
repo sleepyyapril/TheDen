@@ -10,7 +10,7 @@ using Content.Shared.Objectives.Components;
 
 namespace Content.Server.Objectives.Systems;
 
-public sealed partial class DieConditionSystem : EntitySystem
+public sealed class DieConditionSystem : EntitySystem
 {
     [Dependency] private readonly SharedMindSystem _mind = default!;
 

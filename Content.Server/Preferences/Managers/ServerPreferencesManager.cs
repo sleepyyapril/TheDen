@@ -42,7 +42,7 @@ namespace Content.Server.Preferences.Managers
     /// Sends <see cref="MsgPreferencesAndSettings"/> before the client joins the lobby.
     /// Receives <see cref="MsgSelectCharacter"/> and <see cref="MsgUpdateCharacter"/> at any time.
     /// </summary>
-    public sealed partial class ServerPreferencesManager : IServerPreferencesManager, IPostInjectInit
+    public sealed class ServerPreferencesManager : IServerPreferencesManager, IPostInjectInit
     {
         [Dependency] private readonly IServerNetManager _netManager = default!;
         [Dependency] private readonly IConfigurationManager _cfg = default!;
@@ -363,7 +363,7 @@ namespace Content.Server.Preferences.Managers
             return loginType.HasStaticUserId();
         }
 
-        private sealed partial class PlayerPrefData
+        private sealed class PlayerPrefData
         {
             public bool PrefsLoaded;
             public PlayerPreferences? Prefs;

@@ -10,7 +10,7 @@ namespace Content.Server.Speech.EntitySystems;
 /// <summary>
 /// System that gives the speaker a faux-French accent.
 /// </summary>
-public sealed partial class BasicFrenchAccentSystem : EntitySystem
+public sealed class BasicFrenchAccentSystem : EntitySystem
 {
     [Dependency] private readonly ReplacementAccentSystem _replacement = default!;
 

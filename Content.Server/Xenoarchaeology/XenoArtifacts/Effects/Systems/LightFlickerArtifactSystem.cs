@@ -14,7 +14,7 @@ namespace Content.Server.Xenoarchaeology.XenoArtifacts.Effects.Systems;
 /// <summary>
 /// This handles...
 /// </summary>
-public sealed partial class LightFlickerArtifactSystem : EntitySystem
+public sealed class LightFlickerArtifactSystem : EntitySystem
 {
     [Dependency] private readonly IRobustRandom _random = default!;
     [Dependency] private readonly EntityLookupSystem _lookup = default!;

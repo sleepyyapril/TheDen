@@ -118,7 +118,7 @@ namespace Content.Shared.Stacks
     }
 
     [Serializable, NetSerializable]
-    public sealed partial class StackComponentState : ComponentState
+    public sealed class StackComponentState : ComponentState
     {
         public int Count { get; }
         public int? MaxCount { get; }

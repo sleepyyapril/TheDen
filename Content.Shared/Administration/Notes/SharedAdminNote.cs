@@ -14,7 +14,7 @@ using Robust.Shared.Serialization;
 namespace Content.Shared.Administration.Notes;
 
 [Serializable, NetSerializable]
-public sealed partial record SharedAdminNote(
+public sealed record SharedAdminNote(
     int Id, // Id of note, message, watchlist, ban or role ban. Should be paired with NoteType to uniquely identify a shared admin note.
     NetUserId Player, // Notes player
     int? Round, // Which round was it added in?

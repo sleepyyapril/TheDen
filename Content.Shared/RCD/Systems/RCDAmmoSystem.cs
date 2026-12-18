@@ -15,7 +15,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Shared.RCD.Systems;
 
-public sealed partial class RCDAmmoSystem : EntitySystem
+public sealed class RCDAmmoSystem : EntitySystem
 {
     [Dependency] private readonly SharedChargesSystem _charges = default!;
     [Dependency] private readonly SharedPopupSystem _popup = default!;

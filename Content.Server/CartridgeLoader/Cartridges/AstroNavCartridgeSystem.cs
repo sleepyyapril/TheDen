@@ -9,7 +9,7 @@ using Content.Shared.GPS.Components;
 
 namespace Content.Server.CartridgeLoader.Cartridges;
 
-public sealed partial class AstroNavCartridgeSystem : EntitySystem
+public sealed class AstroNavCartridgeSystem : EntitySystem
 {
     [Dependency] private readonly CartridgeLoaderSystem _cartridgeLoaderSystem = default!;
 

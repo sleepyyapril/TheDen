@@ -33,7 +33,7 @@ public class GlobalSoundEvent : EntityEventArgs
 /// Intended for admin music. Can be disabled by the <seealso cref="CCVars.AdminSoundsEnabled"/> cvar.
 /// </summary>
 [Serializable, NetSerializable]
-public sealed partial class AdminSoundEvent : GlobalSoundEvent
+public sealed class AdminSoundEvent : GlobalSoundEvent
 {
     public AdminSoundEvent(string filename, AudioParams? audioParams = null) : base(filename, audioParams){}
 }
@@ -42,7 +42,7 @@ public sealed partial class AdminSoundEvent : GlobalSoundEvent
 /// Intended for misc sound effects. Can't be disabled by cvar.
 /// </summary>
 [Serializable, NetSerializable]
-public sealed partial class GameGlobalSoundEvent : GlobalSoundEvent
+public sealed class GameGlobalSoundEvent : GlobalSoundEvent
 {
     public GameGlobalSoundEvent(string filename, AudioParams? audioParams = null) : base(filename, audioParams){}
 }
@@ -56,7 +56,7 @@ public enum StationEventMusicType : byte
 /// Intended for music triggered by events on a specific station. Can be disabled by the <seealso cref="CCVars.EventMusicEnabled"/> cvar.
 /// </summary>
 [Serializable, NetSerializable]
-public sealed partial class StationEventMusicEvent : GlobalSoundEvent
+public sealed class StationEventMusicEvent : GlobalSoundEvent
 {
     public StationEventMusicType Type;
 
@@ -71,7 +71,7 @@ public sealed partial class StationEventMusicEvent : GlobalSoundEvent
 /// Attempts to stop a playing <seealso cref="StationEventMusicEvent"/> stream.
 /// </summary>
 [Serializable, NetSerializable]
-public sealed partial class StopStationEventMusic : EntityEventArgs
+public sealed class StopStationEventMusic : EntityEventArgs
 {
     public StationEventMusicType Type;
 

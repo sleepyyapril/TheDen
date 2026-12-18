@@ -7,7 +7,7 @@ using Content.Shared.Speech.EntitySystems;
 
 namespace Content.Client.Speech.EntitySystems;
 
-public  RatvarianLanguageSystem : SharedRatvarianLanguageSystem
+public sealed class RatvarianLanguageSystem : SharedRatvarianLanguageSystem
 {
 
 }

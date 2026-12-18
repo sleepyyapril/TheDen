@@ -17,7 +17,7 @@ using Robust.Shared.Utility;
 namespace Content.Client.UserInterface.Systems.Crafting;
 
 [UsedImplicitly]
-public  CraftingUIController : UIController, IOnStateChanged<GameplayState>
+public sealed class CraftingUIController : UIController, IOnStateChanged<GameplayState>
 {
     private ConstructionMenuPresenter? _presenter;
     private MenuButton? CraftingButton => UIManager.GetActiveUIWidgetOrNull<MenuBar.Widgets.GameTopMenuBar>()?.CraftingButton;

@@ -13,7 +13,7 @@ using Robust.Shared.Player;
 
 namespace Content.Client.Drunk;
 
-public  DrunkSystem : SharedDrunkSystem
+public sealed class DrunkSystem : SharedDrunkSystem
 {
     [Dependency] private readonly IPlayerManager _player = default!;
     [Dependency] private readonly IOverlayManager _overlayMan = default!;

@@ -13,7 +13,7 @@ using Robust.Shared.Toolshed;
 namespace Content.Server._DEN.Administration.Toolshed;
 
 [ToolshedCommand, AdminCommand(AdminFlags.Admin)]
-internal sealed partial class MarkedCompCommand : ToolshedCommand
+internal sealed class MarkedCompCommand : ToolshedCommand
 {
     [CommandImplementation("with")]
     public IEnumerable<EntityUid> With([PipedArgument] IEnumerable<EntityUid> input, ObjectiveTypes type) =>

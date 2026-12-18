@@ -27,7 +27,7 @@ namespace Content.Server.Power.Generator;
 /// <seealso cref="PowerSwitchableComponent"/>
 /// <seealso cref="PortableGeneratorSystem"/>
 /// <seealso cref="GeneratorSystem"/>
-public sealed partial class PowerSwitchableSystem : SharedPowerSwitchableSystem
+public sealed class PowerSwitchableSystem : SharedPowerSwitchableSystem
 {
     [Dependency] private readonly NodeGroupSystem _nodeGroup = default!;
     [Dependency] private readonly PopupSystem _popup = default!;

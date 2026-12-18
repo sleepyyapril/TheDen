@@ -7,7 +7,7 @@ using Content.Server.Speech.Components;
 
 namespace Content.Server.Speech.EntitySystems;
 
-public sealed partial class BlockListeningSystem : EntitySystem
+public sealed class BlockListeningSystem : EntitySystem
 {
     public override void Initialize()
     {

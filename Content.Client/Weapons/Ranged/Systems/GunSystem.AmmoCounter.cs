@@ -81,7 +81,7 @@ public sealed partial class GunSystem
     /// <summary>
     /// Raised when an ammocounter is requesting a control.
     /// </summary>
-    public  AmmoCounterControlEvent : EntityEventArgs
+    public sealed class AmmoCounterControlEvent : EntityEventArgs
     {
         public Control? Control;
     }
@@ -89,14 +89,14 @@ public sealed partial class GunSystem
     /// <summary>
     /// Raised whenever the ammo count / magazine for a control needs updating.
     /// </summary>
-    public  UpdateAmmoCounterEvent : HandledEntityEventArgs
+    public sealed class UpdateAmmoCounterEvent : HandledEntityEventArgs
     {
         public Control Control = default!;
     }
 
     #region Controls
 
-    private  DefaultStatusControl : Control
+    private sealed class DefaultStatusControl : Control
     {
         private readonly BulletRender _bulletRender;
 
@@ -121,7 +121,7 @@ public sealed partial class GunSystem
         }
     }
 
-    public  BoxesStatusControl : Control
+    public sealed class BoxesStatusControl : Control
     {
         private readonly BatteryBulletRenderer _bullets;
         private readonly Label _ammoCount;
@@ -163,7 +163,7 @@ public sealed partial class GunSystem
         }
     }
 
-    private  ChamberMagazineStatusControl : Control
+    private sealed class ChamberMagazineStatusControl : Control
     {
         private readonly BulletRender _bulletRender;
         private readonly TextureRect _chamberedBullet;
@@ -254,7 +254,7 @@ public sealed partial class GunSystem
         }
     }
 
-    private  RevolverStatusControl : Control
+    private sealed class RevolverStatusControl : Control
     {
         private readonly BoxContainer _bulletsList;
 

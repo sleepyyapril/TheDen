@@ -19,7 +19,7 @@ using TimedDespawnComponent = Robust.Shared.Spawners.TimedDespawnComponent;
 
 namespace Content.Server.StationEvents.Events;
 
-public sealed partial class ImmovableRodRule : StationEventSystem<ImmovableRodRuleComponent>
+public sealed class ImmovableRodRule : StationEventSystem<ImmovableRodRuleComponent>
 {
     [Dependency] private readonly SharedTransformSystem _transform = default!;
     [Dependency] private readonly GunSystem _gun = default!;

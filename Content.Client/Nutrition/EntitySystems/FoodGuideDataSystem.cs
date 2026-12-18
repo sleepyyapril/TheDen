@@ -8,7 +8,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Client.Nutrition.EntitySystems;
 
-public  FoodGuideDataSystem : SharedFoodGuideDataSystem
+public sealed class FoodGuideDataSystem : SharedFoodGuideDataSystem
 {
     public override void Initialize()
     {

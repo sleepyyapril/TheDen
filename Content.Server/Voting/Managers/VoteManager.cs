@@ -458,7 +458,7 @@ namespace Content.Server.Voting.Managers
 
         #region Vote Data
 
-        private sealed partial class VoteReg
+        private sealed class VoteReg
         {
             public readonly int Id;
             public readonly Dictionary<ICommonSession, int> CastVotes = new();
@@ -510,7 +510,7 @@ namespace Content.Server.Voting.Managers
 
         #region IVoteHandle API surface
 
-        private sealed partial class VoteHandle : IVoteHandle
+        private sealed class VoteHandle : IVoteHandle
         {
             private readonly VoteManager _mgr;
             private readonly VoteReg _reg;
@@ -558,7 +558,7 @@ namespace Content.Server.Voting.Managers
                 _mgr.CancelVote(_reg);
             }
 
-            private sealed partial class VoteDict : IReadOnlyDictionary<object, int>
+            private sealed class VoteDict : IReadOnlyDictionary<object, int>
             {
                 private readonly VoteReg _reg;
 

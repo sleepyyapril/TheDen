@@ -30,7 +30,7 @@ using Robust.Shared.Prototypes;
 namespace Content.Server._DEN.Administration.Commands
 {
     [AnyCommand]
-    sealed partial class RoundInfoCommand : IConsoleCommand
+    sealed class RoundInfoCommand : IConsoleCommand
     {
         [Dependency] private readonly IEntityManager _entManager = default!;
         [Dependency] private readonly IPlayerManager _playerManager = default!;

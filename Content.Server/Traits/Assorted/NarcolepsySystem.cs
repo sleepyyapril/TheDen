@@ -20,7 +20,7 @@ namespace Content.Server.Traits.Assorted;
 /// <summary>
 /// This handles narcolepsy, causing the affected to fall asleep uncontrollably at a random interval.
 /// </summary>
-public sealed partial class NarcolepsySystem : EntitySystem
+public sealed class NarcolepsySystem : EntitySystem
 {
     [ValidatePrototypeId<StatusEffectPrototype>]
     private const string StatusEffectKey = "ForcedSleep"; // Same one used by N2O and other sleep chems.

@@ -19,7 +19,7 @@ using Robust.Shared.Random;
 
 namespace Content.Client.Jittering
 {
-    public  JitteringSystem : SharedJitteringSystem
+    public sealed class JitteringSystem : SharedJitteringSystem
     {
         [Dependency] private readonly IRobustRandom _random = default!;
         [Dependency] private readonly AnimationPlayerSystem _animationPlayer = default!;

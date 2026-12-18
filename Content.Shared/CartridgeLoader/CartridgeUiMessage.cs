@@ -10,7 +10,7 @@ using Robust.Shared.Serialization;
 namespace Content.Shared.CartridgeLoader;
 
 [Serializable, NetSerializable]
-public sealed partial class CartridgeUiMessage : BoundUserInterfaceMessage
+public sealed class CartridgeUiMessage : BoundUserInterfaceMessage
 {
     public CartridgeMessageEvent MessageEvent;
 

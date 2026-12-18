@@ -12,7 +12,7 @@ namespace Content.Shared.Language.Events;
 ///     Yeah im using this instead of ExecuteCommand... Better right?
 /// </summary>
 [Serializable, NetSerializable]
-public sealed partial class LanguagesSetMessage(string currentLanguage) : EntityEventArgs
+public sealed class LanguagesSetMessage(string currentLanguage) : EntityEventArgs
 {
     public string CurrentLanguage = currentLanguage;
 }

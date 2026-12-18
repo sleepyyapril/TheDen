@@ -18,7 +18,7 @@ using Robust.Shared.Random;
 
 namespace Content.Client.Light.Visualizers;
 
-public  PoweredLightVisualizerSystem : VisualizerSystem<PoweredLightVisualsComponent>
+public sealed class PoweredLightVisualizerSystem : VisualizerSystem<PoweredLightVisualsComponent>
 {
     [Dependency] private readonly IRobustRandom _random = default!;
     [Dependency] private readonly SharedAudioSystem _audio = default!;

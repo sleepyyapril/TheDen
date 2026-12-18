@@ -153,7 +153,7 @@ public abstract class SharedDisposalUnitSystem : EntitySystem
     public abstract void DoInsertDisposalUnit(EntityUid uid, EntityUid toInsert, EntityUid user, SharedDisposalUnitComponent? disposal = null);
 
     [Serializable, NetSerializable]
-    protected sealed partial class DisposalUnitComponentState : ComponentState
+    protected sealed class DisposalUnitComponentState : ComponentState
     {
         public SoundSpecifier? FlushSound;
         public DisposalsPressureState State;

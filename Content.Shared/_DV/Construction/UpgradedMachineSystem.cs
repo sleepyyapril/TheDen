@@ -9,7 +9,7 @@ using Content.Shared.Examine;
 
 namespace Content.Shared._DV.Construction;
 
-public sealed partial class UpgradedMachineSystem : EntitySystem
+public sealed class UpgradedMachineSystem : EntitySystem
 {
     public override void Initialize()
     {

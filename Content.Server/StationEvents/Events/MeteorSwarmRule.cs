@@ -29,7 +29,7 @@ using Robust.Shared.Spawners;
 
 namespace Content.Server.StationEvents.Events
 {
-    public sealed partial class MeteorSwarmRule : StationEventSystem<MeteorSwarmRuleComponent>
+    public sealed class MeteorSwarmRule : StationEventSystem<MeteorSwarmRuleComponent>
     {
         [Dependency] private readonly SharedPhysicsSystem _physics = default!;
 

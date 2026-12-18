@@ -26,7 +26,7 @@ using Robust.Shared.Random;
 
 namespace Content.Server.WhiteDream.BloodCult.Pylon;
 
-public sealed partial class PylonSystem : EntitySystem
+public sealed class PylonSystem : EntitySystem
 {
     [Dependency] private readonly ITileDefinitionManager _tileDefinition = default!;
     [Dependency] private readonly IRobustRandom _random = default!;

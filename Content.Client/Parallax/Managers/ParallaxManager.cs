@@ -24,7 +24,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Client.Parallax.Managers;
 
-public  ParallaxManager : IParallaxManager
+public sealed class ParallaxManager : IParallaxManager
 {
     [Dependency] private readonly IPrototypeManager _prototypeManager = default!;
     [Dependency] private readonly IConfigurationManager _configurationManager = default!;

@@ -17,7 +17,7 @@ using static Content.Shared.Configurable.ConfigurationComponent;
 
 namespace Content.Client.Configurable.UI
 {
-    public  ConfigurationBoundUserInterface : BoundUserInterface
+    public sealed class ConfigurationBoundUserInterface : BoundUserInterface
     {
         [ViewVariables]
         private ConfigurationMenu? _menu;

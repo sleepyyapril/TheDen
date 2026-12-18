@@ -37,7 +37,7 @@ public sealed partial class GasAnalyzerComponent : Component
     /// Atmospheric data is gathered in the system and sent to the user
     /// </summary>
     [Serializable, NetSerializable]
-    public sealed partial class GasAnalyzerUserMessage : BoundUserInterfaceMessage
+    public sealed class GasAnalyzerUserMessage : BoundUserInterfaceMessage
     {
         public string DeviceName;
         public NetEntity DeviceUid;
@@ -107,7 +107,7 @@ public sealed partial class GasAnalyzerComponent : Component
     }
 
     [Serializable, NetSerializable]
-    public sealed partial class GasAnalyzerDisableMessage : BoundUserInterfaceMessage
+    public sealed class GasAnalyzerDisableMessage : BoundUserInterfaceMessage
     {
 
     }

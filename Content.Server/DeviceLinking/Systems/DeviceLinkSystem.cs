@@ -19,7 +19,7 @@ using Content.Shared.DeviceNetwork;
 
 namespace Content.Server.DeviceLinking.Systems;
 
-public sealed partial class DeviceLinkSystem : SharedDeviceLinkSystem
+public sealed class DeviceLinkSystem : SharedDeviceLinkSystem
 {
     [Dependency] private readonly DeviceNetworkSystem _deviceNetworkSystem = default!;
 

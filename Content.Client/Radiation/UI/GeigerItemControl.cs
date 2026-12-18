@@ -13,7 +13,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Client.Radiation.UI;
 
-public  GeigerItemControl : Control
+public sealed class GeigerItemControl : Control
 {
     private readonly GeigerComponent _component;
     private readonly RichTextLabel _label;

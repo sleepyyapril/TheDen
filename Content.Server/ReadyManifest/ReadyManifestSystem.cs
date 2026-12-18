@@ -19,7 +19,7 @@ using Content.Server.GameTicking.Events;
 
 namespace Content.Server.ReadyManifest;
 
-public sealed partial class ReadyManifestSystem : EntitySystem
+public sealed class ReadyManifestSystem : EntitySystem
 {
     [Dependency] private readonly EuiManager _euiManager = default!;
     [Dependency] private readonly IConfigurationManager _configManager = default!;

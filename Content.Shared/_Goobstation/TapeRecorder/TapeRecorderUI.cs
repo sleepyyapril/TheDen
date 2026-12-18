@@ -33,16 +33,16 @@ public enum TapeRecorderUIKey : byte
 }
 
 [Serializable, NetSerializable]
-public sealed partial class ChangeModeTapeRecorderMessage(TapeRecorderMode mode) : BoundUserInterfaceMessage
+public sealed class ChangeModeTapeRecorderMessage(TapeRecorderMode mode) : BoundUserInterfaceMessage
 {
     public TapeRecorderMode Mode = mode;
 }
 
 [Serializable, NetSerializable]
-public sealed partial class PrintTapeRecorderMessage : BoundUserInterfaceMessage;
+public sealed class PrintTapeRecorderMessage : BoundUserInterfaceMessage;
 
 [Serializable, NetSerializable]
-public sealed partial class TapeRecorderState : BoundUserInterfaceState
+public sealed class TapeRecorderState : BoundUserInterfaceState
 {
     // TODO: check the itemslot on client instead of putting easy casette stuff in the state
     public bool HasCasette;

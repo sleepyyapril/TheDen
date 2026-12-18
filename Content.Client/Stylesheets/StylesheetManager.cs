@@ -11,7 +11,7 @@ using Robust.Shared.IoC;
 
 namespace Content.Client.Stylesheets
 {
-    public  StylesheetManager : IStylesheetManager
+    public sealed class StylesheetManager : IStylesheetManager
     {
         [Dependency] private readonly IUserInterfaceManager _userInterfaceManager = default!;
         [Dependency] private readonly IResourceCache _resourceCache = default!;

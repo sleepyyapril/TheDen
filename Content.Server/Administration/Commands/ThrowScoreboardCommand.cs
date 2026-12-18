@@ -10,7 +10,7 @@ using Robust.Shared.Console;
 namespace Content.Server.Administration.Commands;
 
 [AdminCommand(AdminFlags.VarEdit)]
-public sealed partial class ThrowScoreboardCommand : IConsoleCommand
+public sealed class ThrowScoreboardCommand : IConsoleCommand
 {
     public string Command => "throwscoreboard";
 

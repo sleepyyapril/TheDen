@@ -29,7 +29,7 @@ using Content.Shared.CCVar;
 
 namespace Content.Client.DoAfter;
 
-public  DoAfterOverlay : Overlay
+public sealed class DoAfterOverlay : Overlay
 {
     private readonly IEntityManager _entManager;
     private readonly IGameTiming _timing;

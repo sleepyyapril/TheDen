@@ -9,7 +9,7 @@ using Robust.Shared.Containers;
 
 namespace Content.Shared._Goobstation.Factory;
 
-public sealed partial class StorageBinSystem : EntitySystem
+public sealed class StorageBinSystem : EntitySystem
 {
     [Dependency] private readonly AutomationFilterSystem _filter = default!;
     [Dependency] private readonly SharedDeviceLinkSystem _device = default!;

@@ -13,7 +13,7 @@ using System.Numerics;
 namespace Content.Goobstation.UIKit.UserInterface.Controls;
 
 [Virtual]
-public  CustomOutputPanel : Control
+public sealed class CustomOutputPanel : Control
 {
     [Dependency] private readonly MarkupTagManager _tagManager = default!;
     [Dependency] private readonly IEntityManager _entManager = default!;

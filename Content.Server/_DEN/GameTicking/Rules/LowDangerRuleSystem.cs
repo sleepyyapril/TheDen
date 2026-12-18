@@ -27,7 +27,7 @@ namespace Content.Server._DEN.GameTicking.Rules;
 /// <summary>
 /// This handles the Low Danger rule.
 /// </summary>
-public sealed partial class LowDangerRuleSystem : GameRuleSystem<LowDangerRuleComponent>
+public sealed class LowDangerRuleSystem : GameRuleSystem<LowDangerRuleComponent>
 {
     [Dependency] private readonly IPrototypeManager _prototypeManager = default!;
     [Dependency] private readonly IAdminLogManager _adminLogger = default!;

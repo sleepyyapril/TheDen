@@ -13,7 +13,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Server._DEN.Chemistry.EntitySystems;
 
-public sealed partial class ReplaceSolutionSystem : SharedReplaceSolutionSystem
+public sealed class ReplaceSolutionSystem : SharedReplaceSolutionSystem
 {
     [Dependency] private readonly IPrototypeManager _protoMan = default!;
     [Dependency] private readonly SharedSolutionContainerSystem _solutionContainer = default!;

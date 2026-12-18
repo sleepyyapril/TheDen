@@ -31,7 +31,7 @@ using Robust.Server.GameObjects;
 namespace Content.Server.Administration.Commands;
 
 [AdminCommand(AdminFlags.Fun)]
-public sealed partial class OpenExplosionEui : IConsoleCommand
+public sealed class OpenExplosionEui : IConsoleCommand
 {
     public string Command => "explosionui";
     public string Description => "Opens a window for easy access to station destruction";
@@ -53,7 +53,7 @@ public sealed partial class OpenExplosionEui : IConsoleCommand
 }
 
 [AdminCommand(AdminFlags.Fun)] // for the admin. Not so much for anyone else.
-public sealed partial class ExplosionCommand : IConsoleCommand
+public sealed class ExplosionCommand : IConsoleCommand
 {
     public string Command => "explosion";
     public string Description => "Train go boom";

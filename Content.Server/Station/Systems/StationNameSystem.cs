@@ -10,7 +10,7 @@ namespace Content.Server.Station.Systems;
 /// <summary>
 /// This handles naming stations.
 /// </summary>
-public sealed partial class StationNameSystem : EntitySystem
+public sealed class StationNameSystem : EntitySystem
 {
     [Dependency] private readonly StationSystem _station = default!;
 

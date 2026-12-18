@@ -36,7 +36,7 @@ using Robust.Shared.Player;
 namespace Content.Server.Mind.Commands;
 
 [AdminCommand(AdminFlags.VarEdit)]
-public sealed partial class RenameCommand : IConsoleCommand
+public sealed class RenameCommand : IConsoleCommand
 {
     [Dependency] private readonly IEntityManager _entManager = default!;
     [Dependency] private readonly IPlayerManager _playerManager = default!;

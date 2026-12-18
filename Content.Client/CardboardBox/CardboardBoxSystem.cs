@@ -19,7 +19,7 @@ using Robust.Client.GameObjects;
 
 namespace Content.Client.CardboardBox;
 
-public  CardboardBoxSystem : SharedCardboardBoxSystem
+public sealed class CardboardBoxSystem : SharedCardboardBoxSystem
 {
     [Dependency] private readonly EntityLookupSystem _entityLookup = default!;
     [Dependency] private readonly TransformSystem _transform = default!;
