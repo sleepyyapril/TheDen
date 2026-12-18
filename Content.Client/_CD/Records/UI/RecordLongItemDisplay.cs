@@ -40,7 +40,7 @@ public sealed partial class RecordLongItemDisplay : BoxContainer
     private readonly Label _shortContents = new() { Visible = true, Align = Label.AlignMode.Right };
     private readonly RichTextLabel _longContents = new() { HorizontalExpand = true };
 
-    public partial recordLongItemDisplay()
+    public RecordLongItemDisplay()
     {
         Orientation = LayoutOrientation.Vertical;
         _firstRow.AddChild(_titleLabel);

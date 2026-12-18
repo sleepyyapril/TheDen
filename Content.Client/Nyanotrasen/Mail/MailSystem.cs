@@ -33,7 +33,6 @@ namespace Content.Client.Mail;
 public sealed partial class MailJobVisualizerSystem : VisualizerSystem<MailComponent>
 {
     [Dependency] private readonly IPrototypeManager _prototypeManager = default!;
-    [Dependency] private readonly SpriteSystem _stateManager = default!;
     [Dependency] private readonly SpriteSystem _spriteSystem = default!;
     [Dependency] private readonly SharedAppearanceSystem _appearanceSystem = default!;
 

@@ -382,7 +382,7 @@ public sealed partial class CargoSystem
         if (!HasComp<StationCargoOrderDatabaseComponent>(args.Station)) // No cargo, L
             return;
 
-        if (_cfgManager.GetCVar(CCVars.GridFill) && _cfg.GetCVar(CargoCVars.CreateCargoMap))
+        if (_cfgManager.GetCVar(CCVars.GridFill) && _cfgManager.GetCVar(CargoCVars.CreateCargoMap))
             SetupTradePost();
     }
 

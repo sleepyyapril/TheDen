@@ -30,7 +30,8 @@ public sealed partial class ParticleAcceleratorSystem
 {
     [Dependency] private readonly IAdminManager _adminManager = default!;
     [Dependency] private readonly SharedAudioSystem _audio = default!;
-    [Dependency] private readonly IGameTiming _timing = default!;
+
+    private readonly SoundSpecifier _adminAlarm = new SoundPathSpecifier("/Audio/Misc/adminlarm.ogg");
 
     private void InitializeControlBoxSystem()
     {
@@ -186,16 +187,16 @@ public sealed partial class ParticleAcceleratorSystem
             if (strength >= alertMinPowerState)
             {
                 var pos = Transform(uid);
-                if (_timing.CurTime > comp.EffectCooldown)
+                if (_gameTiming.CurTime > comp.EffectCooldown)
                 {
                     _chat.SendAdminAlert(player, Loc.GetString("particle-accelerator-admin-power-strength-warning",
                         ("machine", ToPrettyString(uid)),
                         ("powerState", strength),
                         ("coordinates", pos.Coordinates)));
-                    _audio.PlayGlobal("/Audio/Misc/adminlarm.ogg",
+                    _audio.PlayGlobal(_adminAlarm,
                         Filter.Empty().AddPlayers(_adminManager.ActiveAdmins), false,
                         AudioParams.Default.WithVolume(-8f));
-                    comp.EffectCooldown = _timing.CurTime + comp.CooldownDuration;
+                    comp.EffectCooldown = _gameTiming.CurTime + comp.CooldownDuration;
                 }
             }
         }

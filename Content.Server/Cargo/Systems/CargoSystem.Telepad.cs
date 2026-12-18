@@ -78,7 +78,7 @@ public sealed partial class CargoSystem
                 tele.CurrentOrders.Add(args.Order);
             }
 
-            tele.NextTeleport = _gameTiming.CurTime + tele.Delay;
+            tele.NextTeleport = _timing.CurTime + tele.Delay;
             args.Handled = true;
             args.FulfillmentEntity = uid;
             return; // okay the return is important. noted.
@@ -111,7 +111,7 @@ public sealed partial class CargoSystem
             if (comp.CurrentState == CargoTelepadState.Unpowered)
             {
                 comp.CurrentState = CargoTelepadState.Idle;
-                comp.NextTeleport = _gameTiming.CurTime + comp.Delay;
+                comp.NextTeleport = _timing.CurTime + comp.Delay;
                 _appearance.SetData(uid, CargoTelepadVisuals.State, CargoTelepadState.Idle, appearance);
                 continue;
             }

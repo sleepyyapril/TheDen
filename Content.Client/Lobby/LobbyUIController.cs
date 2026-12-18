@@ -59,7 +59,6 @@ public sealed partial class LobbyUIController : UIController, IOnStateEntered<Lo
     [Dependency] private readonly JobRequirementsManager _requirements = default!;
     [Dependency] private readonly MarkingManager _markings = default!;
     [Dependency] private readonly IRobustRandom _random = default!;
-    [Dependency] private readonly JobRequirementsManager _jobRequirements = default!;
     [Dependency] private readonly ILogManager _logManager = default!;
     [UISystemDependency] private readonly HumanoidAppearanceSystem _humanoid = default!;
     [UISystemDependency] private readonly ClientInventorySystem _inventory = default!;
@@ -353,8 +352,8 @@ public sealed partial class LobbyUIController : UIController, IOnStateEntered<Lo
         _loadouts.ApplyCharacterLoadout(dummy,
             job,
             profile,
-            _jobRequirements.GetRawPlayTimeTrackers(),
-            _jobRequirements.IsWhitelisted(),
+            _requirements.GetRawPlayTimeTrackers(),
+            _requirements.IsWhitelisted(),
             out _,
             player: _playerManager.LocalSession);
     }

@@ -17,6 +17,10 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later AND MIT
 
 using Content.Client.Gameplay;
+using Content.Client.Mapping;
+using Content.Client.UserInterface.Controls;
+using Content.Client.UserInterface.Systems.Guidebook;
+using Content.Client.UserInterface.Systems.Info;
 using Content.Shared.CCVar;
 using JetBrains.Annotations;
 using Robust.Client.Console;
@@ -43,7 +47,7 @@ public sealed partial class EscapeUIController : UIController, IOnStateEntered<G
 
     private Options.UI.EscapeMenu? _escapeWindow;
 
-    private Robust.Client.UserInterface.Controls.MenuBar.MenuButton? EscapeButton => UIManager.GetActiveUIWidgetOrNull<MenuBar.Widgets.GameTopMenuBar>()?.EscapeButton;
+    private MenuButton? EscapeButton => UIManager.GetActiveUIWidgetOrNull<MenuBar.Widgets.GameTopMenuBar>()?.EscapeButton;
 
     public void UnloadButton()
     {

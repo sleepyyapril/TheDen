@@ -37,10 +37,6 @@ namespace Content.Server.GameTicking
         private DateTime _roundStartDateTime;
 
         /// <summary>
-        ///     For access to CVars in status responses.
-        /// </summary>
-        [Dependency] private readonly IConfigurationManager _cfg = default!;
-        /// <summary>
         ///     For access to the round ID in status responses.
         /// </summary>
         [Dependency] private readonly SharedGameTicker _gameTicker = default!;
@@ -64,14 +60,14 @@ namespace Content.Server.GameTicking
                 jObject["round_id"] = _gameTicker.RoundId;
                 jObject["players"] = _joinQueue.ActualPlayersCount;
                 jObject["characters"] = PlayersJoinedRoundNormally;
-                jObject["soft_max_players"] = _cfg.GetCVar(CCVars.SoftMaxPlayers);
-                jObject["panic_bunker"] = _cfg.GetCVar(CCVars.PanicBunkerEnabled);
+                jObject["soft_max_players"] = _configurationManager.GetCVar(CCVars.SoftMaxPlayers);
+                jObject["panic_bunker"] = _configurationManager.GetCVar(CCVars.PanicBunkerEnabled);
 
                 /*
                  * TODO: Remove baby jail code once a more mature gateway process is established. This code is only being issued as a stopgap to help with potential tiding in the immediate future.
                  */
 
-                jObject["baby_jail"] = _cfg.GetCVar(CCVars.BabyJailEnabled);
+                jObject["baby_jail"] = _configurationManager.GetCVar(CCVars.BabyJailEnabled);
                 jObject["run_level"] = (int) _runLevel;
                 if (preset != null)
                     jObject["preset"] = Loc.GetString(preset.ModeTitle);

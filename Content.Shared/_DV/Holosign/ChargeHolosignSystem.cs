@@ -35,7 +35,6 @@ public sealed partial class ChargeHolosignSystem : EntitySystem
     [Dependency] private readonly SharedTransformSystem _transform = default!;
     [Dependency] private readonly SharedEmitSoundSystem _sound = default!;
     [Dependency] private readonly SharedDoAfterSystem _doAfterSystem = default!; // DEN: Sign placement doafters.
-    [Dependency] private readonly SharedTransformSystem _xforms = default!; // DEN: Sign placement doafters.
 
     private HashSet<Entity<IComponent>> _signs = new();
 
@@ -90,9 +89,9 @@ public sealed partial class ChargeHolosignSystem : EntitySystem
             else
             {
                 TryPlaceSign(
-                    (ent, ent, charges), 
-                    args.User, 
-                    _xforms.ToMapCoordinates(args.ClickLocation.SnapToGrid(EntityManager)));
+                    (ent, ent, charges),
+                    args.User,
+                    _transform.ToMapCoordinates(args.ClickLocation.SnapToGrid(EntityManager)));
             }
             // DEN End
         }
@@ -118,7 +117,7 @@ public sealed partial class ChargeHolosignSystem : EntitySystem
                     EntityManager,
                     args.User,
                     ent.Comp1.PlaceTime,
-                    new SignPlaceActionEvent(_xforms.ToMapCoordinates(args.ClickLocation.SnapToGrid(EntityManager))),
+                    new SignPlaceActionEvent(_transform.ToMapCoordinates(args.ClickLocation.SnapToGrid(EntityManager))),
                     ent.Owner,
                     used: ent.Owner)
             {
@@ -131,14 +130,14 @@ public sealed partial class ChargeHolosignSystem : EntitySystem
     {
         if (args.Cancelled)
             return;
-        
+
         if (!TryComp<LimitedChargesComponent>(ent, out var charges))
             return;
 
         TryPlaceSign((ent, ent.Comp, charges), args.User, args.Location);
     }
     // DEN End
-    
+
     public bool TryPlaceSign(Entity<ChargeHolosignProjectorComponent, LimitedChargesComponent> ent, EntityUid user, MapCoordinates location) // DEN: Change arguments to not take ranged event.
     {
         if (!_charges.TryUseCharge((ent, ent.Comp2)))

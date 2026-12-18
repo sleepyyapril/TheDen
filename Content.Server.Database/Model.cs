@@ -51,9 +51,6 @@ using Content.Shared.Clothing.Loadouts.Systems;
 using Content.Shared.Database;
 using Microsoft.EntityFrameworkCore;
 using NpgsqlTypes;
-using Robust.Shared.Prototypes;
-using Robust.Shared.Serialization.Manager.Attributes;
-
 
 namespace Content.Server.Database
 {

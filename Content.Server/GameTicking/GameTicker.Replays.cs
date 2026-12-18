@@ -43,7 +43,7 @@ public sealed partial class GameTicker
     {
         try
         {
-            if (!_cfg.GetCVar(CCVars.ReplayAutoRecord))
+            if (!_configurationManager.GetCVar(CCVars.ReplayAutoRecord))
                 return;
 
             if (_replays.IsRecording)
@@ -56,7 +56,7 @@ public sealed partial class GameTicker
 
             var finalPath = GetAutoReplayPath();
             var recordPath = finalPath;
-            var tempDir = _cfg.GetCVar(CCVars.ReplayAutoRecordTempDir);
+            var tempDir = _configurationManager.GetCVar(CCVars.ReplayAutoRecordTempDir);
             ResPath? moveToPath = null;
 
             // Set the round end player and text back to null to prevent it from writing the previous round's data.
@@ -65,7 +65,7 @@ public sealed partial class GameTicker
 
             if (!string.IsNullOrEmpty(tempDir))
             {
-                var baseReplayPath = new ResPath(_cfg.GetCVar(CVars.ReplayDirectory)).ToRootedPath();
+                var baseReplayPath = new ResPath(_configurationManager.GetCVar(CVars.ReplayDirectory)).ToRootedPath();
                 moveToPath = baseReplayPath / finalPath;
 
                 var fileName = finalPath.Filename;
@@ -145,7 +145,7 @@ public sealed partial class GameTicker
 
     private ResPath GetAutoReplayPath()
     {
-        var cfgValue = _cfg.GetCVar(CCVars.ReplayAutoRecordName);
+        var cfgValue = _configurationManager.GetCVar(CCVars.ReplayAutoRecordName);
 
         var time = DateTime.UtcNow;
 

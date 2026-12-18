@@ -18,15 +18,12 @@ namespace Content.Server.Bed.Cryostorage;
 // Extend the CryostorageSystem to handle client-sided options related to receiving Cryosleep Announcements
 public sealed partial class CryostorageSystem : SharedCryostorageSystem
 {
-    [Dependency] private readonly StationSystem _stationSystem = default!;
     [Dependency] private readonly IAdminLogManager _adminLogger = default!;
 
     partial void InitializeIgnoreMessage() => SubscribeNetworkEvent<IgnoreCryoMessage>(OnIgnoreRequest);
 
     private void OnIgnoreRequest(IgnoreCryoMessage msg, EntitySessionEventArgs args)
     {
-        Logger.Info("Got ignore request!");
-
         var senderSession = args.SenderSession;
 
         // Whoever sent this actually has a character.
@@ -52,7 +49,7 @@ public sealed partial class CryostorageSystem : SharedCryostorageSystem
             ("sender", sender),
             ("message", FormattedMessage.EscapeText(message)));
 
-        var station = _stationSystem.GetOwningStation(source);
+        var station = _station.GetOwningStation(source);
         // Can't send an announcement with no station.
         if (station == null)
             return;
@@ -60,7 +57,7 @@ public sealed partial class CryostorageSystem : SharedCryostorageSystem
         if (!EntityManager.TryGetComponent<StationDataComponent>(station, out var stationDataComp))
             return;
 
-        var filter = _stationSystem.GetInStation(stationDataComp);
+        var filter = _station.GetInStation(stationDataComp);
         filter.RemoveWhereAttachedEntity(ent => HasComp<IgnoringCryoMessagesComponent>(ent));
 
         _chatManager.ChatMessageToManyFiltered(filter, ChatChannel.Radio, message, wrappedMessage, source, false, true, null);

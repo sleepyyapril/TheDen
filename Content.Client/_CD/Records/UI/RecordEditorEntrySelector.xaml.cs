@@ -25,7 +25,7 @@ public sealed partial class RecordEditorEntrySelector : Control
     private readonly RecordEntryViewPopup _entryViewPopup = new();
     private int _editIdx;
 
-    public partial recordEditorEntrySelector()
+    public RecordEditorEntrySelector()
     {
         RobustXamlLoader.Load(this);
 
@@ -132,7 +132,7 @@ public sealed partial class RecordEditorEntrySelector : Control
     {
         public List<PlayerProvidedCharacterRecords.RecordEntry> Entries { get; private set; }
 
-        public partial recordEditorEntryUpdateArgs(List<PlayerProvidedCharacterRecords.RecordEntry> entries)
+        public RecordEditorEntryUpdateArgs(List<PlayerProvidedCharacterRecords.RecordEntry> entries)
         {
             Entries = entries;
         }

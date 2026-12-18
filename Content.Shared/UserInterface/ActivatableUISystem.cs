@@ -35,7 +35,6 @@ public sealed partial class ActivatableUISystem : EntitySystem
     [Dependency] private readonly SharedUserInterfaceSystem _uiSystem = default!;
     [Dependency] private readonly SharedPopupSystem _popupSystem = default!;
     [Dependency] private readonly SharedHandsSystem _hands = default!;
-    [Dependency] private readonly EntityWhitelistSystem _whitelistSystem = default!;
 
     public override void Initialize()
     {
@@ -129,8 +128,8 @@ public sealed partial class ActivatableUISystem : EntitySystem
         if (!args.CanAccess)
             return false;
 
-        if (_whitelistSystem.IsWhitelistFail(component.RequiredItems, args.Using ?? default)
-            || _whitelistSystem.IsWhitelistFail(component.UserWhitelist, args.User))
+        if (_entityWhitelist.IsWhitelistFail(component.RequiredItems, args.Using ?? default)
+            || _entityWhitelist.IsWhitelistFail(component.UserWhitelist, args.User))
             return false;
 
         if (component.RequiresComplex)
@@ -187,8 +186,8 @@ public sealed partial class ActivatableUISystem : EntitySystem
         if (component.VerbOnly)
             return;
 
-        if (_whitelistSystem.IsWhitelistFailOrNull(component.RequiredItems, args.Used) ||
-            !_whitelistSystem.IsWhitelistFail(component.UserWhitelist, args.User))
+        if (_entityWhitelist.IsWhitelistFailOrNull(component.RequiredItems, args.Used) ||
+            !_entityWhitelist.IsWhitelistFail(component.UserWhitelist, args.User))
             return;
 
         args.Handled = InteractUI(args.User, uid, component);
