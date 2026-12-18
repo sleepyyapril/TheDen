@@ -15,5 +15,5 @@ namespace Content.Shared.Shipyard.Prototypes;
 public sealed partial class VesselCategoryPrototype : IPrototype
 {
     [ViewVariables, IdDataField]
-    public string ID { get; } = default!;
+    public string ID { get; private set; } = default!;
 }

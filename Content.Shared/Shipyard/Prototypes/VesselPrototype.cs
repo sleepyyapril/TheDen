@@ -13,7 +13,7 @@ namespace Content.Shared.Shipyard.Prototypes;
 public sealed partial class VesselPrototype : IPrototype
 {
     [ViewVariables, IdDataField]
-    public string ID { get; } = default!;
+    public string ID { get; private set; } = default!;
 
     /// <summary>
     /// Already localized name of the vessel.

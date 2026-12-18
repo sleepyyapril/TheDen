@@ -15,5 +15,5 @@ namespace Content.Shared.Players.PlayTimeTracking;
 [Prototype("playTimeTracker")]
 public sealed partial class PlayTimeTrackerPrototype : IPrototype
 {
-    [IdDataField] public string ID { get; } = default!;
+    [IdDataField] public string ID { get; private set; } = default!;
 }

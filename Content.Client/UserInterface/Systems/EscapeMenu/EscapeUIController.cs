@@ -17,25 +17,21 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later AND MIT
 
 using Content.Client.Gameplay;
-using Content.Client.Mapping;
-using Content.Client.UserInterface.Controls;
-using Content.Client.UserInterface.Systems.Guidebook;
-using Content.Client.UserInterface.Systems.Info;
 using Content.Shared.CCVar;
 using JetBrains.Annotations;
 using Robust.Client.Console;
 using Robust.Client.UserInterface;
 using Robust.Client.UserInterface.Controllers;
+using Robust.Client.UserInterface.Controls;
 using Robust.Shared.Configuration;
 using Robust.Shared.Input;
 using Robust.Shared.Input.Binding;
 using Robust.Shared.Utility;
-using static Robust.Client.UserInterface.Controls.BaseButton;
 
 namespace Content.Client.UserInterface.Systems.EscapeMenu;
 
 [UsedImplicitly]
-public  EscapeUIController : UIController, IOnStateEntered<GameplayState>, IOnStateExited<GameplayState>, IOnStateEntered<MappingState>, IOnStateExited<MappingState>
+public sealed partial class EscapeUIController : UIController, IOnStateEntered<GameplayState>, IOnStateExited<GameplayState>, IOnStateEntered<MappingState>, IOnStateExited<MappingState>
 {
     [Dependency] private readonly IClientConsoleHost _console = default!;
     [Dependency] private readonly IUriOpener _uri = default!;
@@ -47,7 +43,7 @@ public  EscapeUIController : UIController, IOnStateEntered<GameplayState>, IOnSt
 
     private Options.UI.EscapeMenu? _escapeWindow;
 
-    private MenuButton? EscapeButton => UIManager.GetActiveUIWidgetOrNull<MenuBar.Widgets.GameTopMenuBar>()?.EscapeButton;
+    private Robust.Client.UserInterface.Controls.MenuBar.MenuButton? EscapeButton => UIManager.GetActiveUIWidgetOrNull<MenuBar.Widgets.GameTopMenuBar>()?.EscapeButton;
 
     public void UnloadButton()
     {
@@ -209,7 +205,7 @@ public  EscapeUIController : UIController, IOnStateEntered<GameplayState>, IOnSt
         CommandBinds.Unregister<EscapeUIController>();
     }
 
-    private void EscapeButtonOnOnPressed(ButtonEventArgs obj)
+    private void EscapeButtonOnOnPressed(BaseButton.ButtonEventArgs obj)
     {
         ToggleWindow();
     }

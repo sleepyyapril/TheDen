@@ -31,7 +31,7 @@ public sealed partial class InteractionVerbPrototype : IPrototype, IInheritingPr
     public bool Abstract { get; private set; }
 
     [IdDataField]
-    public string ID { get; } = default!;
+    public string ID { get; private set; } = default!;
 
     // Locale getters
     public string Name => Loc.TryGetString($"interaction-{ID}-name", out var loc) ? loc : ID;

@@ -122,7 +122,7 @@ namespace Content.Shared.Cargo.Prototypes
         /// This deos not affect "forced orders", such as the cargo gifts gamerule.
         /// </summary>
         [DataField]
-        public HashSet<string>? ExcludedServers { get; } = null;
+        public HashSet<string>? ExcludedServers { get; private set; } = null;
 
         // End DEN
     }

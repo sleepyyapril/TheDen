@@ -27,7 +27,7 @@ namespace Content.Server.GuideGenerator;
 public sealed partial class ReagentEntry
 {
     [JsonPropertyName("id")]
-    public string Id { get; }
+    public string ID { get; private set; }
 
     [JsonPropertyName("name")]
     public string Name { get; }
@@ -65,7 +65,7 @@ public sealed partial class ReagentEntry
 public sealed partial class ReactionEntry
 {
     [JsonPropertyName("id")]
-    public string Id { get; }
+    public string ID { get; private set; }
 
     [JsonPropertyName("name")]
     public string Name { get; }
