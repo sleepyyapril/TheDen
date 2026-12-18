@@ -22,7 +22,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Server.Nutrition.EntitySystems;
 
-public sealed class FoodGuideDataSystem : SharedFoodGuideDataSystem
+public sealed partial class FoodGuideDataSystem : SharedFoodGuideDataSystem
 {
     public static readonly ProtoId<ReagentPrototype>[] ReagentWhitelist =
     [

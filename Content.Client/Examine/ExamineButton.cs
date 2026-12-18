@@ -22,7 +22,7 @@ namespace Content.Client.Examine;
 ///     Buttons that show up in the examine tooltip to specify more detailed
 ///     ways to examine an item.
 /// </summary>
-public sealed class ExamineButton : ContainerButton
+public  ExamineButton : ContainerButton
 {
     public const string StyleClassExamineButton = "examine-button";
 

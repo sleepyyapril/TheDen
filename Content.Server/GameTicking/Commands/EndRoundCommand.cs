@@ -15,7 +15,7 @@ using Robust.Shared.Console;
 namespace Content.Server.GameTicking.Commands
 {
     [AdminCommand(AdminFlags.Round)]
-    sealed class EndRoundCommand : IConsoleCommand
+    sealed partial class EndRoundCommand : IConsoleCommand
     {
         public string Command => "endround";
         public string Description => "Ends the round and moves the server to PostRound.";

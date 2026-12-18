@@ -16,7 +16,7 @@ public enum ShipyardConsoleUiKey : byte
 }
 
 [Serializable, NetSerializable]
-public sealed class ShipyardConsoleState : BoundUserInterfaceState
+public sealed partial class ShipyardConsoleState : BoundUserInterfaceState
 {
     public readonly int Balance;
 
@@ -30,7 +30,7 @@ public sealed class ShipyardConsoleState : BoundUserInterfaceState
 /// Ask the server to purchase a vessel.
 /// </summary>
 [Serializable, NetSerializable]
-public sealed class ShipyardConsolePurchaseMessage : BoundUserInterfaceMessage
+public sealed partial class ShipyardConsolePurchaseMessage : BoundUserInterfaceMessage
 {
     public readonly ProtoId<VesselPrototype> Vessel;
 

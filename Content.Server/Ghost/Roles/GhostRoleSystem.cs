@@ -898,7 +898,7 @@ public sealed partial class GhostRoleSystem : EntitySystem // Converted to parti
 }
 
 [AnyCommand]
-public sealed class GhostRoles : IConsoleCommand
+public sealed partial class GhostRoles : IConsoleCommand
 {
     public string Command => "ghostroles";
     public string Description => "Opens the ghost role request window.";

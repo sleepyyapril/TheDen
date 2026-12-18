@@ -17,7 +17,7 @@ using Robust.Shared.Console;
 namespace Content.Client.Commands;
 
 [AnyCommand]
-public sealed class ToggleOutlineCommand : LocalizedCommands
+public  ToggleOutlineCommand : LocalizedCommands
 {
     [Dependency] private readonly IConfigurationManager _configurationManager = default!;
 

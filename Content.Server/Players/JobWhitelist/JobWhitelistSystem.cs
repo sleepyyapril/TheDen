@@ -15,7 +15,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Server.Players.JobWhitelist;
 
-public sealed class JobWhitelistSystem : EntitySystem
+public sealed partial class JobWhitelistSystem : EntitySystem
 {
     [Dependency] private readonly IConfigurationManager _config = default!;
     [Dependency] private readonly JobWhitelistManager _manager = default!;

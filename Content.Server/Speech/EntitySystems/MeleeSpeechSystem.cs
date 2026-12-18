@@ -16,7 +16,7 @@ using Robust.Shared.Player;
 
 namespace Content.Server.Speech.EntitySystems;
 
-public sealed class MeleeSpeechSystem : SharedMeleeSpeechSystem
+public sealed partial class MeleeSpeechSystem : SharedMeleeSpeechSystem
 {
     [Dependency] private readonly IAdminLogManager _adminLogger = default!;
     [Dependency] private readonly SharedActionsSystem _actionSystem = default!;

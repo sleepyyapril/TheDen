@@ -14,7 +14,7 @@ namespace Content.Client._DEN.Customization.Systems;
 /// <summary>
 /// Handles the user toggling whether they would like to see Cryo messages or not.
 /// </summary>
-public sealed class IgnoreCryoMessagesSystem : EntitySystem
+public  IgnoreCryoMessagesSystem : EntitySystem
 {
     [Dependency] private readonly IConfigurationManager _cfg = default!;
 

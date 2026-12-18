@@ -14,7 +14,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Server.AutoVote;
 
-public sealed class AutoVoteSystem : EntitySystem
+public sealed partial class AutoVoteSystem : EntitySystem
 {
     [Dependency] private readonly IConfigurationManager _cfg = null!;
     [Dependency] private readonly IGameTiming _timing = null!;

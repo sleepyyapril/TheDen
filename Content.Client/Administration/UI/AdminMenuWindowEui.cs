@@ -15,7 +15,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Client.Administration.UI
 {
-    public sealed class AdminAnnounceEui : BaseEui
+    public  AdminAnnounceEui : BaseEui
     {
         private readonly AdminAnnounceWindow _window;
 

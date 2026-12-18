@@ -13,7 +13,7 @@ using Robust.Shared.GameStates;
 
 namespace Content.Client.Atmos.EntitySystems;
 
-public sealed class AtmosphereSystem : SharedAtmosphereSystem
+public  AtmosphereSystem : SharedAtmosphereSystem
 {
     public override void Initialize()
     {

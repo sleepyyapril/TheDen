@@ -43,7 +43,7 @@ using Robust.Shared.Physics.Systems;
 
 namespace Content.Server.Nutrition.EntitySystems;
 
-public sealed class SliceableFoodSystem : EntitySystem
+public sealed partial class SliceableFoodSystem : EntitySystem
 {
     [Dependency] private readonly SharedSolutionContainerSystem _solutionContainer = default!;
     [Dependency] private readonly SharedAudioSystem _audio = default!;

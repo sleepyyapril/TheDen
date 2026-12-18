@@ -30,7 +30,7 @@ namespace Content.Client.Mail;
 ///     SecurityOfficer:
 ///     state: SecurityOfficer
 /// </remarks>
-public sealed class MailJobVisualizerSystem : VisualizerSystem<MailComponent>
+public  MailJobVisualizerSystem : VisualizerSystem<MailComponent>
 {
     [Dependency] private readonly IPrototypeManager _prototypeManager = default!;
     [Dependency] private readonly SpriteSystem _stateManager = default!;

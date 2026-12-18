@@ -160,5 +160,5 @@ public sealed partial class GameTicker
         return new ResPath(interpolated);
     }
 
-    private sealed record ReplayRecordState(ResPath? MoveToPath);
+    private sealed partial record ReplayRecordState(ResPath? MoveToPath);
 }

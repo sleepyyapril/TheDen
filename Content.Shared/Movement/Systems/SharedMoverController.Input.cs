@@ -549,7 +549,7 @@ namespace Content.Shared.Movement.Systems
             return (buttons & flag) == flag;
         }
 
-        private sealed class CameraRotateInputCmdHandler : InputCmdHandler
+        private sealed partial class CameraRotateInputCmdHandler : InputCmdHandler
         {
             private readonly SharedMoverController _controller;
             private readonly Angle _angle;
@@ -572,7 +572,7 @@ namespace Content.Shared.Movement.Systems
             }
         }
 
-        private sealed class CameraResetInputCmdHandler : InputCmdHandler
+        private sealed partial class CameraResetInputCmdHandler : InputCmdHandler
         {
             private readonly SharedMoverController _controller;
 
@@ -593,7 +593,7 @@ namespace Content.Shared.Movement.Systems
             }
         }
 
-        private sealed class MoverDirInputCmdHandler : InputCmdHandler
+        private sealed partial class MoverDirInputCmdHandler : InputCmdHandler
         {
             private readonly SharedMoverController _controller;
             private readonly Direction _dir;
@@ -613,7 +613,7 @@ namespace Content.Shared.Movement.Systems
             }
         }
 
-        private sealed class WalkInputCmdHandler : InputCmdHandler
+        private sealed partial class WalkInputCmdHandler : InputCmdHandler
         {
             private SharedMoverController _controller;
 
@@ -631,7 +631,7 @@ namespace Content.Shared.Movement.Systems
             }
         }
 
-        private sealed class ShuttleInputCmdHandler : InputCmdHandler
+        private sealed partial class ShuttleInputCmdHandler : InputCmdHandler
         {
             private readonly SharedMoverController _controller;
             private readonly ShuttleButtons _button;

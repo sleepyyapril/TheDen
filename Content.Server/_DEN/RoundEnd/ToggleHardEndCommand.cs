@@ -9,7 +9,7 @@ using Robust.Shared.Console;
 namespace Content.Server.RoundEnd;
 
 [AdminCommand(AdminFlags.Admin)]
-public sealed class ToggleHardEndCommand : IConsoleCommand
+public sealed partial class ToggleHardEndCommand : IConsoleCommand
 {
     public string Command { get; } = "togglehardend";
     public string Description { get; } = "Toggles whether or not recall should be allowed after hard end is reached.";

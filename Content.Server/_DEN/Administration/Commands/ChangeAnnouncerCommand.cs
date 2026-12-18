@@ -14,7 +14,7 @@ using Robust.Shared.Utility;
 namespace Content.Server._DEN.Administration.Commands;
 
 [AdminCommand(AdminFlags.Round)]
-public sealed class ChangeAnnouncerCommand : IConsoleCommand
+public sealed partial class ChangeAnnouncerCommand : IConsoleCommand
 {
     [Dependency] private readonly IEntitySystemManager _entitySystem = default!;
     [Dependency] private readonly IPrototypeManager _prototype = default!;

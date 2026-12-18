@@ -595,7 +595,7 @@ namespace Content.Client.Chemistry.UI
         }
     }
 
-    public sealed class ReagentButton : Button
+    public  ReagentButton : Button
     {
         public bool IsBuffer = true;
         public ReagentId Id { get; set; }

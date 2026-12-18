@@ -90,7 +90,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Server.Disposal.Unit.EntitySystems;
 
-public sealed class DisposalUnitSystem : SharedDisposalUnitSystem
+public sealed partial class DisposalUnitSystem : SharedDisposalUnitSystem
 {
     [Dependency] private readonly IAdminLogManager _adminLogger = default!;
     [Dependency] private readonly ActionBlockerSystem _actionBlockerSystem = default!;
@@ -839,7 +839,7 @@ public sealed class DisposalUnitSystem : SharedDisposalUnitSystem
 /// Sent before the disposal unit flushes it's contents.
 /// Allows adding tags for sorting and preventing the disposal unit from flushing.
 /// </summary>
-public sealed class DisposalUnitUIStateUpdatedEvent : EntityEventArgs
+public sealed partial class DisposalUnitUIStateUpdatedEvent : EntityEventArgs
 {
     public SharedDisposalUnitComponent.DisposalUnitBoundUserInterfaceState State;
 
@@ -853,7 +853,7 @@ public sealed class DisposalUnitUIStateUpdatedEvent : EntityEventArgs
 /// Sent before the disposal unit flushes it's contents.
 /// Allows adding tags for sorting and preventing the disposal unit from flushing.
 /// </summary>
-public sealed class BeforeDisposalFlushEvent : CancellableEntityEventArgs
+public sealed partial class BeforeDisposalFlushEvent : CancellableEntityEventArgs
 {
     public readonly List<string> Tags = new();
 }

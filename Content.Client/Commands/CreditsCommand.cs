@@ -15,7 +15,7 @@ using Robust.Shared.Console;
 namespace Content.Client.Commands;
 
 [UsedImplicitly, AnyCommand]
-public sealed class CreditsCommand : LocalizedCommands
+public  CreditsCommand : LocalizedCommands
 {
     public override string Command => "credits";
 

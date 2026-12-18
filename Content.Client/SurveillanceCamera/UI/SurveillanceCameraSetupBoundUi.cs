@@ -12,7 +12,7 @@ using Robust.Client.GameObjects;
 
 namespace Content.Client.SurveillanceCamera.UI;
 
-public sealed class SurveillanceCameraSetupBoundUi : BoundUserInterface
+public  SurveillanceCameraSetupBoundUi : BoundUserInterface
 {
     [ViewVariables]
     private readonly SurveillanceCameraSetupUiKey _type;

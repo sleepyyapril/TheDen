@@ -4,7 +4,7 @@ using Content.Shared.Atmos;
 namespace Content.Shared._Funkystation.Atmos.Components;
 
 [Serializable, NetSerializable]
-public sealed class HFRConsoleBoundInterfaceState : BoundUserInterfaceState
+public sealed partial class HFRConsoleBoundInterfaceState : BoundUserInterfaceState
 {
     public readonly bool IsActive;
     public readonly bool IsCooling;
@@ -124,95 +124,95 @@ public enum HFRConsoleUiKey
 }
 
 [Serializable, NetSerializable]
-public sealed class HFRConsoleTogglePowerMessage : BoundUserInterfaceMessage
+public sealed partial class HFRConsoleTogglePowerMessage : BoundUserInterfaceMessage
 {
 }
 
 [Serializable, NetSerializable]
-public sealed class HFRConsoleToggleCoolingMessage : BoundUserInterfaceMessage
+public sealed partial class HFRConsoleToggleCoolingMessage : BoundUserInterfaceMessage
 {
 }
 
 [Serializable, NetSerializable]
-public sealed class HFRConsoleToggleFuelInjectionMessage : BoundUserInterfaceMessage
+public sealed partial class HFRConsoleToggleFuelInjectionMessage : BoundUserInterfaceMessage
 {
 }
 
 [Serializable, NetSerializable]
-public sealed class HFRConsoleToggleModeratorInjectionMessage : BoundUserInterfaceMessage
+public sealed partial class HFRConsoleToggleModeratorInjectionMessage : BoundUserInterfaceMessage
 {
 }
 
 [Serializable, NetSerializable]
-public sealed class HFRConsoleSetFuelInputRateMessage : BoundUserInterfaceMessage
+public sealed partial class HFRConsoleSetFuelInputRateMessage : BoundUserInterfaceMessage
 {
     public readonly float Rate;
     public HFRConsoleSetFuelInputRateMessage(float rate) => Rate = rate;
 }
 
 [Serializable, NetSerializable]
-public sealed class HFRConsoleSetModeratorInputRateMessage : BoundUserInterfaceMessage
+public sealed partial class HFRConsoleSetModeratorInputRateMessage : BoundUserInterfaceMessage
 {
     public readonly float Rate;
     public HFRConsoleSetModeratorInputRateMessage(float rate) => Rate = rate;
 }
 
 [Serializable, NetSerializable]
-public sealed class HFRConsoleSelectRecipeMessage : BoundUserInterfaceMessage
+public sealed partial class HFRConsoleSelectRecipeMessage : BoundUserInterfaceMessage
 {
     public readonly string? RecipeId;
     public HFRConsoleSelectRecipeMessage(string? recipeId) => RecipeId = recipeId;
 }
 
 [Serializable, NetSerializable]
-public sealed class HFRConsoleSetHeatingConductorMessage : BoundUserInterfaceMessage
+public sealed partial class HFRConsoleSetHeatingConductorMessage : BoundUserInterfaceMessage
 {
     public readonly float Rate;
     public HFRConsoleSetHeatingConductorMessage(float rate) => Rate = rate;
 }
 
 [Serializable, NetSerializable]
-public sealed class HFRConsoleSetCoolingVolumeMessage : BoundUserInterfaceMessage
+public sealed partial class HFRConsoleSetCoolingVolumeMessage : BoundUserInterfaceMessage
 {
     public readonly int Rate;
     public HFRConsoleSetCoolingVolumeMessage(int rate) => Rate = rate;
 }
 
 [Serializable, NetSerializable]
-public sealed class HFRConsoleSetMagneticConstrictorMessage : BoundUserInterfaceMessage
+public sealed partial class HFRConsoleSetMagneticConstrictorMessage : BoundUserInterfaceMessage
 {
     public readonly float Rate;
     public HFRConsoleSetMagneticConstrictorMessage(float rate) => Rate = rate;
 }
 
 [Serializable, NetSerializable]
-public sealed class HFRConsoleSetCurrentDamperMessage : BoundUserInterfaceMessage
+public sealed partial class HFRConsoleSetCurrentDamperMessage : BoundUserInterfaceMessage
 {
     public readonly float Rate;
     public HFRConsoleSetCurrentDamperMessage(float rate) => Rate = rate;
 }
 
 [Serializable, NetSerializable]
-public sealed class HFRConsoleToggleWasteRemoveMessage : BoundUserInterfaceMessage
+public sealed partial class HFRConsoleToggleWasteRemoveMessage : BoundUserInterfaceMessage
 {
 }
 
 [Serializable, NetSerializable]
-public sealed class HFRConsoleSetModeratorFilteringRateMessage : BoundUserInterfaceMessage
+public sealed partial class HFRConsoleSetModeratorFilteringRateMessage : BoundUserInterfaceMessage
 {
     public readonly float Rate;
     public HFRConsoleSetModeratorFilteringRateMessage(float rate) => Rate = rate;
 }
 
 [Serializable, NetSerializable]
-public sealed class HFRConsoleSetFilterGasesMessage : BoundUserInterfaceMessage
+public sealed partial class HFRConsoleSetFilterGasesMessage : BoundUserInterfaceMessage
 {
     public readonly HashSet<Gas> Gases;
     public HFRConsoleSetFilterGasesMessage(HashSet<Gas> gases) => Gases = new HashSet<Gas>(gases);
 }
 
 [Serializable, NetSerializable]
-public sealed class HFRConsoleUpdateReactorMessage : BoundUserInterfaceMessage
+public sealed partial class HFRConsoleUpdateReactorMessage : BoundUserInterfaceMessage
 {
     public readonly Dictionary<Gas, float> InternalFusionMoles;
     public readonly Dictionary<Gas, float> ModeratorInternalMoles;

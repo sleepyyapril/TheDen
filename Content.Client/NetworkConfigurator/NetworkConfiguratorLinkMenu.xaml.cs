@@ -167,7 +167,7 @@ public sealed partial class NetworkConfiguratorLinkMenu : FancyWindow
     ///  Draws lines between linked ports using bezier curve calculated with polynomial coefficients
     ///  See: https://youtu.be/jvPPXbo87ds?t=351
     /// </summary>
-    private sealed class LinksRender : Control
+    private  LinksRender : Control
     {
         public readonly List<(ProtoId<SourcePortPrototype>, ProtoId<SinkPortPrototype>)> Links = new();
         public readonly Dictionary<string, Button> SourceButtons = new();

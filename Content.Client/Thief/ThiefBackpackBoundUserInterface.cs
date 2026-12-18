@@ -13,7 +13,7 @@ using Robust.Client.UserInterface;
 namespace Content.Client.Thief;
 
 [UsedImplicitly]
-public sealed class ThiefBackpackBoundUserInterface : BoundUserInterface
+public  ThiefBackpackBoundUserInterface : BoundUserInterface
 {
     private ThiefBackpackMenu? _window;
 

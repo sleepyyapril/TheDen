@@ -12,7 +12,7 @@ namespace Content.Shared.ReadyManifest;
 
 
 [Serializable, NetSerializable]
-public sealed class RequestReadyManifestMessage : EntityEventArgs
+public sealed partial class RequestReadyManifestMessage : EntityEventArgs
 {
     public NetEntity Id { get; }
 
@@ -23,7 +23,7 @@ public sealed class RequestReadyManifestMessage : EntityEventArgs
 }
 
 [Serializable, NetSerializable]
-public sealed class ReadyManifestEuiState : EuiStateBase
+public sealed partial class ReadyManifestEuiState : EuiStateBase
 {
     public Dictionary<ProtoId<JobPrototype>, int> JobCounts { get; }
 

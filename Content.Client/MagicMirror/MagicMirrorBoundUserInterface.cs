@@ -14,7 +14,7 @@ using Robust.Client.UserInterface;
 
 namespace Content.Client.MagicMirror;
 
-public sealed class MagicMirrorBoundUserInterface : BoundUserInterface
+public  MagicMirrorBoundUserInterface : BoundUserInterface
 {
     [ViewVariables]
     private MagicMirrorWindow? _window;

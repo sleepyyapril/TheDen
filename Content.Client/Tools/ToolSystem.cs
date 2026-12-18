@@ -22,7 +22,7 @@ using SharedToolSystem = Content.Shared.Tools.Systems.SharedToolSystem;
 
 namespace Content.Client.Tools
 {
-    public sealed class ToolSystem : SharedToolSystem
+    public  ToolSystem : SharedToolSystem
     {
         public override void Initialize()
         {

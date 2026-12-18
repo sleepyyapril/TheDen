@@ -27,7 +27,7 @@ using Robust.Shared.Console;
 namespace Content.Server.Singularity
 {
     [AdminCommand(AdminFlags.Admin)]
-    public sealed class StartSingularityEngineCommand : IConsoleCommand
+    public sealed partial class StartSingularityEngineCommand : IConsoleCommand
     {
         public string Command => "startsingularityengine";
         public string Description => "Automatically turns on the particle accelerator and containment field emitters.";

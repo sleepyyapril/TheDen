@@ -14,7 +14,7 @@ namespace Content.Server.Maps;
 /// Toggles GridDragging on the system.
 /// </summary>
 [AdminCommand(AdminFlags.Fun)]
-public sealed class GridDraggingCommand : IConsoleCommand
+public sealed partial class GridDraggingCommand : IConsoleCommand
 {
     public string Command => SharedGridDraggingSystem.CommandName;
     public string Description => $"Allows someone with permissions to drag grids around.";

@@ -18,7 +18,7 @@ using Robust.Server.GameObjects;
 
 namespace Content.Server._Goobstation.Bingle;
 
-public sealed class BingleSystem : EntitySystem
+public sealed partial class BingleSystem : EntitySystem
 {
     [Dependency] private readonly SharedPopupSystem _popup = default!;
     [Dependency] private readonly PolymorphSystem _polymorph = default!;

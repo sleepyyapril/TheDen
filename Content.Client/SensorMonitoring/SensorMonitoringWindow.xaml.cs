@@ -186,7 +186,7 @@ public sealed partial class SensorMonitoringWindow : FancyWindow, IComputerWindo
         }
     }
 
-    private sealed class SensorData
+    private  SensorData
     {
         public string Name = "";
         public string Address = "";
@@ -195,14 +195,14 @@ public sealed partial class SensorMonitoringWindow : FancyWindow, IComputerWindo
         public readonly Dictionary<int, SensorStream> Streams = new();
     }
 
-    private sealed class SensorStream
+    private  SensorStream
     {
         public string Name = "";
         public SensorUnit Unit;
         public readonly Queue<SensorSample> Samples = new();
     }
 
-    private sealed class GraphView : Control
+    private  GraphView : Control
     {
         private readonly Queue<SensorSample> _samples;
         private readonly TimeSpan _startTime;
@@ -260,7 +260,7 @@ public sealed partial class SensorMonitoringWindow : FancyWindow, IComputerWindo
 }
 
 [UsedImplicitly]
-public sealed class
+public 
     SensorMonitoringConsoleBoundUserInterface : ComputerBoundUserInterface<SensorMonitoringWindow, ConsoleUIState>
 {
     public SensorMonitoringConsoleBoundUserInterface(EntityUid owner, Enum uiKey) : base(owner, uiKey)

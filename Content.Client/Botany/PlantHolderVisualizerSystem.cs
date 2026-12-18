@@ -11,7 +11,7 @@ using Robust.Client.GameObjects;
 
 namespace Content.Client.Botany;
 
-public sealed class PlantHolderVisualizerSystem : VisualizerSystem<PlantHolderVisualsComponent>
+public  PlantHolderVisualizerSystem : VisualizerSystem<PlantHolderVisualsComponent>
 {
     public override void Initialize()
     {

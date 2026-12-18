@@ -8,7 +8,7 @@ using Robust.Shared.Console;
 
 namespace Content.Client.Parallax.Commands;
 
-public sealed class ShowBiomeCommand : LocalizedCommands
+public  ShowBiomeCommand : LocalizedCommands
 {
     [Dependency] private readonly IOverlayManager _overlayMgr = default!;
 

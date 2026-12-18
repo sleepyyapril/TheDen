@@ -15,7 +15,7 @@ using Robust.Shared.Random;
 
 namespace Content.Server.StationEvents.Events;
 
-public sealed class ClericalErrorRule : StationEventSystem<ClericalErrorRuleComponent>
+public sealed partial class ClericalErrorRule : StationEventSystem<ClericalErrorRuleComponent>
 {
     [Dependency] private readonly StationRecordsSystem _stationRecords = default!;
 

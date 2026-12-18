@@ -261,7 +261,7 @@ public abstract class RadialMenuButtonBase : BaseButton
 /// works only if control have parent, and ActiveContainer property is set.
 /// Also considers all space outside of radial menu buttons as itself for clicking.
 /// </summary>
-public sealed class RadialMenuContextualCentralTextureButton : TextureButton
+public  RadialMenuContextualCentralTextureButton : TextureButton
 {
     /// <inheritdoc />
     public RadialMenuContextualCentralTextureButton()
@@ -303,7 +303,7 @@ public sealed class RadialMenuContextualCentralTextureButton : TextureButton
 /// <summary>
 /// Menu button for outer area of radial menu (covers everything 'outside').
 /// </summary>
-public sealed class RadialMenuOuterAreaButton : RadialMenuButtonBase
+public  RadialMenuOuterAreaButton : RadialMenuButtonBase
 {
     public float OuterRadius { get; set; }
 

@@ -13,7 +13,7 @@ using Content.Shared.Revolutionary.Components;
 
 namespace Content.Shared.Revolutionary;
 
-public sealed class RevolutionaryConverterSystem : EntitySystem
+public sealed partial class RevolutionaryConverterSystem : EntitySystem
 {
     private const string RevConvertSpeechBaseKey = "revolutionary-converter-speech-";
 

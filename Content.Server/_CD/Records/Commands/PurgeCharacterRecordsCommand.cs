@@ -11,7 +11,7 @@ using Robust.Shared.Console;
 namespace Content.Server._CD.Records.Commands;
 
 [AdminCommand(AdminFlags.Ban)]
-public sealed class PurgeCharacterRecordsCommand : IConsoleCommand
+public sealed partial class PurgeCharacterRecordsCommand : IConsoleCommand
 {
     [Dependency] private readonly IEntityManager _entManager = default!;
 

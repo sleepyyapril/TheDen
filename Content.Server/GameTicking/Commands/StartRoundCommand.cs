@@ -15,7 +15,7 @@ using Robust.Shared.Console;
 namespace Content.Server.GameTicking.Commands
 {
     [AdminCommand(AdminFlags.Round)]
-    sealed class StartRoundCommand : IConsoleCommand
+    sealed partial class StartRoundCommand : IConsoleCommand
     {
         public string Command => "startround";
         public string Description => "Ends PreRoundLobby state and starts the round.";

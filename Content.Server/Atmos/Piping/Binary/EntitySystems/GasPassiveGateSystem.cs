@@ -26,7 +26,7 @@ using JetBrains.Annotations;
 namespace Content.Server.Atmos.Piping.Binary.EntitySystems
 {
     [UsedImplicitly]
-    public sealed class GasPassiveGateSystem : EntitySystem
+    public sealed partial class GasPassiveGateSystem : EntitySystem
     {
         [Dependency] private readonly AtmosphereSystem _atmosphereSystem = default!;
         [Dependency] private readonly NodeContainerSystem _nodeContainer = default!;

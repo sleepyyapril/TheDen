@@ -16,7 +16,7 @@ using Robust.Client.UserInterface;
 
 namespace Content.Client.StationRecords;
 
-public sealed class GeneralStationRecordConsoleBoundUserInterface : BoundUserInterface
+public  GeneralStationRecordConsoleBoundUserInterface : BoundUserInterface
 {
     [ViewVariables]
     private GeneralStationRecordConsoleWindow? _window = default!;

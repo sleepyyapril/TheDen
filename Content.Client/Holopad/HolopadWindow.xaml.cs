@@ -317,7 +317,7 @@ public sealed partial class HolopadWindow : FancyWindow
         }
     }
 
-    private sealed class HolopadContactButton : Button
+    private  HolopadContactButton : Button
     {
         public NetEntity NetEntity;
 

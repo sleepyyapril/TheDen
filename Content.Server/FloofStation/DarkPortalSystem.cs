@@ -7,7 +7,7 @@ using Content.Shared.Teleportation.Systems;
 
 namespace Content.Server.FloofStation;
 
-public sealed class DarkPortalSystem : EntitySystem
+public sealed partial class DarkPortalSystem : EntitySystem
 {
     [Dependency] private readonly LinkedEntitySystem _link = default!;
 

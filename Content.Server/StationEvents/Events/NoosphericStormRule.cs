@@ -19,7 +19,7 @@ using Content.Shared.Zombies;
 
 namespace Content.Server.StationEvents.Events;
 
-internal sealed class NoosphericStormRule : StationEventSystem<NoosphericStormRuleComponent>
+internal sealed partial class NoosphericStormRule : StationEventSystem<NoosphericStormRuleComponent>
 {
     [Dependency] private readonly PsionicAbilitiesSystem _psionicAbilitiesSystem = default!;
     [Dependency] private readonly MobStateSystem _mobStateSystem = default!;

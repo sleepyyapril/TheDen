@@ -17,7 +17,7 @@ using Robust.Client.UserInterface;
 namespace Content.Client.Mech.Ui;
 
 [UsedImplicitly]
-public sealed class MechBoundUserInterface : BoundUserInterface
+public  MechBoundUserInterface : BoundUserInterface
 {
     [ViewVariables]
     private MechMenu? _menu;

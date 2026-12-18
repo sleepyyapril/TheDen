@@ -20,7 +20,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Client._Lavaland.Audio;
 
-public sealed class BossMusicSystem : EntitySystem
+public  BossMusicSystem : EntitySystem
 {
     [Dependency] private readonly IPrototypeManager _proto = default!;
     [Dependency] private readonly IConfigurationManager _configManager = default!;

@@ -43,7 +43,7 @@ public sealed partial class CardComponent : Component
 }
 
 [Serializable, NetSerializable]
-public sealed class CardFlipUpdatedEvent(NetEntity card) : EntityEventArgs
+public sealed partial class CardFlipUpdatedEvent(NetEntity card) : EntityEventArgs
 {
     public NetEntity Card = card;
 }

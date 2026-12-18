@@ -17,7 +17,7 @@ namespace Content.Shared.Eui
     }
 
     [Serializable, NetSerializable]
-    public sealed class CloseEuiMessage : EuiMessageBase
+    public sealed partial class CloseEuiMessage : EuiMessageBase
     {
     }
 }

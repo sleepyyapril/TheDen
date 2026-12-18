@@ -21,7 +21,7 @@ using JetBrains.Annotations;
 namespace Content.Server.Atmos.Piping.Trinary.EntitySystems
 {
     [UsedImplicitly]
-    public sealed class PressureControlledValveSystem : EntitySystem
+    public sealed partial class PressureControlledValveSystem : EntitySystem
     {
         [Dependency] private readonly AtmosphereSystem _atmosphereSystem = null!;
         [Dependency] private readonly SharedAmbientSoundSystem _ambientSoundSystem = default!;

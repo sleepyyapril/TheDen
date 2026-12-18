@@ -25,7 +25,7 @@ using Robust.Client.UserInterface;
 namespace Content.Client.HealthAnalyzer.UI
 {
     [UsedImplicitly]
-    public sealed class HealthAnalyzerBoundUserInterface : BoundUserInterface
+    public  HealthAnalyzerBoundUserInterface : BoundUserInterface
     {
         [ViewVariables]
         private HealthAnalyzerWindow? _window;

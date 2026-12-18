@@ -18,7 +18,7 @@ using static Content.Shared.Atmos.Components.GasAnalyzerComponent;
 
 namespace Content.Client.Atmos.UI
 {
-    public sealed class GasAnalyzerBoundUserInterface : BoundUserInterface
+    public  GasAnalyzerBoundUserInterface : BoundUserInterface
     {
         [ViewVariables]
         private GasAnalyzerWindow? _window;

@@ -10,7 +10,7 @@ using Robust.Client.Graphics;
 
 namespace Content.Client.Overlays;
 
-public sealed class StencilOverlaySystem : EntitySystem
+public  StencilOverlaySystem : EntitySystem
 {
     [Dependency] private readonly IOverlayManager _overlay = default!;
     [Dependency] private readonly ParallaxSystem _parallax = default!;

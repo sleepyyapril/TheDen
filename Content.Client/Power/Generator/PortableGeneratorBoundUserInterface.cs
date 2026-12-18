@@ -12,7 +12,7 @@ using Robust.Client.UserInterface;
 namespace Content.Client.Power.Generator;
 
 [UsedImplicitly]
-public sealed class PortableGeneratorBoundUserInterface : BoundUserInterface
+public  PortableGeneratorBoundUserInterface : BoundUserInterface
 {
     private GeneratorWindow? _window;
 

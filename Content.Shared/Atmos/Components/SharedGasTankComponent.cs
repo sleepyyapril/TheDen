@@ -20,18 +20,18 @@ namespace Content.Shared.Atmos.Components
     }
 
     [Serializable, NetSerializable]
-    public sealed class GasTankToggleInternalsMessage : BoundUserInterfaceMessage
+    public sealed partial class GasTankToggleInternalsMessage : BoundUserInterfaceMessage
     {
     }
 
     [Serializable, NetSerializable]
-    public sealed class GasTankSetPressureMessage : BoundUserInterfaceMessage
+    public sealed partial class GasTankSetPressureMessage : BoundUserInterfaceMessage
     {
         public float Pressure { get; set; }
     }
 
     [Serializable, NetSerializable]
-    public sealed class GasTankBoundUserInterfaceState : BoundUserInterfaceState
+    public sealed partial class GasTankBoundUserInterfaceState : BoundUserInterfaceState
     {
         public float TankPressure { get; set; }
         public float? OutputPressure { get; set; }

@@ -14,7 +14,7 @@ using Robust.Shared.Random;
 
 namespace Content.Server.WhiteDream.BloodCult.Items.ShuttleCurse;
 
-public sealed class ShuttleCurseSystem : EntitySystem
+public sealed partial class ShuttleCurseSystem : EntitySystem
 {
     [Dependency] private readonly IRobustRandom _random = default!;
 

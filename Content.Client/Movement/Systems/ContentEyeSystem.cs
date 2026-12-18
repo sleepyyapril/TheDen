@@ -12,7 +12,7 @@ using Robust.Client.Player;
 
 namespace Content.Client.Movement.Systems;
 
-public sealed class ContentEyeSystem : SharedContentEyeSystem
+public  ContentEyeSystem : SharedContentEyeSystem
 {
     [Dependency] private readonly IPlayerManager _player = default!;
 

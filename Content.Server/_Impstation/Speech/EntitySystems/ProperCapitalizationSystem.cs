@@ -7,7 +7,7 @@ using Content.Server.Speech.Components;
 
 namespace Content.Server.Speech.EntitySystems;
 
-public sealed class ProperCapitalizationSystem : EntitySystem
+public sealed partial class ProperCapitalizationSystem : EntitySystem
 {
     // @formatter:off
     private static readonly Regex RegexPunctuationThenWord = new(@"([.!?])\s+([a-z])");

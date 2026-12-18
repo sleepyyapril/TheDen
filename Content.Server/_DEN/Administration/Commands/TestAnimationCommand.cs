@@ -31,7 +31,7 @@ using Robust.Shared.Prototypes;
 namespace Content.Server._DEN.Administration.Commands;
 
 [AdminCommand(AdminFlags.Admin)]
-sealed class TestAnimationCommand : IConsoleCommand
+sealed partial class TestAnimationCommand : IConsoleCommand
 {
     [Dependency] private readonly IEntityManager _entityManager = null!;
 

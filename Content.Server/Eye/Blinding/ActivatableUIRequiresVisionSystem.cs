@@ -19,7 +19,7 @@ using Robust.Shared.Collections;
 
 namespace Content.Server.Eye.Blinding;
 
-public sealed class ActivatableUIRequiresVisionSystem : EntitySystem
+public sealed partial class ActivatableUIRequiresVisionSystem : EntitySystem
 {
     [Dependency] private readonly PopupSystem _popupSystem = default!;
     [Dependency] private readonly UserInterfaceSystem _userInterfaceSystem = default!;

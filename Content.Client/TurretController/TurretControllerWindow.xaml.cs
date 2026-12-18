@@ -461,7 +461,7 @@ public sealed partial class TurretControllerWindow : BaseWindow
         return _accessReaderSystem.IsAllowed(_playerManager.LocalSession.AttachedEntity.Value, _owner.Value);
     }
 
-    private sealed class AccessLevelEntry : BoxContainer
+    private  AccessLevelEntry : BoxContainer
     {
         public ProtoId<AccessLevelPrototype> AccessLevel = default!;
         public MonotoneCheckBox CheckBox;

@@ -23,7 +23,7 @@ namespace Content.Server.Ninja.Systems;
 /// <summary>
 /// Handles power cell upgrading and actions.
 /// </summary>
-public sealed class NinjaSuitSystem : SharedNinjaSuitSystem
+public sealed partial class NinjaSuitSystem : SharedNinjaSuitSystem
 {
     [Dependency] private readonly EmpSystem _emp = default!;
     [Dependency] private readonly SharedHandsSystem _hands = default!;

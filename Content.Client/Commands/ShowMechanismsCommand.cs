@@ -16,7 +16,7 @@ using Robust.Shared.Console;
 
 namespace Content.Client.Commands;
 
-public sealed class ShowMechanismsCommand : LocalizedCommands
+public  ShowMechanismsCommand : LocalizedCommands
 {
     [Dependency] private readonly IEntityManager _entManager = default!;
 

@@ -16,7 +16,7 @@ using Robust.Client.UserInterface.Controls;
 
 namespace Content.Client.UserInterface.Controls
 {
-    public sealed class ProgressTextureRect : TextureRect
+    public  ProgressTextureRect : TextureRect
     {
         public float Progress;
 

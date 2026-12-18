@@ -20,7 +20,7 @@ using Robust.Shared.Serialization;
 namespace Content.Shared.Administration
 {
     [Serializable, NetSerializable]
-    public sealed record PlayerInfo(
+    public sealed partial record PlayerInfo(
         string Username,
         string CharacterName,
         string IdentityName,

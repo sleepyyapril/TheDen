@@ -14,7 +14,7 @@ using Robust.Shared.Prototypes;
 namespace Content.Client._Goobstation.AmmoSelector;
 
 [UsedImplicitly]
-public sealed class AmmoSelectorMenuBoundUserInterface : BoundUserInterface
+public  AmmoSelectorMenuBoundUserInterface : BoundUserInterface
 {
     [Dependency] private readonly IPrototypeManager _protoMan = default!;
 

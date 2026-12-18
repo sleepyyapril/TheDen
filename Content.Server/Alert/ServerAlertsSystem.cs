@@ -9,6 +9,6 @@ using Content.Shared.Alert;
 
 namespace Content.Server.Alert;
 
-internal sealed class ServerAlertsSystem : AlertsSystem
+internal sealed partial class ServerAlertsSystem : AlertsSystem
 {
 }

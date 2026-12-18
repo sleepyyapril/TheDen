@@ -21,7 +21,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Server._Funkystation.Atmos.Systems;
 
-public sealed class HFRCoreSystem : EntitySystem
+public sealed partial class HFRCoreSystem : EntitySystem
 {
     [Dependency] private readonly IGameTiming _timing = default!;
     [Dependency] private readonly IMapManager _mapManager = default!;

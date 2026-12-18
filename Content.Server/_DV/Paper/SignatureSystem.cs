@@ -15,7 +15,7 @@ using Robust.Shared.Player;
 
 namespace Content.Server._DV.Paper;
 
-public sealed class SignatureSystem : EntitySystem
+public sealed partial class SignatureSystem : EntitySystem
 {
     [Dependency] private readonly AudioSystem _audio = default!;
     [Dependency] private readonly IdCardSystem _idCard = default!;

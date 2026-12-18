@@ -38,7 +38,7 @@ using Robust.Shared.Serialization.Markdown.Mapping;
 
 namespace Content.Client.Replay;
 
-public sealed class ContentReplayPlaybackManager
+public  ContentReplayPlaybackManager
 {
     [Dependency] private readonly IStateManager _stateMan = default!;
     [Dependency] private readonly IClientGameTiming _timing = default!;

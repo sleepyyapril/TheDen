@@ -16,7 +16,7 @@ using Robust.Shared.Console;
 namespace Content.Server.Administration.Commands
 {
     [AdminCommand(AdminFlags.Round)]
-    public sealed class CallShuttleCommand : IConsoleCommand
+    public sealed partial class CallShuttleCommand : IConsoleCommand
     {
         public string Command => "callshuttle";
         public string Description => Loc.GetString("call-shuttle-command-description");
@@ -43,7 +43,7 @@ namespace Content.Server.Administration.Commands
     }
 
     [AdminCommand(AdminFlags.Round)]
-    public sealed class RecallShuttleCommand : IConsoleCommand
+    public sealed partial class RecallShuttleCommand : IConsoleCommand
     {
         public string Command => "recallshuttle";
         public string Description => Loc.GetString("recall-shuttle-command-description");

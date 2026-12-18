@@ -10,7 +10,7 @@ using Content.Shared._Funkystation.Atmos.Components;
 namespace Content.Client._Funkystation.Atmos.UI
 {
     [UsedImplicitly]
-    public sealed class CrystallizerBoundUserInterface : BoundUserInterface
+    public  CrystallizerBoundUserInterface : BoundUserInterface
     {
         [ViewVariables]
         private CrystallizerWindow? _window;

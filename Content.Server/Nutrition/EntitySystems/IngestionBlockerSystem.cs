@@ -10,7 +10,7 @@ using Content.Shared.Examine;
 
 namespace Content.Server.Nutrition.EntitySystems;
 
-public sealed class IngestionBlockerSystem : EntitySystem
+public sealed partial class IngestionBlockerSystem : EntitySystem
 {
     public override void Initialize()
     {

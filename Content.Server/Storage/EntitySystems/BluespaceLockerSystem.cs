@@ -37,7 +37,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Server.Storage.EntitySystems;
 
-public sealed class BluespaceLockerSystem : EntitySystem
+public sealed partial class BluespaceLockerSystem : EntitySystem
 {
     [Dependency] private readonly IRobustRandom _robustRandom = default!;
     [Dependency] private readonly IGameTiming _timing = default!;

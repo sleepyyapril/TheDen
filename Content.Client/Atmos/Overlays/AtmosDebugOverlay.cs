@@ -38,7 +38,7 @@ using DebugMessage = Content.Shared.Atmos.EntitySystems.SharedAtmosDebugOverlayS
 namespace Content.Client.Atmos.Overlays;
 
 
-public sealed class AtmosDebugOverlay : Overlay
+public  AtmosDebugOverlay : Overlay
 {
     [Dependency] private readonly IEntityManager _entManager = default!;
     [Dependency] private readonly IMapManager _mapManager = default!;

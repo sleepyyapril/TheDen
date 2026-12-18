@@ -10,7 +10,7 @@ using Content.Shared.Tag;
 
 namespace Content.Shared._Goobstation.Clothing;
 
-public sealed class ClothingGrantingSystem : EntitySystem
+public sealed partial class ClothingGrantingSystem : EntitySystem
 {
     [Dependency] private readonly IComponentFactory _componentFactory = default!;
     [Dependency] private readonly ISerializationManager _serializationManager = default!;

@@ -50,7 +50,7 @@ namespace Content.Shared.Crayon
     /// Used by the client to notify the server about the selected decal ID
     /// </summary>
     [Serializable, NetSerializable]
-    public sealed class CrayonSelectMessage : BoundUserInterfaceMessage
+    public sealed partial class CrayonSelectMessage : BoundUserInterfaceMessage
     {
         public readonly string State;
         public CrayonSelectMessage(string selected)
@@ -63,7 +63,7 @@ namespace Content.Shared.Crayon
     /// Sets the color of the crayon, used by Rainbow Crayon
     /// </summary>
     [Serializable, NetSerializable]
-    public sealed class CrayonColorMessage : BoundUserInterfaceMessage
+    public sealed partial class CrayonColorMessage : BoundUserInterfaceMessage
     {
         public readonly Color Color;
         public CrayonColorMessage(Color color)
@@ -78,7 +78,7 @@ namespace Content.Shared.Crayon
     /// preventing the crayon from becoming a magic text storage device.
     /// </summary>
     [Serializable, NetSerializable]
-    public sealed class CrayonUsedMessage : BoundUserInterfaceMessage
+    public sealed partial class CrayonUsedMessage : BoundUserInterfaceMessage
     {
         public readonly string DrawnDecal;
 
@@ -92,7 +92,7 @@ namespace Content.Shared.Crayon
     /// Component state, describes how many charges are left in the crayon in the near-hand UI
     /// </summary>
     [Serializable, NetSerializable]
-    public sealed class CrayonComponentState : ComponentState
+    public sealed partial class CrayonComponentState : ComponentState
     {
         public readonly Color Color;
         public readonly string State;
@@ -112,7 +112,7 @@ namespace Content.Shared.Crayon
     /// The state of the crayon UI as sent by the server
     /// </summary>
     [Serializable, NetSerializable]
-    public sealed class CrayonBoundUserInterfaceState : BoundUserInterfaceState
+    public sealed partial class CrayonBoundUserInterfaceState : BoundUserInterfaceState
     {
         public string Selected;
         /// <summary>

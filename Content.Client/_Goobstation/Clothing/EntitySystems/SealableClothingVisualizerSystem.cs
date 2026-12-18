@@ -13,7 +13,7 @@ using System.Linq;
 
 namespace Content.Client._Goobstation.Clothing.EntitySystems;
 
-public sealed class SealableClothingVisualizerSystem : VisualizerSystem<SealableClothingVisualsComponent>
+public  SealableClothingVisualizerSystem : VisualizerSystem<SealableClothingVisualsComponent>
 {
     [Dependency] private readonly SharedItemSystem _itemSystem = default!;
 

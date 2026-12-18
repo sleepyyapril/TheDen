@@ -30,7 +30,7 @@ using SharedToolSystem = Content.Shared.Tools.Systems.SharedToolSystem;
 
 namespace Content.Server.Repairable
 {
-    public sealed class RepairableSystem : SharedRepairableSystem
+    public sealed partial class RepairableSystem : SharedRepairableSystem
     {
         [Dependency] private readonly SharedToolSystem _toolSystem = default!;
         [Dependency] private readonly DamageableSystem _damageableSystem = default!;

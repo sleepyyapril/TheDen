@@ -18,7 +18,7 @@ using Robust.Shared.Utility;
 namespace Content.Server.Administration.Commands;
 
 [AdminCommand(AdminFlags.Admin)]
-public sealed class AdminWhoCommand : IConsoleCommand
+public sealed partial class AdminWhoCommand : IConsoleCommand
 {
     public string Command => "adminwho";
     public string Description => "Returns a list of all admins on the server";

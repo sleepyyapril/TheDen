@@ -24,7 +24,7 @@ namespace Content.Server.Worldgen.Systems;
 /// <summary>
 ///     This handles configuring world generation during round start.
 /// </summary>
-public sealed class WorldgenConfigSystem : EntitySystem
+public sealed partial class WorldgenConfigSystem : EntitySystem
 {
     [Dependency] private readonly GameTicker _gameTicker = default!;
     [Dependency] private readonly IConfigurationManager _cfg = default!;

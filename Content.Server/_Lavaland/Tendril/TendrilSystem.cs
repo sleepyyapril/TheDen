@@ -17,7 +17,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Server._Lavaland.Tendril;
 
-public sealed class TendrilSystem : EntitySystem
+public sealed partial class TendrilSystem : EntitySystem
 {
     [Dependency] private readonly TransformSystem _transform = default!;
     [Dependency] private readonly DamageableSystem _damage = default!;

@@ -28,7 +28,7 @@ namespace Content.Server.Animals.Systems;
 ///     Gives ability to produce eggs, produces endless if the 
 ///     owner has no HungerComponent
 /// </summary>
-public sealed class EggLayerSystem : EntitySystem
+public sealed partial class EggLayerSystem : EntitySystem
 {
     [Dependency] private readonly IRobustRandom _random = default!;
     [Dependency] private readonly ActionsSystem _actions = default!;

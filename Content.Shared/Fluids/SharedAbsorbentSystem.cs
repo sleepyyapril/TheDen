@@ -42,7 +42,7 @@ public abstract class SharedAbsorbentSystem : EntitySystem
     }
 
     [Serializable, NetSerializable]
-    protected sealed class AbsorbentComponentState : ComponentState
+    protected sealed partial class AbsorbentComponentState : ComponentState
     {
         public Dictionary<Color, float> Progress;
 

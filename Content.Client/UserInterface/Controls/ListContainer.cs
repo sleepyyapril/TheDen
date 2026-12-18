@@ -385,7 +385,7 @@ public class ListContainer : Control
     }
 }
 
-public sealed class ListContainerButton : ContainerButton, IEntityControl
+public  ListContainerButton : ContainerButton, IEntityControl
 {
     public readonly ListData Data;
 

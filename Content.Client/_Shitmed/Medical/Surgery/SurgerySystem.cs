@@ -8,7 +8,7 @@ using Content.Shared._Shitmed.Medical.Surgery;
 
 namespace Content.Client._Shitmed.Medical.Surgery;
 
-public sealed class SurgerySystem : SharedSurgerySystem
+public  SurgerySystem : SharedSurgerySystem
 {
     public override void Initialize()
     {

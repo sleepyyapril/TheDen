@@ -48,7 +48,7 @@ using Robust.Shared.Toolshed;
 namespace Content.Server.Silicons.Laws;
 
 /// <inheritdoc/>
-public sealed class SiliconLawSystem : SharedSiliconLawSystem
+public sealed partial class SiliconLawSystem : SharedSiliconLawSystem
 {
     [Dependency] private readonly IChatManager _chatManager = default!;
     [Dependency] private readonly SharedMindSystem _mind = default!;
@@ -328,7 +328,7 @@ public sealed class SiliconLawSystem : SharedSiliconLawSystem
 }
 
 [ToolshedCommand, AdminCommand(AdminFlags.Admin)]
-public sealed class LawsCommand : ToolshedCommand
+public sealed partial class LawsCommand : ToolshedCommand
 {
     private SiliconLawSystem? _law;
 

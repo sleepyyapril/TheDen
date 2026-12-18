@@ -12,7 +12,7 @@ namespace Content.Shared.Shuttles.BUIStates;
 /// State of each individual docking port for interface purposes
 /// </summary>
 [Serializable, NetSerializable]
-public sealed class DockingPortState
+public sealed partial class DockingPortState
 {
     public string Name = string.Empty;
 

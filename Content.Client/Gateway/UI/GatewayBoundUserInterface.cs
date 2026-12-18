@@ -13,7 +13,7 @@ using Robust.Client.UserInterface;
 namespace Content.Client.Gateway.UI;
 
 [UsedImplicitly]
-public sealed class GatewayBoundUserInterface : BoundUserInterface
+public  GatewayBoundUserInterface : BoundUserInterface
 {
     private GatewayWindow? _window;
 

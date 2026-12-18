@@ -28,7 +28,7 @@ using Content.Shared._DEN.Unrotting;
 
 namespace Content.Server.Abilities.Psionics;
 
-public sealed class RevivifyPowerSystem : EntitySystem
+public sealed partial class RevivifyPowerSystem : EntitySystem
 {
     [Dependency] private readonly AudioSystem _audioSystem = default!;
     [Dependency] private readonly DoAfterSystem _doAfterSystem = default!;

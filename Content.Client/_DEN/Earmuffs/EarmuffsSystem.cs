@@ -16,7 +16,7 @@ using Robust.Client.UserInterface;
 namespace Content.Client._DEN.Earmuffs;
 
 
-public sealed class EarmuffsSystem : SharedEarmuffsSystem
+public  EarmuffsSystem : SharedEarmuffsSystem
 {
     [Dependency] private readonly ChatSystem _chat = null!;
     [Dependency] private readonly IOverlayManager _overlay = null!;

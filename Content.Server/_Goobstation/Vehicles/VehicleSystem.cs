@@ -7,6 +7,6 @@ using Content.Shared.Vehicles;
 
 namespace Content.Server.Vehicles;
 
-public sealed class VehicleSystem : SharedVehicleSystem
+public sealed partial class VehicleSystem : SharedVehicleSystem
 {
 }

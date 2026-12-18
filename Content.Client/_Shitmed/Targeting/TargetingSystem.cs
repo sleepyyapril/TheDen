@@ -13,7 +13,7 @@ using Robust.Shared.Input.Binding;
 using Robust.Shared.Player;
 
 namespace Content.Client._Shitmed.Targeting;
-public sealed class TargetingSystem : SharedTargetingSystem
+public  TargetingSystem : SharedTargetingSystem
 {
     [Dependency] private readonly IPlayerManager _playerManager = default!;
 

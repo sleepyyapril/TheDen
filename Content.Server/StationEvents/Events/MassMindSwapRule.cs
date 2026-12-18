@@ -27,7 +27,7 @@ namespace Content.Server.StationEvents.Events;
 /// <summary>
 /// Forces a mind swap on all non-insulated potential psionic entities.
 /// </summary>
-internal sealed class MassMindSwapRule : StationEventSystem<MassMindSwapRuleComponent>
+internal sealed partial class MassMindSwapRule : StationEventSystem<MassMindSwapRuleComponent>
 {
     [Dependency] private readonly IRobustRandom _random = default!;
     [Dependency] private readonly MobStateSystem _mobStateSystem = default!;

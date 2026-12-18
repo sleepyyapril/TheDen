@@ -10,7 +10,7 @@ using Robust.Shared.Network;
 namespace Content.Client._Floof.Info;
 
 
-public sealed class NsfwDisclaimerSystem : EntitySystem
+public  NsfwDisclaimerSystem : EntitySystem
 {
     [Dependency] private readonly INetManager _net = default!;
 

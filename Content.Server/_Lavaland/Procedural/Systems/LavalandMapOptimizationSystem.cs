@@ -13,7 +13,7 @@ namespace Content.Server._Lavaland.Procedural.Systems;
 /// System that stores already loaded chunks and stops BiomeSystem from unloading them.
 /// This should finally prevent server from fucking dying because of 80 players on lavaland at the same time
 /// </summary>
-public sealed class LavalandMapOptimizationSystem : EntitySystem
+public sealed partial class LavalandMapOptimizationSystem : EntitySystem
 {
     public override void Initialize()
     {

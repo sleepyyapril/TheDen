@@ -14,7 +14,7 @@ using Robust.Shared.Map.Components;
 
 namespace Content.Server.Digging;
 
-public sealed class DiggingSystem : EntitySystem
+public sealed partial class DiggingSystem : EntitySystem
 {
     [Dependency] private readonly TileSystem _tiles = default!;
     [Dependency] private readonly SharedMapSystem _maps = default!;

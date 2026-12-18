@@ -33,7 +33,7 @@ namespace Content.Server.StationEvents
     ///     game presets use.
     /// </summary>
     [UsedImplicitly]
-    public sealed class BasicStationEventSchedulerSystem : GameRuleSystem<BasicStationEventSchedulerComponent>
+    public sealed partial class BasicStationEventSchedulerSystem : GameRuleSystem<BasicStationEventSchedulerComponent>
     {
         [Dependency] private readonly IRobustRandom _random = default!;
         [Dependency] private readonly EventManagerSystem _event = default!;
@@ -84,7 +84,7 @@ namespace Content.Server.StationEvents
     }
 
     [ToolshedCommand, AdminCommand(AdminFlags.Debug)]
-    public sealed class StationEventCommand : ToolshedCommand
+    public sealed partial class StationEventCommand : ToolshedCommand
     {
         private EventManagerSystem? _stationEvent;
         private BasicStationEventSchedulerSystem? _basicScheduler;

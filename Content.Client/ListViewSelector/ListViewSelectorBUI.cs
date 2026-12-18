@@ -15,7 +15,7 @@ using Robust.Shared.Prototypes;
 namespace Content.Client.ListViewSelector;
 
 [UsedImplicitly]
-public sealed class ListViewSelectorBUI(EntityUid owner, Enum uiKey) : BoundUserInterface(owner, uiKey)
+public  ListViewSelectorBUI(EntityUid owner, Enum uiKey) : BoundUserInterface(owner, uiKey)
 {
     [Dependency] private readonly IPrototypeManager _prototypeManager = default!;
 

@@ -7,7 +7,7 @@ using Content.Shared.Showers;
 
 namespace Content.Server.Shower;
 
-public sealed class ShowerSystem : SharedShowerSystem
+public sealed partial class ShowerSystem : SharedShowerSystem
 {
 
 }

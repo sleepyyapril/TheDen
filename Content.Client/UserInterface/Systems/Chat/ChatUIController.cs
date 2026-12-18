@@ -1050,7 +1050,7 @@ public sealed partial class ChatUIController : UIController
 
     private readonly record struct SpeechBubbleData(ChatMessage Message, SpeechBubble.SpeechType Type);
 
-    private sealed class SpeechBubbleQueueData
+    private  SpeechBubbleQueueData
     {
         /// <summary>
         ///     Time left until the next speech bubble can appear.

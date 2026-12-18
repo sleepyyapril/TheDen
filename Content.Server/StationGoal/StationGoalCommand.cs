@@ -12,7 +12,7 @@ using Robust.Shared.Prototypes;
 namespace Content.Server.StationGoal
 {
     [AdminCommand(AdminFlags.Fun)]
-    public sealed class StationGoalCommand : IConsoleCommand
+    public sealed partial class StationGoalCommand : IConsoleCommand
     {
         public string Command => "sendstationgoal";
         public string Description => Loc.GetString("send-station-goal-command-description");

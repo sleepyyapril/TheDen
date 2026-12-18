@@ -9,7 +9,7 @@ using Robust.Client.GameObjects;
 
 namespace Content.Client._DV.Biscuit;
 
-public sealed class BiscuitSystem : VisualizerSystem<BiscuitVisualsComponent>
+public  BiscuitSystem : VisualizerSystem<BiscuitVisualsComponent>
 {
     [Dependency] private readonly AppearanceSystem _appearance = default!;
 

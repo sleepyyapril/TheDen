@@ -44,13 +44,13 @@ public sealed partial class CultRuneBaseComponent : Component
     public ProtoId<ReagentPrototype> HolyWaterPrototype = "HolyWater";
 }
 
-public sealed class TryInvokeCultRuneEvent(EntityUid user, HashSet<EntityUid> invokers) : CancellableEntityEventArgs
+public sealed partial class TryInvokeCultRuneEvent(EntityUid user, HashSet<EntityUid> invokers) : CancellableEntityEventArgs
 {
     public EntityUid User = user;
     public HashSet<EntityUid> Invokers = invokers;
 }
 
-public sealed class AfterRunePlaced(EntityUid user)
+public sealed partial class AfterRunePlaced(EntityUid user)
 {
     public EntityUid User = user;
 }

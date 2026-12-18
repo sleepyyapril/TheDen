@@ -20,7 +20,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Server.EUI
 {
-    public sealed class EuiManager : IPostInjectInit
+    public sealed partial class EuiManager : IPostInjectInit
     {
         [Dependency] private readonly IPlayerManager _players = default!;
         [Dependency] private readonly IServerNetManager _net = default!;
@@ -31,7 +31,7 @@ namespace Content.Server.EUI
         private readonly Queue<(ICommonSession player, uint id)> _stateUpdateQueue =
             new Queue<(ICommonSession, uint id)>();
 
-        private sealed class PlayerEuiData
+        private sealed partial class PlayerEuiData
         {
             public uint NextId = 1;
             public readonly Dictionary<uint, BaseEui> OpenUIs = new();

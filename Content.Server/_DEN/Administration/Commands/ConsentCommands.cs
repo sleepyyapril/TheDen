@@ -20,7 +20,7 @@ using Robust.Shared.Prototypes;
 namespace Content.Server._DEN.Administration.Commands;
 
 [AdminCommand(AdminFlags.Admin)]
-sealed class HasConsent : IConsoleCommand
+sealed partial class HasConsent : IConsoleCommand
 {
     [Dependency] private readonly IEntityManager _entityManager = null!;
     [Dependency] private readonly IPrototypeManager _prototypeManager = null!;

@@ -10,7 +10,7 @@ using Content.Shared.WhiteDream.BloodCult.Runes;
 
 namespace Content.Server.WhiteDream.BloodCult.CultBarrier;
 
-public sealed class BloodCultBarrierSystem : EntitySystem
+public sealed partial class BloodCultBarrierSystem : EntitySystem
 {
     [Dependency] private readonly PopupSystem _popup = default!;
 

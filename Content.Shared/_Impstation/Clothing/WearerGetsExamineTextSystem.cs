@@ -15,7 +15,7 @@ namespace Content.Shared._Impstation.Clothing;
 /// <summary>
 /// Adds examine text to the entity that wears item, for making things obvious.
 /// </summary>
-public sealed class WearerGetsExamineTextSystem : EntitySystem
+public sealed partial class WearerGetsExamineTextSystem : EntitySystem
 {
     public override void Initialize()
     {

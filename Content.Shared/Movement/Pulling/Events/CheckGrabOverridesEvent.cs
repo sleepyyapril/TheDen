@@ -8,7 +8,7 @@ using Content.Shared.Movement.Pulling.Systems;
 
 namespace Content.Shared.Movement.Pulling.Events;
 
-public sealed class CheckGrabOverridesEvent : EntityEventArgs
+public sealed partial class CheckGrabOverridesEvent : EntityEventArgs
 {
     public CheckGrabOverridesEvent(GrabStage stage)
     {

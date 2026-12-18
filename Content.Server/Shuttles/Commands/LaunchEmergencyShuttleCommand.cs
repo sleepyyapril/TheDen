@@ -15,7 +15,7 @@ namespace Content.Server.Shuttles.Commands;
 /// Early launches in the emergency shuttle.
 /// </summary>
 [AdminCommand(AdminFlags.Fun)]
-public sealed class LaunchEmergencyShuttleCommand : IConsoleCommand
+public sealed partial class LaunchEmergencyShuttleCommand : IConsoleCommand
 {
     [Dependency] private readonly IEntitySystemManager _sysManager = default!;
 

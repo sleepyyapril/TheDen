@@ -7,7 +7,7 @@ using Content.Shared.Administration;
 
 namespace Content.Server.Administration.Systems;
 
-public sealed class AdminFrozenSystem : SharedAdminFrozenSystem
+public sealed partial class AdminFrozenSystem : SharedAdminFrozenSystem
 {
     /// <summary>
     /// Freezes and mutes the given entity.

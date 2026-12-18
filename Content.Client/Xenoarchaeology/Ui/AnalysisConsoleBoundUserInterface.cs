@@ -16,7 +16,7 @@ using Robust.Client.UserInterface;
 namespace Content.Client.Xenoarchaeology.Ui;
 
 [UsedImplicitly]
-public sealed class AnalysisConsoleBoundUserInterface : BoundUserInterface
+public  AnalysisConsoleBoundUserInterface : BoundUserInterface
 {
     [ViewVariables]
     private AnalysisConsoleMenu? _consoleMenu;

@@ -15,7 +15,7 @@ namespace Content.Server.Psionics.Glimmer;
 /// <summary>
 /// Handles the passive reduction of glimmer.
 /// </summary>
-public sealed class PassiveGlimmerReductionSystem : EntitySystem
+public sealed partial class PassiveGlimmerReductionSystem : EntitySystem
 {
     [Dependency] private readonly GlimmerSystem _glimmerSystem = default!;
     [Dependency] private readonly IGameTiming _timing = default!;

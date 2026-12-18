@@ -25,7 +25,7 @@ namespace Content.Server._DV.Cargo.Systems;
 /// <summary>
 /// This handles the stock market updates
 /// </summary>
-public sealed class StockMarketSystem : EntitySystem
+public sealed partial class StockMarketSystem : EntitySystem
 {
     [Dependency] private readonly AccessReaderSystem _access = default!;
     [Dependency] private readonly CargoSystem _cargo = default!;

@@ -6,7 +6,7 @@ using Robust.Client.UserInterface.RichText;
 
 namespace Content.Goobstation.UIKit.UserInterface.RichText;
 
-public sealed class ExamineBorderTag : IMarkupTag
+public  ExamineBorderTag : IMarkupTag
 {
     [Dependency] private readonly IEntitySystemManager _entitySystemManager = default!;
 

@@ -11,7 +11,7 @@ using Robust.Client.GameObjects;
 
 namespace Content.Client.Ensnaring.Visualizers;
 
-public sealed class EnsnareableSystem : SharedEnsnareableSystem
+public  EnsnareableSystem : SharedEnsnareableSystem
 {
     [Dependency] private readonly SharedAppearanceSystem _appearance = default!;
 

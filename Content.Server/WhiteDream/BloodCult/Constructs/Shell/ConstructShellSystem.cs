@@ -17,7 +17,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Server.WhiteDream.BloodCult.Constructs.Shell;
 
-public sealed class ConstructShellSystem : EntitySystem
+public sealed partial class ConstructShellSystem : EntitySystem
 {
     [Dependency] private readonly ItemSlotsSystem _slots = default!;
     [Dependency] private readonly MindSystem _mind = default!;

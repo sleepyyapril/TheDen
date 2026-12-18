@@ -10,7 +10,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Client._RMC14.Xenonids.Screech;
 
-public sealed class RMCXenoScreechShockWaveOverlay : Overlay, IEntityEventSubscriber
+public  RMCXenoScreechShockWaveOverlay : Overlay, IEntityEventSubscriber
 {
     [Dependency] private readonly IEntityManager _entMan = default!;
     [Dependency] private readonly IPrototypeManager _prototypeManager = default!;

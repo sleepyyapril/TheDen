@@ -8,7 +8,7 @@ using Content.Shared.Atmos.Components;
 
 namespace Content.Client.Atmos.Consoles;
 
-public sealed class AtmosAlertsComputerBoundUserInterface : BoundUserInterface
+public  AtmosAlertsComputerBoundUserInterface : BoundUserInterface
 {
     [ViewVariables]
     private AtmosAlertsComputerWindow? _menu;

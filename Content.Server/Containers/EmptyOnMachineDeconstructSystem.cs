@@ -24,7 +24,7 @@ namespace Content.Server.Containers
     /// Implements functionality of EmptyOnMachineDeconstructComponent.
     /// </summary>
     [UsedImplicitly]
-    public sealed class EmptyOnMachineDeconstructSystem : EntitySystem
+    public sealed partial class EmptyOnMachineDeconstructSystem : EntitySystem
     {
         [Dependency] private readonly SharedContainerSystem _container = default!;
 

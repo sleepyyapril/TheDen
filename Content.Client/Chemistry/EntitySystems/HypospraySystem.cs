@@ -10,7 +10,7 @@ using Content.Shared.Chemistry.EntitySystems;
 
 namespace Content.Client.Chemistry.EntitySystems;
 
-public sealed class HypospraySystem : SharedHypospraySystem
+public  HypospraySystem : SharedHypospraySystem
 {
     public override void Initialize()
     {

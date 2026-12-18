@@ -7,7 +7,7 @@ using Content.Shared.Cloning;
 
 namespace Content.Server.Traits.Assorted
 {
-    public sealed class UncloneableSystem : EntitySystem
+    public sealed partial class UncloneableSystem : EntitySystem
     {
         public override void Initialize()
         {

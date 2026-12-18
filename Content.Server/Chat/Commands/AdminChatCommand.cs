@@ -18,7 +18,7 @@ using Robust.Shared.Console;
 namespace Content.Server.Chat.Commands
 {
     [AdminCommand(AdminFlags.Adminchat)]
-    internal sealed class AdminChatCommand : IConsoleCommand
+    internal sealed partial class AdminChatCommand : IConsoleCommand
     {
         public string Command => "asay";
         public string Description => "Send chat messages to the private admin chat channel.";

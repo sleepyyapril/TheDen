@@ -28,7 +28,7 @@ using static Content.Shared.Disposal.Components.SharedDisposalUnitComponent;
 
 namespace Content.Client.Disposal.Systems;
 
-public sealed class DisposalUnitSystem : SharedDisposalUnitSystem
+public  DisposalUnitSystem : SharedDisposalUnitSystem
 {
     [Dependency] private readonly AppearanceSystem _appearanceSystem = default!;
     [Dependency] private readonly AnimationPlayerSystem _animationSystem = default!;

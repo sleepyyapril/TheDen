@@ -11,7 +11,7 @@ namespace Content.Shared.Power;
 ///     Sent to the server to set whether the machine should be on or off
 /// </summary>
 [Serializable, NetSerializable]
-public sealed class SwitchChargingMachineMessage : BoundUserInterfaceMessage
+public sealed partial class SwitchChargingMachineMessage : BoundUserInterfaceMessage
 {
     public bool On;
 
@@ -22,7 +22,7 @@ public sealed class SwitchChargingMachineMessage : BoundUserInterfaceMessage
 }
 
 [Serializable, NetSerializable]
-public sealed class PowerChargeState : BoundUserInterfaceState
+public sealed partial class PowerChargeState : BoundUserInterfaceState
 {
     public bool On;
     // 0 -> 255

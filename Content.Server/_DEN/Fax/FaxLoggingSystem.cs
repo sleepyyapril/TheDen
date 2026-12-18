@@ -17,7 +17,7 @@ namespace Content.Server._DEN.Fax;
 /// <summary>
 /// This handles sending discord logs of CentComm faxes.
 /// </summary>
-public sealed class FaxLoggingSystem : EntitySystem
+public sealed partial class FaxLoggingSystem : EntitySystem
 {
     [Dependency] private readonly DiscordLink _discordLink = default!;
     [Dependency] private readonly IConfigurationManager _cfg = default!;

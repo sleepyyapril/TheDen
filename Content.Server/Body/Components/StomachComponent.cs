@@ -80,7 +80,7 @@ namespace Content.Server.Body.Components
         /// <summary>
         ///     Used to track quantity changes when ingesting & digesting reagents
         /// </summary>
-        public sealed class ReagentDelta
+        public sealed partial class ReagentDelta
         {
             public readonly ReagentQuantity ReagentQuantity;
             public TimeSpan Lifetime { get; private set; }

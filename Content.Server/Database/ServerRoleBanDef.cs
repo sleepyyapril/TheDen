@@ -12,7 +12,7 @@ using Robust.Shared.Network;
 
 namespace Content.Server.Database;
 
-public sealed class ServerRoleBanDef
+public sealed partial class ServerRoleBanDef
 {
     public int? Id { get; }
     public NetUserId? UserId { get; }

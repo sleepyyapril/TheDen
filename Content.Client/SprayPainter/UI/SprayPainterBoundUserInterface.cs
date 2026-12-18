@@ -12,7 +12,7 @@ using Robust.Client.UserInterface.Controls;
 
 namespace Content.Client.SprayPainter.UI;
 
-public sealed class SprayPainterBoundUserInterface : BoundUserInterface
+public  SprayPainterBoundUserInterface : BoundUserInterface
 {
     [ViewVariables]
     private SprayPainterWindow? _window;

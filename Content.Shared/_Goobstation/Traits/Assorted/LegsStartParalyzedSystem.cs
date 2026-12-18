@@ -12,7 +12,7 @@ using Content.Shared.Body.Part;
 
 namespace Content.Shared.Traits.Assorted.Systems;
 
-public sealed class LegsStartParalyzedSystem : EntitySystem
+public sealed partial class LegsStartParalyzedSystem : EntitySystem
 {
     [Dependency] private readonly EntityManager _entMan = default!;
 

@@ -13,7 +13,7 @@ using Robust.Shared.Prototypes;
 namespace Content.Client._DEN.StationRecords;
 
 
-public sealed class StationJobsConsoleBoundUserInterface : BoundUserInterface
+public  StationJobsConsoleBoundUserInterface : BoundUserInterface
 {
     [ViewVariables]
     private StationJobsConsoleWindow? _window = default!;

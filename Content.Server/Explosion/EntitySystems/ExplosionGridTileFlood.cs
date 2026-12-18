@@ -20,7 +20,7 @@ namespace Content.Server.Explosion.EntitySystems;
 /// <summary>
 ///     See <see cref="ExplosionTileFlood"/>. Each instance of this class corresponds to a seperate grid.
 /// </summary>
-public sealed class ExplosionGridTileFlood : ExplosionTileFlood
+public sealed partial class ExplosionGridTileFlood : ExplosionTileFlood
 {
     public MapGridComponent Grid;
     private bool _needToTransform = false;

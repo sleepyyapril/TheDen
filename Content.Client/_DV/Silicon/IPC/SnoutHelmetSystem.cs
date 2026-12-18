@@ -9,7 +9,7 @@ using Content.Shared.Humanoid.Markings;
 
 namespace Content.Client._DV.Silicon.IPC;
 
-public sealed class SnoutHelmetSystem : EntitySystem
+public  SnoutHelmetSystem : EntitySystem
 {
     private const MarkingCategories MarkingToQuery = MarkingCategories.Snout;
     private const int MaximumMarkingCount = 0;

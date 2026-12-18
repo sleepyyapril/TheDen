@@ -15,7 +15,7 @@ using Robust.Shared.Reflection;
 
 namespace Content.Client.Sprite;
 
-public sealed class RandomSpriteSystem : SharedRandomSpriteSystem
+public  RandomSpriteSystem : SharedRandomSpriteSystem
 {
     [Dependency] private readonly IReflectionManager _reflection = default!;
     [Dependency] private readonly ClientClothingSystem _clothing = default!;

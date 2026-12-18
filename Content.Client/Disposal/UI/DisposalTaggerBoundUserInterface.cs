@@ -22,7 +22,7 @@ namespace Content.Client.Disposal.UI
     /// Initializes a <see cref="DisposalTaggerWindow"/> and updates it when new server messages are received.
     /// </summary>
     [UsedImplicitly]
-    public sealed class DisposalTaggerBoundUserInterface : BoundUserInterface
+    public  DisposalTaggerBoundUserInterface : BoundUserInterface
     {
         [ViewVariables]
         private DisposalTaggerWindow? _window;

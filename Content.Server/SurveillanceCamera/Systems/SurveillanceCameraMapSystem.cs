@@ -10,7 +10,7 @@ using Content.Shared.SurveillanceCamera.Components;
 
 namespace Content.Server.SurveillanceCamera;
 
-public sealed class SurveillanceCameraMapSystem : EntitySystem
+public sealed partial class SurveillanceCameraMapSystem : EntitySystem
 {
     [Dependency] private readonly SharedTransformSystem _transform = default!;
 

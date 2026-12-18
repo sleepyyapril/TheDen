@@ -133,7 +133,7 @@ public abstract class ExplosionTileFlood
 ///     This basically exists to replace the use of HashSet&lt;Vector2i&gt; if all you need is the the functions Contains()
 ///     and Add(). This is both faster and apparently allocates less. Does not support iterating over contents
 /// </remarks>
-public sealed class UniqueVector2iSet
+public sealed partial class UniqueVector2iSet
 {
     private const int ChunkSize = 32; // # of bits in an integer.
 
@@ -172,7 +172,7 @@ public sealed class UniqueVector2iSet
         return chunk.Contains(index);
     }
 
-    private sealed class VectorChunk
+    private sealed partial class VectorChunk
     {
         // 32*32 chunk represented via 32 ints with 32 bits each. Basic testing showed that this was faster than using
         // 16-sized chunks with ushorts, a bool[,], or just having each chunk be a HashSet.

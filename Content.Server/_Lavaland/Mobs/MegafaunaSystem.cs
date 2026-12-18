@@ -11,7 +11,7 @@ using Robust.Shared.Player;
 
 namespace Content.Server._Lavaland.Mobs;
 
-public sealed class MegafaunaSystem : EntitySystem
+public sealed partial class MegafaunaSystem : EntitySystem
 {
     public override void Initialize()
     {

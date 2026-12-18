@@ -62,7 +62,7 @@ public sealed partial class StockTradingUiFragment : BoxContainer
         }
     }
 
-    private sealed class CompanyEntry
+    private  CompanyEntry
     {
         public readonly BoxContainer Container;
         private readonly Label _nameLabel;

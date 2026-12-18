@@ -9,7 +9,7 @@ using Robust.Shared.GameStates;
 
 namespace Content.Client.Dragon;
 
-public sealed class DragonSystem : EntitySystem
+public  DragonSystem : EntitySystem
 {
     [Dependency] private readonly SharedPointLightSystem _lights = default!;
 

@@ -28,7 +28,7 @@ using ItemToggleComponent = Content.Shared.Item.ItemToggle.Components.ItemToggle
 
 namespace Content.Server.Damage.Systems
 {
-    public sealed class DamageOnToolInteractSystem : EntitySystem
+    public sealed partial class DamageOnToolInteractSystem : EntitySystem
     {
         [Dependency] private readonly DamageableSystem _damageableSystem = default!;
         [Dependency] private readonly IAdminLogManager _adminLogger = default!;

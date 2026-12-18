@@ -11,7 +11,7 @@ using Robust.Client.UserInterface;
 namespace Content.Client.Construction.UI
 {
     [UsedImplicitly]
-    public sealed class FlatpackCreatorBoundUserInterface : BoundUserInterface
+    public  FlatpackCreatorBoundUserInterface : BoundUserInterface
     {
         [ViewVariables]
         private FlatpackCreatorMenu? _menu;

@@ -35,7 +35,7 @@ using Robust.Server.Player;
 
 namespace Content.Server.Chemistry.EntitySystems;
 
-public sealed class FillableOneTimeInjectorSystem : SharedFillableOneTimeInjectorSystem
+public sealed partial class FillableOneTimeInjectorSystem : SharedFillableOneTimeInjectorSystem
 {
     [Dependency] private readonly BloodstreamSystem _blood = default!;
     [Dependency] private readonly ReactiveSystem _reactiveSystem = default!;

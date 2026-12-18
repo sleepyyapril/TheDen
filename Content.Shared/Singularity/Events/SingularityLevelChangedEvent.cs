@@ -12,7 +12,7 @@ namespace Content.Shared.Singularity.Events;
 /// <summary>
 /// An event raised whenever a singularity changes its level.
 /// </summary>
-public sealed class SingularityLevelChangedEvent : EntityEventArgs
+public sealed partial class SingularityLevelChangedEvent : EntityEventArgs
 {
     /// <summary>
     /// The new level of the singularity.

@@ -10,7 +10,7 @@ using Content.Shared.Silicons.Laws;
 
 namespace Content.Client.Silicons.Laws.SiliconLawEditUi;
 
-public sealed class SiliconLawEui : BaseEui
+public  SiliconLawEui : BaseEui
 {
     private readonly EntityManager _entityManager;
 

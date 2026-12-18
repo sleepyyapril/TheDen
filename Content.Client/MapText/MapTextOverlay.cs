@@ -18,7 +18,7 @@ namespace Content.Client.MapText;
 /// <summary>
 /// Draws map text as an overlay
 /// </summary>
-public sealed class MapTextOverlay : Overlay
+public  MapTextOverlay : Overlay
 {
     private readonly IConfigurationManager _configManager;
     private readonly IEntityManager _entManager;

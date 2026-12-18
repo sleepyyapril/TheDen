@@ -10,7 +10,7 @@ using Robust.Client.GameObjects;
 
 namespace Content.Client.Light.Visualizers;
 
-public sealed class LightBulbSystem : VisualizerSystem<LightBulbComponent>
+public  LightBulbSystem : VisualizerSystem<LightBulbComponent>
 {
     protected override void OnAppearanceChange(EntityUid uid, LightBulbComponent comp, ref AppearanceChangeEvent args)
     {

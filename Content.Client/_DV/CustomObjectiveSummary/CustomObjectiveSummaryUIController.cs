@@ -8,7 +8,7 @@ using Robust.Shared.Network;
 
 namespace Content.Client._DV.CustomObjectiveSummary;
 
-public sealed class CustomObjectiveSummaryUIController : UIController
+public  CustomObjectiveSummaryUIController : UIController
 {
     [Dependency] private readonly IClientNetManager _net = default!;
 

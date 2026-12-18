@@ -9,7 +9,7 @@ using Robust.Shared.Console;
 
 namespace Content.Client.Weapons.Ranged;
 
-public sealed class ShowSpreadCommand : IConsoleCommand
+public  ShowSpreadCommand : IConsoleCommand
 {
     public string Command => "showgunspread";
     public string Description => $"Shows gun spread overlay for debugging";

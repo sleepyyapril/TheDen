@@ -33,7 +33,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Server.WhiteDream.BloodCult.BloodRites;
 
-public sealed class BloodRitesSystem : EntitySystem
+public sealed partial class BloodRitesSystem : EntitySystem
 {
     [Dependency] private readonly IPrototypeManager _protoManager = default!;
 

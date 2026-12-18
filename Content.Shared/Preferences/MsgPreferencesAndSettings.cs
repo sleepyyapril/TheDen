@@ -21,7 +21,7 @@ namespace Content.Shared.Preferences
     /// <summary>
     /// The server sends this before the client joins the lobby.
     /// </summary>
-    public sealed class MsgPreferencesAndSettings : NetMessage
+    public sealed partial class MsgPreferencesAndSettings : NetMessage
     {
         public override MsgGroups MsgGroup => MsgGroups.Command;
 

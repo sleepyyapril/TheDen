@@ -15,7 +15,7 @@ using System.Text.RegularExpressions;
 
 namespace Content.Server.Administration.Commands;
 
-public sealed class PlayTimeCommandUtilities
+public sealed partial class PlayTimeCommandUtilities
 {
     private readonly static Dictionary<string, int> Units = new() {
         { "y", 525960 },
@@ -99,7 +99,7 @@ public sealed class PlayTimeCommandUtilities
 }
 
 [AdminCommand(AdminFlags.Admin)]
-public sealed class PlayTimeAddOverallCommand : IConsoleCommand
+public sealed partial class PlayTimeAddOverallCommand : IConsoleCommand
 {
     [Dependency] private readonly IPlayerManager _playerManager = default!;
     [Dependency] private readonly PlayTimeTrackingManager _playTimeTracking = default!;
@@ -147,7 +147,7 @@ public sealed class PlayTimeAddOverallCommand : IConsoleCommand
 }
 
 [AdminCommand(AdminFlags.Admin)]
-public sealed class PlayTimeAddRoleCommand : IConsoleCommand
+public sealed partial class PlayTimeAddRoleCommand : IConsoleCommand
 {
     [Dependency] private readonly IPlayerManager _playerManager = default!;
     [Dependency] private readonly PlayTimeTrackingManager _playTimeTracking = default!;
@@ -207,7 +207,7 @@ public sealed class PlayTimeAddRoleCommand : IConsoleCommand
 }
 
 [AdminCommand(AdminFlags.Admin)]
-public sealed class PlayTimeGetOverallCommand : IConsoleCommand
+public sealed partial class PlayTimeGetOverallCommand : IConsoleCommand
 {
     [Dependency] private readonly IPlayerManager _playerManager = default!;
     [Dependency] private readonly PlayTimeTrackingManager _playTimeTracking = default!;
@@ -252,7 +252,7 @@ public sealed class PlayTimeGetOverallCommand : IConsoleCommand
 }
 
 [AdminCommand(AdminFlags.Admin)]
-public sealed class PlayTimeGetRoleCommand : IConsoleCommand
+public sealed partial class PlayTimeGetRoleCommand : IConsoleCommand
 {
     [Dependency] private readonly IPlayerManager _playerManager = default!;
     [Dependency] private readonly PlayTimeTrackingManager _playTimeTracking = default!;
@@ -331,7 +331,7 @@ public sealed class PlayTimeGetRoleCommand : IConsoleCommand
 /// Saves the timers for a particular player immediately
 /// </summary>
 [AdminCommand(AdminFlags.Admin)]
-public sealed class PlayTimeSaveCommand : IConsoleCommand
+public sealed partial class PlayTimeSaveCommand : IConsoleCommand
 {
     [Dependency] private readonly IPlayerManager _playerManager = default!;
     [Dependency] private readonly PlayTimeTrackingManager _playTimeTracking = default!;
@@ -373,7 +373,7 @@ public sealed class PlayTimeSaveCommand : IConsoleCommand
 }
 
 [AdminCommand(AdminFlags.Debug)]
-public sealed class PlayTimeFlushCommand : IConsoleCommand
+public sealed partial class PlayTimeFlushCommand : IConsoleCommand
 {
     [Dependency] private readonly IPlayerManager _playerManager = default!;
     [Dependency] private readonly PlayTimeTrackingManager _playTimeTracking = default!;

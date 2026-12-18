@@ -20,7 +20,7 @@ public enum HumanoidMarkingModifierKey
 }
 
 [Serializable, NetSerializable]
-public sealed class HumanoidMarkingModifierMarkingSetMessage : BoundUserInterfaceMessage
+public sealed partial class HumanoidMarkingModifierMarkingSetMessage : BoundUserInterfaceMessage
 {
     public MarkingSet MarkingSet { get; }
     public bool ResendState { get; }
@@ -33,7 +33,7 @@ public sealed class HumanoidMarkingModifierMarkingSetMessage : BoundUserInterfac
 }
 
 [Serializable, NetSerializable]
-public sealed class HumanoidMarkingModifierBaseLayersSetMessage : BoundUserInterfaceMessage
+public sealed partial class HumanoidMarkingModifierBaseLayersSetMessage : BoundUserInterfaceMessage
 {
     public HumanoidMarkingModifierBaseLayersSetMessage(HumanoidVisualLayers layer, CustomBaseLayerInfo? info, bool resendState)
     {
@@ -48,7 +48,7 @@ public sealed class HumanoidMarkingModifierBaseLayersSetMessage : BoundUserInter
 }
 
 [Serializable, NetSerializable]
-public sealed class HumanoidMarkingModifierState : BoundUserInterfaceState
+public sealed partial class HumanoidMarkingModifierState : BoundUserInterfaceState
 {
     // TODO just use the component state, remove the BUI state altogether.
     public HumanoidMarkingModifierState(

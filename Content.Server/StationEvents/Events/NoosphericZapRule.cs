@@ -21,7 +21,7 @@ namespace Content.Server.StationEvents.Events;
 /// <summary>
 /// Zaps everyone, rolling psionics and disorienting them
 /// </summary>
-internal sealed class NoosphericZapRule : StationEventSystem<NoosphericZapRuleComponent>
+internal sealed partial class NoosphericZapRule : StationEventSystem<NoosphericZapRuleComponent>
 {
     [Dependency] private readonly MobStateSystem _mobStateSystem = default!;
     [Dependency] private readonly StunSystem _stunSystem = default!;

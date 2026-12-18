@@ -15,13 +15,13 @@ namespace Content.Shared.Chemistry
     /// <summary>
     /// This class holds constants that are shared between client and server.
     /// </summary>
-    public sealed class SharedReagentDispenser
+    public sealed partial class SharedReagentDispenser
     {
         public const string OutputSlotName = "beakerSlot";
     }
 
     [Serializable, NetSerializable]
-    public sealed class ReagentDispenserSetDispenseAmountMessage : BoundUserInterfaceMessage
+    public sealed partial class ReagentDispenserSetDispenseAmountMessage : BoundUserInterfaceMessage
     {
         public readonly ReagentDispenserDispenseAmount ReagentDispenserDispenseAmount;
 
@@ -72,7 +72,7 @@ namespace Content.Shared.Chemistry
     }
 
     [Serializable, NetSerializable]
-    public sealed class ReagentDispenserDispenseReagentMessage : BoundUserInterfaceMessage
+    public sealed partial class ReagentDispenserDispenseReagentMessage : BoundUserInterfaceMessage
     {
         public readonly string SlotId;
 
@@ -83,7 +83,7 @@ namespace Content.Shared.Chemistry
     }
 
     [Serializable, NetSerializable]
-    public sealed class ReagentDispenserClearContainerSolutionMessage : BoundUserInterfaceMessage
+    public sealed partial class ReagentDispenserClearContainerSolutionMessage : BoundUserInterfaceMessage
     {
 
     }
@@ -102,7 +102,7 @@ namespace Content.Shared.Chemistry
     }
 
     [Serializable, NetSerializable]
-    public sealed class ReagentInventoryItem(string storageSlotId, string reagentLabel, string storedAmount, Color reagentColor)
+    public sealed partial class ReagentInventoryItem(string storageSlotId, string reagentLabel, string storedAmount, Color reagentColor)
     {
         public string StorageSlotId = storageSlotId;
         public string ReagentLabel = reagentLabel;
@@ -111,7 +111,7 @@ namespace Content.Shared.Chemistry
     }
 
     [Serializable, NetSerializable]
-    public sealed class ReagentDispenserBoundUserInterfaceState : BoundUserInterfaceState
+    public sealed partial class ReagentDispenserBoundUserInterfaceState : BoundUserInterfaceState
     {
         public readonly ContainerInfo? OutputContainer;
 

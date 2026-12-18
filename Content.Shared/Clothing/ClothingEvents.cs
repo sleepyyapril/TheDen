@@ -14,7 +14,7 @@ using Content.Shared.Clothing.Components;
 namespace Content.Shared.Clothing;
 
 /// Raised directed at a piece of clothing to get the set of layers to show on the wearer's sprite
-public sealed class GetEquipmentVisualsEvent(EntityUid equipee, string slot) : EntityEventArgs
+public sealed partial class GetEquipmentVisualsEvent(EntityUid equipee, string slot) : EntityEventArgs
 {
     public readonly EntityUid Equipee = equipee;
     public readonly string Slot = slot;
@@ -33,7 +33,7 @@ public sealed class GetEquipmentVisualsEvent(EntityUid equipee, string slot) : E
 /// <remarks>
 ///     Useful for systems/components that modify the visual layers that an item adds to a player. (e.g. RGB memes)
 /// </remarks>
-public sealed class EquipmentVisualsUpdatedEvent(EntityUid equipee, string slot, HashSet<string> revealedLayers) : EntityEventArgs
+public sealed partial class EquipmentVisualsUpdatedEvent(EntityUid equipee, string slot, HashSet<string> revealedLayers) : EntityEventArgs
 {
     public readonly EntityUid Equipee = equipee;
     public readonly string Slot = slot;

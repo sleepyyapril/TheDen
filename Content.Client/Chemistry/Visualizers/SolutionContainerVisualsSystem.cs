@@ -26,7 +26,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Client.Chemistry.Visualizers;
 
-public sealed class SolutionContainerVisualsSystem : VisualizerSystem<SolutionContainerVisualsComponent>
+public  SolutionContainerVisualsSystem : VisualizerSystem<SolutionContainerVisualsComponent>
 {
     [Dependency] private readonly IPrototypeManager _prototype = default!;
     [Dependency] private readonly ItemSystem _itemSystem = default!;

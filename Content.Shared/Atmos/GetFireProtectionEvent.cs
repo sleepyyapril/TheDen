@@ -14,7 +14,7 @@ namespace Content.Shared.Atmos;
 /// TemperatureProtection is needed for that.
 /// </summary>
 [ByRefEvent]
-public sealed class GetFireProtectionEvent : EntityEventArgs, IInventoryRelayEvent
+public sealed partial class GetFireProtectionEvent : EntityEventArgs, IInventoryRelayEvent
 {
     public SlotFlags TargetSlots { get; } = ~SlotFlags.POCKET;
 

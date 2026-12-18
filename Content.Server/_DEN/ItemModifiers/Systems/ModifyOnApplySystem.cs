@@ -17,7 +17,7 @@ using ModifyOnApplyDoAfterEvent = Content.Shared._DEN.ItemModifiers.Events.Modif
 namespace Content.Server._DEN.ItemModifiers.Systems;
 
 
-public sealed class ModifyOnApplySystem : EntitySystem
+public sealed partial class ModifyOnApplySystem : EntitySystem
 {
     [Dependency] private readonly IComponentFactory _componentFactory = default!;
     [Dependency] private readonly SharedPopupSystem _popupSystem = default!;

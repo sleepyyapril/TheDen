@@ -543,7 +543,7 @@ namespace Content.Client.Options.UI.Tabs
             _deferCommands.Clear();
         }
 
-        private sealed class KeyControl : Control
+        private  KeyControl : Control
         {
             public readonly BoundKeyFunction Function;
             public readonly BindButton BindButton1;
@@ -592,7 +592,7 @@ namespace Content.Client.Options.UI.Tabs
             }
         }
 
-        private sealed class BindButton : Control
+        private  BindButton : Control
         {
             private readonly KeyRebindTab _tab;
             public readonly KeyControl KeyControl;

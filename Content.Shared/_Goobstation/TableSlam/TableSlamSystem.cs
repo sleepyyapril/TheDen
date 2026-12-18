@@ -37,7 +37,7 @@ namespace Content.Shared._Goobstation.TableSlam;
 /// <summary>
 /// This handles...
 /// </summary>
-public sealed class TableSlamSystem : EntitySystem
+public sealed partial class TableSlamSystem : EntitySystem
 {
     [Dependency] private readonly PullingSystem _pullingSystem = default!;
     [Dependency] private readonly SharedTransformSystem _transformSystem = default!;

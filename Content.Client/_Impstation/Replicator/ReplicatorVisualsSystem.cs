@@ -15,7 +15,7 @@ using Robust.Client.GameObjects;
 
 namespace Content.Client._Impstation.Replicator;
 
-public sealed class ReplicatorVisualsSystem : EntitySystem
+public  ReplicatorVisualsSystem : EntitySystem
 {
     [Dependency] private readonly AppearanceSystem _appearance = default!;
     [Dependency] private readonly MobStateSystem _mobState = default!;

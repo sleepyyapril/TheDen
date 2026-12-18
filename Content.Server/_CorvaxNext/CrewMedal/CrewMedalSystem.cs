@@ -15,7 +15,7 @@ using System.Text;
 
 namespace Content.Server._CorvaxNext.CrewMedal;
 
-public sealed class CrewMedalSystem : SharedCrewMedalSystem
+public sealed partial class CrewMedalSystem : SharedCrewMedalSystem
 {
     [Dependency] private readonly ISharedAdminLogManager _adminLogger = default!;
     [Dependency] private readonly SharedPopupSystem _popupSystem = default!;

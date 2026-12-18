@@ -59,7 +59,7 @@ public sealed partial class SelectableAmmoPrototype : IPrototype, ICloneable
     }
 }
 
-public sealed class SelectableAmmoWeaponFlags;
+public sealed partial class SelectableAmmoWeaponFlags;
 
 [Serializable, NetSerializable]
 [Flags, FlagsFor(typeof(SelectableAmmoWeaponFlags))]

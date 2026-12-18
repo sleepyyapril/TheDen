@@ -23,7 +23,7 @@ using Robust.Shared.Utility;
 namespace Content.Client.UserInterface.Systems.Ghost.Controls.Roles;
 
 [UsedImplicitly]
-public sealed class MakeGhostRoleEui : BaseEui
+public  MakeGhostRoleEui : BaseEui
 {
     [Dependency] private readonly IEntityManager _entManager = default!;
     [Dependency] private readonly IPlayerManager _playerManager = default!;

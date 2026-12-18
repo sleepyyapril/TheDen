@@ -13,7 +13,7 @@ using Robust.Shared.Upload;
 
 namespace Content.Server.Administration;
 
-public sealed class ContentNetworkResourceManager
+public sealed partial class ContentNetworkResourceManager
 {
     [Dependency] private readonly IServerDbManager _serverDb = default!;
     [Dependency] private readonly NetworkResourceManager _netRes = default!;

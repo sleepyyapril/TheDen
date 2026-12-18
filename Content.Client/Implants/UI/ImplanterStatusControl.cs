@@ -16,7 +16,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Client.Implants.UI;
 
-public sealed class ImplanterStatusControl : Control
+public  ImplanterStatusControl : Control
 {
     private readonly ImplanterComponent _parent;
     private readonly RichTextLabel _label;

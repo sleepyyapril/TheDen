@@ -13,7 +13,7 @@ using JetBrains.Annotations;
 namespace Content.Client.Administration.UI.BanPanel;
 
 [UsedImplicitly]
-public sealed class BanPanelEui : BaseEui
+public  BanPanelEui : BaseEui
 {
     private BanPanel BanPanel { get; }
 

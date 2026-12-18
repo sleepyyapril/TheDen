@@ -8,7 +8,7 @@ using Content.Shared.Weapons.Ranged.Events;
 
 namespace Content.Server.Administration.Systems;
 
-public sealed class AdminGunSystem : EntitySystem
+public sealed partial class AdminGunSystem : EntitySystem
 {
     public override void Initialize()
     {

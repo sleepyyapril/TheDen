@@ -18,7 +18,7 @@ namespace Content.Server.Ninja.Systems;
 /// <summary>
 /// Handles the toggle gloves action.
 /// </summary>
-public sealed class NinjaGlovesSystem : SharedNinjaGlovesSystem
+public sealed partial class NinjaGlovesSystem : SharedNinjaGlovesSystem
 {
     [Dependency] private readonly SharedMindSystem _mind = default!;
     [Dependency] private readonly SharedObjectivesSystem _objectives = default!;

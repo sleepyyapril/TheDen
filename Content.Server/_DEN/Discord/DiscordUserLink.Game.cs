@@ -35,7 +35,7 @@ public sealed partial class DiscordUserLink
 }
 
 [AnyCommand]
-public sealed class VerifyCommand : IConsoleCommand
+public sealed partial class VerifyCommand : IConsoleCommand
 {
     public string Command => "verify";
     public string Description => "Verify your discord account with your SS14 account.";
@@ -56,7 +56,7 @@ public sealed class VerifyCommand : IConsoleCommand
 }
 
 [AdminCommand(AdminFlags.Host)]
-public sealed class ReloadBot : IConsoleCommand
+public sealed partial class ReloadBot : IConsoleCommand
 {
     public string Command => "reloadbot";
     public string Description => "Reloads the discord integration bot.";

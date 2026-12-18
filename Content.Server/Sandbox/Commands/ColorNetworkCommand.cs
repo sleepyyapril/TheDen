@@ -23,7 +23,7 @@ using Robust.Shared.Console;
 namespace Content.Server.Sandbox.Commands
 {
     [AnyCommand]
-    public sealed class ColorNetworkCommand : IConsoleCommand
+    public sealed partial class ColorNetworkCommand : IConsoleCommand
     {
         [Dependency] private readonly IEntityManager _entManager = default!;
 

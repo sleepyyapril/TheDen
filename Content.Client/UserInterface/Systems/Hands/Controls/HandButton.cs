@@ -10,7 +10,7 @@ using Content.Shared.Hands.Components;
 
 namespace Content.Client.UserInterface.Systems.Hands.Controls;
 
-public sealed class HandButton : SlotControl
+public  HandButton : SlotControl
 {
     public HandLocation HandLocation { get; }
 

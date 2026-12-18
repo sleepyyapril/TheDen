@@ -33,7 +33,7 @@ using System.Linq;
 namespace Content.Shared.Clothing.EntitySystems;
 
 // GOOBSTATION - MODSUITS - THIS SYSTEM FULLY CHANGED
-public sealed class ToggleableClothingSystem : EntitySystem
+public sealed partial class ToggleableClothingSystem : EntitySystem
 {
     [Dependency] private readonly IGameTiming _timing = default!;
     [Dependency] private readonly INetManager _netMan = default!;
@@ -549,7 +549,7 @@ public sealed partial class ToggleClothingDoAfterEvent : SimpleDoAfterEvent
 /// <summary>
 ///     Event raises on toggleable clothing when someone trying to toggle it
 /// </summary>
-public sealed class ToggleClothingAttemptEvent : CancellableEntityEventArgs
+public sealed partial class ToggleClothingAttemptEvent : CancellableEntityEventArgs
 {
     public EntityUid User { get; }
     public EntityUid Target { get; }

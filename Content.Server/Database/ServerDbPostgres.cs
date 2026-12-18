@@ -605,7 +605,7 @@ WHERE to_tsvector('english'::regconfig, a.message) @@ websearch_to_tsquery('engl
             return await GetDbImpl(cancel, name);
         }
 
-        private sealed class DbGuardImpl : DbGuard
+        private sealed partial class DbGuardImpl : DbGuard
         {
             private readonly ServerDbPostgres _db;
 

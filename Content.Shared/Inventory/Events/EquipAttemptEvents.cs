@@ -51,7 +51,7 @@ public abstract class EquipAttemptBase : CancellableEntityEventArgs
     }
 }
 
-public sealed class BeingEquippedAttemptEvent : EquipAttemptBase
+public sealed partial class BeingEquippedAttemptEvent : EquipAttemptBase
 {
     public BeingEquippedAttemptEvent(EntityUid equipee, EntityUid equipTarget, EntityUid equipment,
         SlotDefinition slotDefinition) : base(equipee, equipTarget, equipment, slotDefinition)
@@ -59,7 +59,7 @@ public sealed class BeingEquippedAttemptEvent : EquipAttemptBase
     }
 }
 
-public sealed class IsEquippingAttemptEvent : EquipAttemptBase
+public sealed partial class IsEquippingAttemptEvent : EquipAttemptBase
 {
     public IsEquippingAttemptEvent(EntityUid equipee, EntityUid equipTarget, EntityUid equipment,
         SlotDefinition slotDefinition) : base(equipee, equipTarget, equipment, slotDefinition)

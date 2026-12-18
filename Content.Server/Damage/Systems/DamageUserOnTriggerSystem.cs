@@ -13,7 +13,7 @@ using Content.Shared.Damage;
 namespace Content.Server.Damage.Systems;
 
 // System for damage that occurs on specific trigger, towards the user..
-public sealed class DamageUserOnTriggerSystem : EntitySystem
+public sealed partial class DamageUserOnTriggerSystem : EntitySystem
 {
     [Dependency] private readonly DamageableSystem _damageableSystem = default!;
 
@@ -45,7 +45,7 @@ public sealed class DamageUserOnTriggerSystem : EntitySystem
     }
 }
 
-public sealed class BeforeDamageUserOnTriggerEvent : EntityEventArgs
+public sealed partial class BeforeDamageUserOnTriggerEvent : EntityEventArgs
 {
     public DamageSpecifier Damage { get; set;  }
     public EntityUid Tripper { get; }

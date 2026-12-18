@@ -10,7 +10,7 @@ using Content.Shared.Inventory;
 
 namespace Content.Server._Goobstation.Flashbang;
 
-public sealed class FlashbangSystem : EntitySystem
+public sealed partial class FlashbangSystem : EntitySystem
 {
     [Dependency] private readonly StunSystem _stun = default!;
 

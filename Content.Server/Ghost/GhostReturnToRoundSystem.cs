@@ -19,7 +19,7 @@ using Robust.Shared.Serialization.TypeSerializers.Implementations;
 
 namespace Content.Server.Ghost;
 
-public sealed class GhostReturnToRoundSystem : EntitySystem
+public sealed partial class GhostReturnToRoundSystem : EntitySystem
 {
     [Dependency] private readonly MindSystem _mindSystem = default!; // WD EDIT
     [Dependency] private readonly IChatManager _chatManager = default!;

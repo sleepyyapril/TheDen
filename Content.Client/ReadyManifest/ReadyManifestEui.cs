@@ -14,7 +14,7 @@ using JetBrains.Annotations;
 namespace Content.Client.ReadyManifest;
 
 [UsedImplicitly]
-public sealed class ReadyManifestEui : BaseEui
+public  ReadyManifestEui : BaseEui
 {
     private readonly ReadyManifestUi _window;
 

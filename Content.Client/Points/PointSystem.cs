@@ -15,7 +15,7 @@ using Robust.Client.UserInterface.Controls;
 namespace Content.Client.Points;
 
 /// <inheritdoc/>
-public sealed class PointSystem : SharedPointSystem
+public  PointSystem : SharedPointSystem
 {
     [Dependency] private readonly CharacterInfoSystem _characterInfo = default!;
 

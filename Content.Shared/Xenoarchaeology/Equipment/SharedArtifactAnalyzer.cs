@@ -20,33 +20,33 @@ public enum ArtifactAnalzyerUiKey : byte
 }
 
 [Serializable, NetSerializable]
-public sealed class AnalysisConsoleServerSelectionMessage : BoundUserInterfaceMessage
+public sealed partial class AnalysisConsoleServerSelectionMessage : BoundUserInterfaceMessage
 {
 }
 
 [Serializable, NetSerializable]
-public sealed class AnalysisConsoleScanButtonPressedMessage : BoundUserInterfaceMessage
+public sealed partial class AnalysisConsoleScanButtonPressedMessage : BoundUserInterfaceMessage
 {
 }
 
 [Serializable, NetSerializable]
-public sealed class AnalysisConsolePrintButtonPressedMessage : BoundUserInterfaceMessage
+public sealed partial class AnalysisConsolePrintButtonPressedMessage : BoundUserInterfaceMessage
 {
 }
 
 [Serializable, NetSerializable]
-public sealed class AnalysisConsoleExtractButtonPressedMessage : BoundUserInterfaceMessage
+public sealed partial class AnalysisConsoleExtractButtonPressedMessage : BoundUserInterfaceMessage
 {
 }
 
 [Serializable, NetSerializable]
-public sealed class AnalysisConsoleBiasButtonPressedMessage(bool isDown) : BoundUserInterfaceMessage
+public sealed partial class AnalysisConsoleBiasButtonPressedMessage(bool isDown) : BoundUserInterfaceMessage
 {
     public bool IsDown = isDown;
 }
 
 [Serializable, NetSerializable]
-public sealed class AnalysisConsoleUpdateState(
+public sealed partial class AnalysisConsoleUpdateState(
     NetEntity? artifact,
     bool analyzerConnected,
     bool serverConnected,

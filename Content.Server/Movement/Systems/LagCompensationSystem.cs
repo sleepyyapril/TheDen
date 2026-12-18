@@ -19,7 +19,7 @@ namespace Content.Server.Movement.Systems;
 /// Stores a buffer of previous positions of the relevant entity.
 /// Can be used to check the entity's position at a recent point in time.
 /// </summary>
-public sealed class LagCompensationSystem : EntitySystem
+public sealed partial class LagCompensationSystem : EntitySystem
 {
     [Dependency] private readonly IGameTiming _timing = default!;
 

@@ -8,7 +8,7 @@ using System.Diagnostics.CodeAnalysis;
 namespace Content.Server._DEN.Discord;
 
 
-public sealed class DiscordArguments(string rawArguments, List<string> arguments)
+public sealed partial class DiscordArguments(string rawArguments, List<string> arguments)
 {
     public string RawArguments { get; set; } = rawArguments;
     public List<string> Arguments { get; set; } = arguments;

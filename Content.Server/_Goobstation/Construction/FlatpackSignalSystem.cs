@@ -13,7 +13,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Server._Goobstation.Construction;
 
-public sealed class FlatpackSignalSystem : EntitySystem
+public sealed partial class FlatpackSignalSystem : EntitySystem
 {
     public static readonly ProtoId<SinkPortPrototype> OnPort = "On";
 

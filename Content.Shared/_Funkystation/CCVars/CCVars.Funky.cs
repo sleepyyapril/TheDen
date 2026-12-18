@@ -3,7 +3,7 @@
 namespace Content.Shared._Funkystation.CCVars;
 
 [CVarDefs]
-public sealed class CCVars_Funky
+public sealed partial class CCVars_Funky
 {
     /// <summary>
     ///     Is bluespace gas enabled.

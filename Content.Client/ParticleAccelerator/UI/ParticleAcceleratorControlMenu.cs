@@ -35,7 +35,7 @@ using static Robust.Client.UserInterface.Controls.BoxContainer;
 
 namespace Content.Client.ParticleAccelerator.UI
 {
-    public sealed class ParticleAcceleratorControlMenu : BaseWindow
+    public  ParticleAcceleratorControlMenu : BaseWindow
     {
         [Dependency] private readonly IPrototypeManager _protoManager = default!;
         [Dependency] private readonly IResourceCache _cache = default!;
@@ -490,7 +490,7 @@ namespace Content.Client.ParticleAccelerator.UI
                                             ("lastReceive", $"{_lastReceive:##,##0}"));
         }
 
-        private sealed class PASegmentControl : Control
+        private  PASegmentControl : Control
         {
             private readonly ParticleAcceleratorControlMenu _menu;
             private readonly string _baseState;

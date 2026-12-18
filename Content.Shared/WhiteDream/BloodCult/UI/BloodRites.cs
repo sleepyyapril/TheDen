@@ -16,7 +16,7 @@ public enum BloodRitesUiKey : byte
 }
 
 [Serializable, NetSerializable]
-public sealed class BloodRitesUiState(Dictionary<EntProtoId, float> crafts, FixedPoint2 storedBlood)
+public sealed partial class BloodRitesUiState(Dictionary<EntProtoId, float> crafts, FixedPoint2 storedBlood)
     : BoundUserInterfaceState
 {
     public Dictionary<EntProtoId, float> Crafts = crafts;
@@ -24,7 +24,7 @@ public sealed class BloodRitesUiState(Dictionary<EntProtoId, float> crafts, Fixe
 }
 
 [Serializable, NetSerializable]
-public sealed class BloodRitesMessage(EntProtoId selectedProto) : BoundUserInterfaceMessage
+public sealed partial class BloodRitesMessage(EntProtoId selectedProto) : BoundUserInterfaceMessage
 {
     public EntProtoId SelectedProto = selectedProto;
 }

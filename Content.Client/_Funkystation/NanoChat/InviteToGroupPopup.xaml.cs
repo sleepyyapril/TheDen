@@ -81,7 +81,7 @@ public sealed partial class InviteToGroupPopup : DefaultWindow
         SearchInput.Text = string.Empty;
     }
 
-    private sealed class ContactContainer : PanelContainer
+    private  ContactContainer : PanelContainer
     {
         public ContactContainer(NanoChatRecipient contact, bool isEvenRow, Action<uint>? onInvite)
         {

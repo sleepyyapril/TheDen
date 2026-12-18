@@ -24,7 +24,7 @@ using DrawDepth = Content.Shared.DrawDepth.DrawDepth;
 
 namespace Content.Client.Commands;
 
-internal sealed class ShowMarkersCommand : LocalizedCommands
+internal  ShowMarkersCommand : LocalizedCommands
 {
     [Dependency] private readonly IEntitySystemManager _entitySystemManager = default!;
 
@@ -38,7 +38,7 @@ internal sealed class ShowMarkersCommand : LocalizedCommands
     }
 }
 
-internal sealed class ShowSubFloor : LocalizedCommands
+internal  ShowSubFloor : LocalizedCommands
 {
     [Dependency] private readonly IEntitySystemManager _entitySystemManager = default!;
 
@@ -52,7 +52,7 @@ internal sealed class ShowSubFloor : LocalizedCommands
     }
 }
 
-internal sealed class ShowSubFloorForever : LocalizedCommands
+internal  ShowSubFloorForever : LocalizedCommands
 {
     [Dependency] private readonly IEntitySystemManager _entitySystemManager = default!;
 
@@ -75,7 +75,7 @@ internal sealed class ShowSubFloorForever : LocalizedCommands
     }
 }
 
-internal sealed class NotifyCommand : LocalizedCommands
+internal  NotifyCommand : LocalizedCommands
 {
     [Dependency] private readonly IEntitySystemManager _entitySystemManager = default!;
 

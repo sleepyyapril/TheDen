@@ -25,7 +25,7 @@ using Robust.Shared.Prototypes;
 namespace Content.Server._DV.Administration.Commands;
 
 [AdminCommand(AdminFlags.Admin)]
-public sealed class LoadCharacter : IConsoleCommand
+public sealed partial class LoadCharacter : IConsoleCommand
 {
     [Dependency] private readonly IEntitySystemManager _entitySys = default!;
     [Dependency] private readonly IEntityManager _entityManager = default!;

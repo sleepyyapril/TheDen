@@ -97,7 +97,7 @@ public sealed partial class HumanoidMarkingModifierWindow : DefaultWindow
         MarkingPickerWidget.SetData(markings, species, sex, skinColor, eyesColor);
     }
 
-    private sealed class HumanoidBaseLayerModifier : BoxContainer
+    private  HumanoidBaseLayerModifier : BoxContainer
     {
         private CheckBox _enable;
         private LineEdit _lineEdit;

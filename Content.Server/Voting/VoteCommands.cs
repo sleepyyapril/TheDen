@@ -34,7 +34,7 @@ using Robust.Shared.Console;
 namespace Content.Server.Voting
 {
     [AnyCommand]
-    public sealed class CreateVoteCommand : IConsoleCommand
+    public sealed partial class CreateVoteCommand : IConsoleCommand
     {
         [Dependency] private readonly IAdminLogManager _adminLogger = default!;
 
@@ -81,7 +81,7 @@ namespace Content.Server.Voting
     }
 
     [AdminCommand(AdminFlags.Admin)]
-    public sealed class CreateCustomCommand : IConsoleCommand
+    public sealed partial class CreateCustomCommand : IConsoleCommand
     {
         [Dependency] private readonly IAdminLogManager _adminLogger = default!;
         [Dependency] private readonly IEntitySystemManager _entitySystem = default!;
@@ -246,7 +246,7 @@ namespace Content.Server.Voting
 
 
     [AnyCommand]
-    public sealed class VoteCommand : IConsoleCommand
+    public sealed partial class VoteCommand : IConsoleCommand
     {
         public string Command => "vote";
         public string Description => Loc.GetString("cmd-vote-desc");
@@ -305,7 +305,7 @@ namespace Content.Server.Voting
     }
 
     [AnyCommand]
-    public sealed class ListVotesCommand : IConsoleCommand
+    public sealed partial class ListVotesCommand : IConsoleCommand
     {
         public string Command => "listvotes";
         public string Description => Loc.GetString("cmd-listvotes-desc");
@@ -323,7 +323,7 @@ namespace Content.Server.Voting
     }
 
     [AdminCommand(AdminFlags.Admin)]
-    public sealed class CancelVoteCommand : IConsoleCommand
+    public sealed partial class CancelVoteCommand : IConsoleCommand
     {
         [Dependency] private readonly IAdminLogManager _adminLogger = default!;
 

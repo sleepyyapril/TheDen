@@ -13,7 +13,7 @@ using Robust.Shared.Network;
 namespace Content.Shared.RpConsume;
 
 
-public sealed class RpConsumeSystem : EntitySystem
+public sealed partial class RpConsumeSystem : EntitySystem
 {
     [Dependency] private readonly SharedPopupSystem _popupSystem = default!;
     [Dependency] private readonly SharedDoAfterSystem _doAfter = default!;

@@ -32,7 +32,7 @@ using Robust.Shared.Player;
 namespace Content.Server.Construction.Commands
 {
     [AdminCommand(AdminFlags.Mapping)]
-    sealed class TileWindowsCommand : IConsoleCommand
+    sealed partial class TileWindowsCommand : IConsoleCommand
     {
         // ReSharper disable once StringLiteralTypo
         public string Command => "tilewindows";

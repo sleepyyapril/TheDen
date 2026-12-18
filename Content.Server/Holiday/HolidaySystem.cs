@@ -20,7 +20,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Server.Holiday
 {
-    public sealed class HolidaySystem : EntitySystem
+    public sealed partial class HolidaySystem : EntitySystem
     {
         [Dependency] private readonly IConfigurationManager _configManager = default!;
         [Dependency] private readonly IPrototypeManager _prototypeManager = default!;
@@ -149,7 +149,7 @@ namespace Content.Server.Holiday
     /// <summary>
     ///     Event for when the list of currently active holidays has been refreshed.
     /// </summary>
-    public sealed class HolidaysRefreshedEvent : EntityEventArgs
+    public sealed partial class HolidaysRefreshedEvent : EntityEventArgs
     {
         public readonly IEnumerable<HolidayPrototype> Holidays;
 

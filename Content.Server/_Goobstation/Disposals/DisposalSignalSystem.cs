@@ -15,7 +15,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Server._Goobstation.Disposals;
 
-public sealed class DisposalSignalSystem : EntitySystem
+public sealed partial class DisposalSignalSystem : EntitySystem
 {
     [Dependency] private readonly DisposalUnitSystem _disposal = default!;
     [Dependency] private readonly PowerReceiverSystem _power = default!;

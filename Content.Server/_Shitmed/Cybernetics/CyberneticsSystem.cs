@@ -14,7 +14,7 @@ using Content.Shared._Shitmed.Cybernetics;
 
 namespace Content.Server._Shitmed.Cybernetics;
 
-internal sealed class CyberneticsSystem : EntitySystem
+internal sealed partial class CyberneticsSystem : EntitySystem
 {
     public override void Initialize()
     {

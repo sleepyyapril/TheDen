@@ -40,7 +40,7 @@ using Robust.Shared.Serialization.TypeSerializers.Implementations;
 
 namespace Content.Server._Impstation.Replicator;
 
-public sealed class ReplicatorNestSystem : SharedReplicatorNestSystem
+public sealed partial class ReplicatorNestSystem : SharedReplicatorNestSystem
 {
     [Dependency] private readonly IGameTiming _timing = default!;
     [Dependency] private readonly IRobustRandom _random = default!;

@@ -14,7 +14,7 @@ using Robust.Shared.Prototypes;
 namespace Content.Client.Doors;
 
 /// <inheritdoc/>
-public sealed class TurnstileSystem : SharedTurnstileSystem
+public  TurnstileSystem : SharedTurnstileSystem
 {
     [Dependency] private readonly AnimationPlayerSystem _animationPlayer = default!;
 

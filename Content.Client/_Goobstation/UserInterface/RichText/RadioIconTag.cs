@@ -12,7 +12,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Goobstation.UIKit.UserInterface.RichText;
 
-public sealed class RadioIconTag : BaseTextureTag
+public  RadioIconTag : BaseTextureTag
 {
     [Dependency] private readonly IConfigurationManager _cfg = default!;
     [Dependency] private readonly IResourceCache _cache = default!;

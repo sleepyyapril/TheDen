@@ -10,7 +10,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Client._DV.Body;
 
-public sealed class LightLevelHealthSystem : SharedLightLevelHealthSystem
+public  LightLevelHealthSystem : SharedLightLevelHealthSystem
 {
     [Dependency] private readonly AlertsSystem _alerts = default!;
     [Dependency] private readonly IPlayerManager _player = default!;

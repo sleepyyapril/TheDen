@@ -11,7 +11,7 @@ using System.Numerics;
 
 namespace Content.Client.Cocoon
 {
-    public sealed class CocoonSystem : EntitySystem
+    public  CocoonSystem : EntitySystem
     {
         public override void Initialize()
         {

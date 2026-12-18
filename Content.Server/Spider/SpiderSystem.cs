@@ -15,7 +15,7 @@ using Content.Shared.Nutrition.Components;
 
 namespace Content.Server.Spider;
 
-public sealed class SpiderSystem : SharedSpiderSystem
+public sealed partial class SpiderSystem : SharedSpiderSystem
 {
     [Dependency] private readonly PopupSystem _popup = default!;
     [Dependency] private readonly HungerSystem _hungerSystem = default!;

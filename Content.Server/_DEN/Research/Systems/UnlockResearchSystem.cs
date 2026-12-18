@@ -16,7 +16,7 @@ namespace Content.Server._DEN.Research.Systems;
 /// <summary>
 /// This handles unlocking specific research on map initialization of the component.
 /// </summary>
-public sealed class UnlockResearchSystem : EntitySystem
+public sealed partial class UnlockResearchSystem : EntitySystem
 {
     [Dependency] private readonly ResearchSystem _research = default!;
     [Dependency] private readonly IPrototypeManager _prototype = default!;

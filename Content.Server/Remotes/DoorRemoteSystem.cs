@@ -29,7 +29,7 @@ using Content.Shared.Remotes.Components;
 
 namespace Content.Shared.Remotes
 {
-    public sealed class DoorRemoteSystem : SharedDoorRemoteSystem
+    public sealed partial class DoorRemoteSystem : SharedDoorRemoteSystem
     {
         [Dependency] private readonly IAdminLogManager _adminLogger = default!;
         [Dependency] private readonly AirlockSystem _airlock = default!;

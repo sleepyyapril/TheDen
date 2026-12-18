@@ -13,7 +13,7 @@ namespace Content.Shared.Damage.ForceSay;
 ///     that COMMANDS them to speak the current message in their chatbox
 /// </summary>
 [Serializable, NetSerializable]
-public sealed class DamageForceSayEvent : EntityEventArgs
+public sealed partial class DamageForceSayEvent : EntityEventArgs
 {
     public string? Suffix;
 }

@@ -14,7 +14,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Client.Chemistry.UI;
 
-public sealed class FillableOneTimeInjectorStatusControl : Control
+public  FillableOneTimeInjectorStatusControl : Control
 {
     private readonly Entity<FillableOneTimeInjectorComponent> _parent;
     private readonly SharedSolutionContainerSystem _solutionContainers;

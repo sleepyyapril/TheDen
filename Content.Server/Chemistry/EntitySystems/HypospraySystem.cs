@@ -47,7 +47,7 @@ using Robust.Server.Player;
 
 namespace Content.Server.Chemistry.EntitySystems;
 
-public sealed class HypospraySystem : SharedHypospraySystem
+public sealed partial class HypospraySystem : SharedHypospraySystem
 {
     [Dependency] private readonly SharedDoAfterSystem _doAfter = default!;
     [Dependency] private readonly AtmosphereSystem _atmosphere = default!;

@@ -13,7 +13,7 @@ namespace Content.Shared.Weapons.Ranged.Events;
 /// Raised whenever a muzzle flash client-side entity needs to be spawned.
 /// </summary>
 [Serializable, NetSerializable]
-public sealed class MuzzleFlashEvent : EntityEventArgs
+public sealed partial class MuzzleFlashEvent : EntityEventArgs
 {
     public NetEntity Uid;
     public string Prototype;

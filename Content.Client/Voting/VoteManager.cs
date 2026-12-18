@@ -49,7 +49,7 @@ namespace Content.Client.Voting
         event Action CanCallStandardVotesChanged;
     }
 
-    public sealed class VoteManager : IVoteManager
+    public  VoteManager : IVoteManager
     {
         [Dependency] private readonly IAudioManager _audio = default!;
         [Dependency] private readonly IBaseClient _client = default!;
@@ -250,7 +250,7 @@ namespace Content.Client.Voting
             _console.LocalShell.RemoteExecuteCommand($"vote {voteId} {option}");
         }
 
-        public sealed class ActiveVote
+        public  ActiveVote
         {
             public VoteEntry[] Entries = default!;
 
@@ -268,7 +268,7 @@ namespace Content.Client.Voting
             }
         }
 
-        public sealed class VoteEntry
+        public  VoteEntry
         {
             public string Text { get; }
             public int Votes { get; set; }

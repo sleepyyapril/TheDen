@@ -31,7 +31,7 @@ using Robust.Shared.Random;
 namespace Content.Server.RatKing
 {
     /// <inheritdoc/>
-    public sealed class RatKingSystem : SharedRatKingSystem
+    public sealed partial class RatKingSystem : SharedRatKingSystem
     {
         [Dependency] private readonly AtmosphereSystem _atmos = default!;
         [Dependency] private readonly ChatSystem _chat = default!;

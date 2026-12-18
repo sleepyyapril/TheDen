@@ -37,7 +37,7 @@ public sealed partial class EntityWorldTargetActionComponent : BaseTargetActionC
 }
 
 [Serializable, NetSerializable]
-public sealed class EntityWorldTargetActionComponentState(
+public sealed partial class EntityWorldTargetActionComponentState(
     EntityWorldTargetActionComponent component,
     IEntityManager entManager)
     : BaseActionComponentState(component, entManager)

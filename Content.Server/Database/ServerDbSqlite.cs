@@ -44,7 +44,7 @@ namespace Content.Server.Database
     ///     Provides methods to retrieve and update character preferences.
     ///     Don't use this directly, go through <see cref="ServerPreferencesManager" /> instead.
     /// </summary>
-    public sealed class ServerDbSqlite : ServerDbBase
+    public sealed partial class ServerDbSqlite : ServerDbBase
     {
         private readonly Func<DbContextOptions<SqliteServerDbContext>> _options;
 
@@ -585,7 +585,7 @@ namespace Content.Server.Database
             return await GetDbImpl(cancel, name).ConfigureAwait(false);
         }
 
-        private sealed class DbGuardImpl : DbGuard
+        private sealed partial class DbGuardImpl : DbGuard
         {
             private readonly ServerDbSqlite _db;
             private readonly SqliteServerDbContext _ctx;
@@ -606,7 +606,7 @@ namespace Content.Server.Database
             }
         }
 
-        private sealed class ConcurrencySemaphore
+        private sealed partial class ConcurrencySemaphore
         {
             private readonly bool _synchronous;
             private readonly SemaphoreSlim _semaphore;

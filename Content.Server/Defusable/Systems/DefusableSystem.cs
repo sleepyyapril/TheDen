@@ -31,7 +31,7 @@ using Robust.Shared.Audio.Systems;
 namespace Content.Server.Defusable.Systems;
 
 /// <inheritdoc/>
-public sealed class DefusableSystem : SharedDefusableSystem
+public sealed partial class DefusableSystem : SharedDefusableSystem
 {
     [Dependency] private readonly SharedAppearanceSystem _appearance = default!;
     [Dependency] private readonly ExplosionSystem _explosion = default!;
@@ -383,7 +383,7 @@ public sealed class DefusableSystem : SharedDefusableSystem
     #endregion
 }
 
-public sealed class BombDefusedEvent : EntityEventArgs
+public sealed partial class BombDefusedEvent : EntityEventArgs
 {
     public EntityUid Entity;
 
@@ -392,7 +392,7 @@ public sealed class BombDefusedEvent : EntityEventArgs
         Entity = entity;
     }
 }
-public sealed class BombArmedEvent : EntityEventArgs
+public sealed partial class BombArmedEvent : EntityEventArgs
 {
     public EntityUid Entity;
 
@@ -401,7 +401,7 @@ public sealed class BombArmedEvent : EntityEventArgs
         Entity = entity;
     }
 }
-public sealed class BombDetonatedEvent : EntityEventArgs
+public sealed partial class BombDetonatedEvent : EntityEventArgs
 {
     public EntityUid Entity;
 

@@ -23,7 +23,7 @@ using Robust.Shared.Random;
 
 namespace Content.Client.Launcher
 {
-    public sealed class LauncherConnecting : Robust.Client.State.State
+    public  LauncherConnecting : Robust.Client.State.State
     {
         [Dependency] private readonly IUserInterfaceManager _userInterfaceManager = default!;
         [Dependency] private readonly IClientNetManager _clientNetManager = default!;

@@ -10,7 +10,7 @@ using Robust.Client.UserInterface.Controllers;
 
 namespace Content.Client._Shitcode.UserActions;
 
-public sealed class UserActionUIController : UIController, IOnSystemChanged<UserActionUISystem>
+public  UserActionUIController : UIController, IOnSystemChanged<UserActionUISystem>
 {
     private UserActionsPanel? _panel;
     private List<BaseTabControl> _tabs = new();

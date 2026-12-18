@@ -25,7 +25,7 @@ namespace Content.Server.Tips;
 /// <summary>
 ///     Handles periodically displaying gameplay tips to all players ingame.
 /// </summary>
-public sealed class TipsSystem : EntitySystem
+public sealed partial class TipsSystem : EntitySystem
 {
     [Dependency] private readonly IChatManager _chat = default!;
     [Dependency] private readonly IPrototypeManager _prototype = default!;

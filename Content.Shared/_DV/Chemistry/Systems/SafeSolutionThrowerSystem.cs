@@ -3,7 +3,7 @@ using Content.Shared._DV.Chemistry.Components;
 
 namespace Content.Shared._DV.Chemistry.Systems;
 
-public sealed class SafeSolutionThrowerSystem : EntitySystem
+public sealed partial class SafeSolutionThrowerSystem : EntitySystem
 {
     [Dependency] private readonly InventorySystem _inventory = default!;
 

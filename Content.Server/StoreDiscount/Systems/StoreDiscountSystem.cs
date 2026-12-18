@@ -19,7 +19,7 @@ namespace Content.Server.StoreDiscount.Systems;
 /// <summary>
 /// Discount system that is part of <see cref="StoreSystem"/>.
 /// </summary>
-public sealed class StoreDiscountSystem : EntitySystem
+public sealed partial class StoreDiscountSystem : EntitySystem
 {
     [ValidatePrototypeId<StoreCategoryPrototype>]
     private const string DiscountedStoreCategoryPrototypeKey = "DiscountedItems";
@@ -296,7 +296,7 @@ public sealed class StoreDiscountSystem : EntitySystem
     }
 
     /// <summary> Map for holding discount categories with their calculated cumulative weight.  </summary>
-    private sealed record CategoriesWithCumulativeWeightMap
+    private sealed partial record CategoriesWithCumulativeWeightMap
     {
         private readonly List<DiscountCategoryPrototype> _categories;
         private readonly List<int> _weights;

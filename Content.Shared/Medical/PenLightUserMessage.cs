@@ -7,7 +7,7 @@ using Robust.Shared.Serialization;
 
 namespace Content.Shared.Medical;
 [Serializable, NetSerializable]
-public sealed class PenLightUserMessage : BoundUserInterfaceMessage
+public sealed partial class PenLightUserMessage : BoundUserInterfaceMessage
 {
     public readonly NetEntity? TargetEntity;
     public bool? Blind;

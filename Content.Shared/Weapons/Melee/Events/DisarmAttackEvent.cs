@@ -10,7 +10,7 @@ using Robust.Shared.Serialization;
 namespace Content.Shared.Weapons.Melee.Events;
 
 [Serializable, NetSerializable]
-public sealed class DisarmAttackEvent : AttackEvent
+public sealed partial class DisarmAttackEvent : AttackEvent
 {
     public NetEntity? Target;
 

@@ -13,7 +13,7 @@ using Content.Shared.Tag;
 
 namespace Content.Server.Implants;
 
-public sealed class SubdermalBionicSyrinxImplantSystem : EntitySystem
+public sealed partial class SubdermalBionicSyrinxImplantSystem : EntitySystem
 {
     [Dependency] private readonly TagSystem _tag = default!;
 

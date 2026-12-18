@@ -16,7 +16,7 @@ using Robust.Shared.Enums;
 
 namespace Content.Client.Access;
 
-public sealed class AccessOverlay : Overlay
+public  AccessOverlay : Overlay
 {
     private const string TextFontPath = "/Fonts/NotoSans/NotoSans-Regular.ttf";
     private const int TextFontSize = 12;

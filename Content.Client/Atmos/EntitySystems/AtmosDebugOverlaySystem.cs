@@ -24,7 +24,7 @@ using Robust.Client.Graphics;
 namespace Content.Client.Atmos.EntitySystems
 {
     [UsedImplicitly]
-    internal sealed class AtmosDebugOverlaySystem : SharedAtmosDebugOverlaySystem
+    internal  AtmosDebugOverlaySystem : SharedAtmosDebugOverlaySystem
     {
         public readonly Dictionary<EntityUid, AtmosDebugOverlayMessage> TileData = new();
 

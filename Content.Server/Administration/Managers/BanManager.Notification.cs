@@ -107,7 +107,7 @@ public sealed partial class BanManager
     /// <summary>
     /// Data sent along the notification channel for a single ban notification.
     /// </summary>
-    private sealed class BanNotificationData
+    private sealed partial class BanNotificationData
     {
         /// <summary>
         /// The ID of the new ban object in the database to check.

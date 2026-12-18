@@ -25,7 +25,7 @@ using Robust.Shared.Prototypes;
 namespace Content.Server.Announcements
 {
     [AdminCommand(AdminFlags.Admin)]
-    public sealed class AnnounceCommand : IConsoleCommand
+    public sealed partial class AnnounceCommand : IConsoleCommand
     {
         public string Command => "announce";
         public string Description => "Send an in-game announcement.";

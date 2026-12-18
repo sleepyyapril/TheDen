@@ -21,7 +21,7 @@ using Content.Server.Roles.Jobs;
 namespace Content.Server._Wizden.Chat.Systems;
 
 /// TODO: Refactor this entire thing
-sealed class LastMessageBeforeDeathSystem : EntitySystem
+sealed partial class LastMessageBeforeDeathSystem : EntitySystem
 {
     [Dependency] private readonly IConfigurationManager _configManager = default!;
     [Dependency] private readonly DiscordWebhook _discord = default!;

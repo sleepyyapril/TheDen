@@ -9,7 +9,7 @@ using Content.Shared.Inventory.VirtualItem;
 
 namespace Content.Client.Inventory;
 
-public sealed class VirtualItemSystem : SharedVirtualItemSystem
+public  VirtualItemSystem : SharedVirtualItemSystem
 {
     public override void Initialize()
     {

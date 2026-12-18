@@ -12,7 +12,7 @@ using Robust.Client.UserInterface.Controls;
 
 namespace Content.Client.UserInterface.Systems.Hands.Controls;
 
-public sealed class HandsContainer : ItemSlotUIContainer<HandButton>
+public  HandsContainer : ItemSlotUIContainer<HandButton>
 {
     private readonly GridContainer _grid;
     public int ColumnLimit { get => _grid.Columns; set => _grid.Columns = value; }

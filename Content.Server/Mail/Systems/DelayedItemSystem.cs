@@ -13,7 +13,7 @@ namespace Content.Server.Mail.Systems;
 ///     A placeholder for another entity, spawned when taken out of a container, with the placeholder deleted shortly after.
 ///     Useful for storing instant effect entities, e.g. smoke, in the mail.
 /// </summary>
-public sealed class DelayedItemSystem : EntitySystem
+public sealed partial class DelayedItemSystem : EntitySystem
 {
     public override void Initialize()
     {

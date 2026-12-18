@@ -10,7 +10,7 @@ using Robust.Shared.Maths;
 
 namespace Content.Client.UserInterface.Controls;
 
-public sealed class VSpacer : Control
+public  VSpacer : Control
 {
     public float Spacing{ get => MinWidth; set => MinWidth = value; }
     public VSpacer()

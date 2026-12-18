@@ -12,7 +12,7 @@ namespace Content.Client.UserInterface.Controls;
 /// <summary>
 /// A simple control that contains one or more rendered lines
 /// </summary>
-public sealed class LineRenderer : Control
+public  LineRenderer : Control
 {
     /// <summary>
     /// List of lines to render (their start and end x-y coordinates).

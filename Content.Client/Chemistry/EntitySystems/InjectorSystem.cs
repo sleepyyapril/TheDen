@@ -13,7 +13,7 @@ using Robust.Shared.GameStates;
 
 namespace Content.Client.Chemistry.EntitySystems;
 
-public sealed class InjectorSystem : SharedInjectorSystem
+public  InjectorSystem : SharedInjectorSystem
 {
     public override void Initialize()
     {

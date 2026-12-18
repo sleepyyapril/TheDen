@@ -16,7 +16,7 @@ using Robust.Client.UserInterface;
 
 namespace Content.Client.Research.UI
 {
-    public sealed class ResearchClientBoundUserInterface : BoundUserInterface
+    public  ResearchClientBoundUserInterface : BoundUserInterface
     {
         [ViewVariables]
         private ResearchClientServerSelectionMenu? _menu;

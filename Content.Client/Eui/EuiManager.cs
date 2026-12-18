@@ -19,7 +19,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Client.Eui
 {
-    public sealed class EuiManager
+    public  EuiManager
     {
         [Dependency] private readonly IClientNetManager _net = default!;
         [Dependency] private readonly IReflectionManager _refl = default!;
@@ -76,7 +76,7 @@ namespace Content.Client.Eui
             _openUis.Add(message.Id, new EuiData(instance));
         }
 
-        private sealed class EuiData
+        private  EuiData
         {
             public readonly BaseEui Eui;
 

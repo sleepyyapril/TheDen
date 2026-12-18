@@ -12,7 +12,7 @@ using StabilizeOnBuckleComponent = Content.Shared._DEN.Bed.Components.StabilizeO
 
 namespace Content.Shared._DEN.Bed.Systems
 {
-    public sealed class SharedStabilizeOnBuckleSystem : EntitySystem
+    public sealed partial class SharedStabilizeOnBuckleSystem : EntitySystem
     {
         [Dependency] private readonly SleepingSystem _sleepingSystem = null!;
         [Dependency] private readonly SharedActionsSystem _actionsSystem = null!;

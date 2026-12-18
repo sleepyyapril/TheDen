@@ -9,7 +9,7 @@ using Content.Shared.Power.Generator;
 
 namespace Content.Server.Power.Generator;
 
-public sealed class GeneratorSignalControlSystem: EntitySystem
+public sealed partial class GeneratorSignalControlSystem: EntitySystem
 {
     [Dependency] private readonly GeneratorSystem _generator = default!;
     [Dependency] private readonly ActiveGeneratorRevvingSystem _revving = default!;

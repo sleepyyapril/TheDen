@@ -20,7 +20,7 @@ using SQLitePCL;
 namespace Content.Server.Decals.Commands
 {
     [AdminCommand(AdminFlags.Mapping)]
-    public sealed class RemoveDecalCommand : IConsoleCommand
+    public sealed partial class RemoveDecalCommand : IConsoleCommand
     {
         [Dependency] private readonly IEntityManager _entManager = default!;
 

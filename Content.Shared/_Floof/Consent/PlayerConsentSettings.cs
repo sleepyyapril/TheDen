@@ -13,7 +13,7 @@ using Robust.Shared.Serialization;
 namespace Content.Shared._Floof.Consent;
 
 [Serializable, NetSerializable]
-public sealed class PlayerConsentSettings
+public sealed partial class PlayerConsentSettings
 {
     public string Freetext;
     public Dictionary<ProtoId<ConsentTogglePrototype>, string> Toggles;

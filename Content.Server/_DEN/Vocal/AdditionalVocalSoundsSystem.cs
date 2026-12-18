@@ -14,7 +14,7 @@ namespace Content.Server._DEN.Vocal;
 /// <summary>
 /// This handles imitating species noises.
 /// </summary>
-public sealed class AdditionalVocalSoundsSystem : EntitySystem
+public sealed partial class AdditionalVocalSoundsSystem : EntitySystem
 {
     [Dependency] private readonly IPrototypeManager _prototypeManager = default!;
 

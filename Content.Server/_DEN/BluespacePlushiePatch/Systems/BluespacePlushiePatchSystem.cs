@@ -28,7 +28,7 @@ using BluespacePlushiePatchDoAfterEvent = Content.Shared._DEN.BluespacePlushiePa
 namespace Content.Server._DEN.BluespacePlushiePatch.Systems;
 
 
-public sealed class BluespacePlushiePatchSystem : EntitySystem
+public sealed partial class BluespacePlushiePatchSystem : EntitySystem
 {
     [Dependency] private readonly SharedPopupSystem _popupSystem = default!;
     [Dependency] private readonly SharedDoAfterSystem _doAfterSystem = default!;

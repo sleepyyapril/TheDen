@@ -19,7 +19,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Server._Floof.Consent;
 
-public sealed class ServerConsentManager : IServerConsentManager
+public sealed partial class ServerConsentManager : IServerConsentManager
 {
     [Dependency] private readonly IConfigurationManager _configManager = default!;
     [Dependency] private readonly IPlayerManager _playerManager = default!;

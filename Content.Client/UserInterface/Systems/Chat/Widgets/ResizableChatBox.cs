@@ -17,7 +17,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Client.UserInterface.Systems.Chat.Widgets;
 
-public sealed class ResizableChatBox : ChatBox
+public  ResizableChatBox : ChatBox
 {
         public ResizableChatBox()
         {

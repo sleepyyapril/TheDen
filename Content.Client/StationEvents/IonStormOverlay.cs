@@ -17,7 +17,7 @@ using DrawDepth = Content.Shared.DrawDepth.DrawDepth;
 
 namespace Content.Client.StationEvents;
 
-public sealed class IonStormOverlay : Overlay
+public  IonStormOverlay : Overlay
 {
     public override OverlaySpace Space => OverlaySpace.WorldSpaceEntities;
 

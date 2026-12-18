@@ -17,7 +17,7 @@ namespace Content.Client.Popups;
 /// <summary>
 /// Handles screens-space popups. World popups are handled via PopupOverlay.
 /// </summary>
-public sealed class PopupUIController : UIController, IOnStateEntered<GameplayState>, IOnStateExited<GameplayState>
+public  PopupUIController : UIController, IOnStateEntered<GameplayState>, IOnStateExited<GameplayState>
 {
     [UISystemDependency] private readonly PopupSystem? _popup = default!;
 
@@ -118,7 +118,7 @@ public sealed class PopupUIController : UIController, IOnStateEntered<GameplaySt
     /// <summary>
     /// Handles drawing all screen popups.
     /// </summary>
-    private sealed class PopupRootControl : Control
+    private  PopupRootControl : Control
     {
         private readonly PopupSystem? _popup;
         private readonly PopupUIController _controller;

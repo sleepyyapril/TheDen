@@ -12,7 +12,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Client.Replay;
 
-public sealed class ContentLoadReplayJob : LoadReplayJob
+public  ContentLoadReplayJob : LoadReplayJob
 {
     private readonly LoadingScreen<bool> _screen;
 

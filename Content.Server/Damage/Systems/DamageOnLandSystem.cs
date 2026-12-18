@@ -16,7 +16,7 @@ using Content.Shared.Nutrition.Components; // DeltaV - Beergoggles enable safe t
 
 namespace Content.Server.Damage.Systems
 {
-    public sealed class DamageOnLandSystem : EntitySystem
+    public sealed partial class DamageOnLandSystem : EntitySystem
     {
         [Dependency] private readonly DamageableSystem _damageableSystem = default!;
         [Dependency] private readonly SafeSolutionThrowerSystem _safesolthrower = default!; // DeltaV - Beergoggles enable safe throw

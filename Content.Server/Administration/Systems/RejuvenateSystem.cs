@@ -7,7 +7,7 @@ using Content.Shared.Rejuvenate;
 
 namespace Content.Server.Administration.Systems;
 
-public sealed class RejuvenateSystem : EntitySystem
+public sealed partial class RejuvenateSystem : EntitySystem
 {
     public void PerformRejuvenate(EntityUid target)
     {

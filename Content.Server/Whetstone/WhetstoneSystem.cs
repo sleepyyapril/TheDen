@@ -14,7 +14,7 @@ using Robust.Shared.Player;
 
 namespace Content.Server.Whetstone;
 
-public sealed class WhetstoneSystem : EntitySystem
+public sealed partial class WhetstoneSystem : EntitySystem
 {
     [Dependency] private readonly AppearanceSystem _appearance = default!;
     [Dependency] private readonly AudioSystem _audio = default!;

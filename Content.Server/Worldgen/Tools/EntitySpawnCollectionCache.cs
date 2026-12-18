@@ -12,7 +12,7 @@ namespace Content.Server.Worldgen.Tools;
 /// <summary>
 ///     A faster version of EntitySpawnCollection that requires caching to work.
 /// </summary>
-public sealed class EntitySpawnCollectionCache
+public sealed partial class EntitySpawnCollectionCache
 {
     [ViewVariables] private readonly Dictionary<string, OrGroup> _orGroups = new();
 
@@ -91,7 +91,7 @@ public sealed class EntitySpawnCollectionCache
         }
     }
 
-    private sealed class OrGroup
+    private sealed partial class OrGroup
     {
         [ViewVariables] public List<EntitySpawnEntry> Entries { get; } = new();
 

@@ -14,7 +14,7 @@ using Robust.Shared.Console;
 namespace Content.Server.Administration.Commands;
 
 [AdminCommand(AdminFlags.Ban)]
-public sealed class RoleUnbanCommand : IConsoleCommand
+public sealed partial class RoleUnbanCommand : IConsoleCommand
 {
     public string Command => "roleunban";
     public string Description => Loc.GetString("cmd-roleunban-desc");

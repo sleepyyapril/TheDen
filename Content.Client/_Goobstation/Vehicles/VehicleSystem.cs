@@ -11,7 +11,7 @@ using Robust.Client.Graphics;
 
 namespace Content.Client.Vehicles;
 
-public sealed class VehicleSystem : SharedVehicleSystem
+public  VehicleSystem : SharedVehicleSystem
 {
     [Dependency] private readonly SharedAppearanceSystem _appearance = default!;
     [Dependency] private readonly IEyeManager _eye = default!;

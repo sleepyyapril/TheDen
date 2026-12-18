@@ -20,7 +20,7 @@ namespace Content.Shared.Preferences
     /// </summary>
     [Serializable]
     [NetSerializable]
-    public sealed class PlayerPreferences
+    public sealed partial class PlayerPreferences
     {
         private Dictionary<int, ICharacterProfile> _characters;
 

@@ -14,7 +14,7 @@ using Robust.Client.UserInterface;
 namespace Content.Client.Administration.UI.PlayerPanel;
 
 [UsedImplicitly]
-public sealed class PlayerPanelEui : BaseEui
+public  PlayerPanelEui : BaseEui
 {
     [Dependency] private readonly IClientConsoleHost _console = default!;
     [Dependency] private readonly IClientAdminManager _admin = default!;

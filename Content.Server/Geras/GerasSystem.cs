@@ -18,7 +18,7 @@ using Robust.Shared.Player;
 namespace Content.Server.Geras;
 
 /// <inheritdoc/>
-public sealed class GerasSystem : SharedGerasSystem
+public sealed partial class GerasSystem : SharedGerasSystem
 {
     [Dependency] private readonly PolymorphSystem _polymorphSystem = default!;
     [Dependency] private readonly ActionsSystem _actionsSystem = default!;

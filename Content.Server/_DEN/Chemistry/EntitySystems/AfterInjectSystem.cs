@@ -9,7 +9,7 @@ using Content.Shared.Chemistry.Hypospray.Events;
 
 namespace Content.Server._DEN.Chemistry.EntitySystems;
 
-public sealed class AfterInjectSystem : SharedAfterInjectSystem
+public sealed partial class AfterInjectSystem : SharedAfterInjectSystem
 {
     [Dependency] private readonly IComponentFactory _factory = default!;
 

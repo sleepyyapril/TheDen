@@ -18,7 +18,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Shared._Goobstation.Weapons.AmmoSelector;
 
-public sealed class SelectableAmmoSystem : EntitySystem
+public sealed partial class SelectableAmmoSystem : EntitySystem
 {
     [Dependency] private readonly IPrototypeManager _protoManager = default!;
     [Dependency] private readonly SharedAppearanceSystem _appearance = default!;

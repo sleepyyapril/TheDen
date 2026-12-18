@@ -10,7 +10,7 @@ using Robust.Client.UserInterface;
 namespace Content.Client._Impstation.Thaven;
 
 [UsedImplicitly]
-public sealed class ThavenMoodsBoundUserInterface : BoundUserInterface
+public  ThavenMoodsBoundUserInterface : BoundUserInterface
 {
     [Dependency] private readonly IEntityManager _entMan = default!;
 

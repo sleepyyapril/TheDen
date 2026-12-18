@@ -32,7 +32,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Server.ReverseEngineering;
 
-public sealed class ReverseEngineeringSystem : EntitySystem
+public sealed partial class ReverseEngineeringSystem : EntitySystem
 {
     [Dependency] private readonly IGameTiming _timing = default!;
     [Dependency] private readonly IRobustRandom _random = default!;

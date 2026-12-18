@@ -36,7 +36,7 @@ namespace Content.Shared.Access.Systems
     /// Represents an <see cref="AgentIDCardComponent"/> state that can be sent to the client
     /// </summary>
     [Serializable, NetSerializable]
-    public sealed class AgentIDCardBoundUserInterfaceState : BoundUserInterfaceState
+    public sealed partial class AgentIDCardBoundUserInterfaceState : BoundUserInterfaceState
     {
         public string CurrentName { get; }
         public string CurrentJob { get; }
@@ -54,7 +54,7 @@ namespace Content.Shared.Access.Systems
 
     // DeltaV - Add number change message
     [Serializable, NetSerializable]
-    public sealed class AgentIDCardNumberChangedMessage : BoundUserInterfaceMessage
+    public sealed partial class AgentIDCardNumberChangedMessage : BoundUserInterfaceMessage
     {
         public uint Number { get; }
 
@@ -65,7 +65,7 @@ namespace Content.Shared.Access.Systems
     }
 
     [Serializable, NetSerializable]
-    public sealed class AgentIDCardNameChangedMessage : BoundUserInterfaceMessage
+    public sealed partial class AgentIDCardNameChangedMessage : BoundUserInterfaceMessage
     {
         public string Name { get; }
 
@@ -76,7 +76,7 @@ namespace Content.Shared.Access.Systems
     }
 
     [Serializable, NetSerializable]
-    public sealed class AgentIDCardJobChangedMessage : BoundUserInterfaceMessage
+    public sealed partial class AgentIDCardJobChangedMessage : BoundUserInterfaceMessage
     {
         public string Job { get; }
 
@@ -87,7 +87,7 @@ namespace Content.Shared.Access.Systems
     }
 
     [Serializable, NetSerializable]
-    public sealed class AgentIDCardJobIconChangedMessage : BoundUserInterfaceMessage
+    public sealed partial class AgentIDCardJobIconChangedMessage : BoundUserInterfaceMessage
     {
         public ProtoId<JobIconPrototype> JobIconId { get; }
 

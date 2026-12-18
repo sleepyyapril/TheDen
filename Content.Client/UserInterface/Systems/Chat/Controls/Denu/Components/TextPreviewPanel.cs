@@ -13,7 +13,7 @@ using Robust.Shared.Utility;
 namespace Content.Client.UserInterface.Systems.Chat.Controls.Denu.Components;
 
 
-public sealed class TextPreviewPanel : PanelContainer
+public  TextPreviewPanel : PanelContainer
 {
     private readonly OutputPanel _outputPanel;
     private string? _lastText;

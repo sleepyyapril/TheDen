@@ -22,7 +22,7 @@ namespace Content.Client.Disposal.UI
     /// Initializes a <see cref="DisposalRouterWindow"/> and updates it when new server messages are received.
     /// </summary>
     [UsedImplicitly]
-    public sealed class DisposalRouterBoundUserInterface : BoundUserInterface
+    public  DisposalRouterBoundUserInterface : BoundUserInterface
     {
         [ViewVariables]
         private DisposalRouterWindow? _window;

@@ -23,7 +23,7 @@ using Robust.Client.UserInterface;
 
 namespace Content.Client.Instruments.UI
 {
-    public sealed class InstrumentBoundUserInterface : BoundUserInterface
+    public  InstrumentBoundUserInterface : BoundUserInterface
     {
         public IEntityManager Entities => EntMan;
         [Dependency] public readonly IMidiManager MidiManager = default!;

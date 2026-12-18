@@ -9,7 +9,7 @@ using Robust.Shared.Containers;
 
 namespace Content.Server.Implants;
 
-public sealed class RadioImplantSystem : EntitySystem
+public sealed partial class RadioImplantSystem : EntitySystem
 {
     public override void Initialize()
     {

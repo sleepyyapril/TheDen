@@ -38,7 +38,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Client.Atmos.Overlays
 {
-    public sealed class GasTileOverlay : Overlay
+    public  GasTileOverlay : Overlay
     {
         private readonly IEntityManager _entManager;
         private readonly IMapManager _mapManager;

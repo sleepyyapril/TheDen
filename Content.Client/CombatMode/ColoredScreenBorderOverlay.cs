@@ -24,7 +24,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Client.CombatMode
 {
-    public sealed class ColoredScreenBorderOverlay : Overlay
+    public  ColoredScreenBorderOverlay : Overlay
     {
         [Dependency] private readonly IPrototypeManager _prototypeManager = default!;
 

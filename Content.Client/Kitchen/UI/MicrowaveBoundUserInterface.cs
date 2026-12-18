@@ -34,7 +34,7 @@ using Robust.Shared.Timing;
 namespace Content.Client.Kitchen.UI
 {
     [UsedImplicitly]
-    public sealed class MicrowaveBoundUserInterface : BoundUserInterface
+    public  MicrowaveBoundUserInterface : BoundUserInterface
     {
         [ViewVariables]
         private MicrowaveMenu? _menu;

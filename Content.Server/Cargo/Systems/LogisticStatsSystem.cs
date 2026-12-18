@@ -58,7 +58,7 @@ public sealed partial class LogisticStatsSystem : SharedCargoSystem
     private void UpdateLogisticsStats(EntityUid uid) => RaiseLocalEvent(new LogisticStatsUpdatedEvent(uid));
 }
 
-public sealed class LogisticStatsUpdatedEvent : EntityEventArgs
+public sealed partial class LogisticStatsUpdatedEvent : EntityEventArgs
 {
     public EntityUid Station;
     public LogisticStatsUpdatedEvent(EntityUid station)

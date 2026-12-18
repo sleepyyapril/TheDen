@@ -9,7 +9,7 @@ using Content.Shared.Eui;
 
 namespace Content.Client._Goobstation.Administration.UI.TimeTransferPanel;
 
-public sealed class TimeTransferPanelEui : BaseEui
+public  TimeTransferPanelEui : BaseEui
 {
     public TimeTransferPanel TimeTransferPanel { get; }
 

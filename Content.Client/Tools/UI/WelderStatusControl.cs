@@ -17,7 +17,7 @@ using Robust.Client.UserInterface.Controls;
 
 namespace Content.Client.Tools.UI;
 
-public sealed class WelderStatusControl : PollingItemStatusControl<WelderStatusControl.Data>
+public  WelderStatusControl : PollingItemStatusControl<WelderStatusControl.Data>
 {
     private readonly Entity<WelderComponent> _parent;
     private readonly IEntityManager _entityManager;

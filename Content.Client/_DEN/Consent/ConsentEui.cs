@@ -9,7 +9,7 @@ using JetBrains.Annotations;
 namespace Content.Client._DEN.Consent;
 
 [UsedImplicitly]
-public sealed class ConsentEui : BaseEui
+public  ConsentEui : BaseEui
 {
     private ConsentWindow Window { get; }
 

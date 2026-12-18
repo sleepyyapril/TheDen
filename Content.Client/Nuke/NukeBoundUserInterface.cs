@@ -18,7 +18,7 @@ using Robust.Client.UserInterface;
 namespace Content.Client.Nuke
 {
     [UsedImplicitly]
-    public sealed class NukeBoundUserInterface : BoundUserInterface
+    public  NukeBoundUserInterface : BoundUserInterface
     {
         [ViewVariables]
         private NukeMenu? _menu;

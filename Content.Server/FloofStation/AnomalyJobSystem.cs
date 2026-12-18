@@ -8,7 +8,7 @@ using Content.Shared.Rejuvenate;
 
 namespace Content.Server.FloofStation;
 
-public sealed class AnomalyJobSystem : EntitySystem
+public sealed partial class AnomalyJobSystem : EntitySystem
 {
     public override void Initialize()
     {

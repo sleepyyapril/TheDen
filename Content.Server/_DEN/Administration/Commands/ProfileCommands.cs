@@ -15,7 +15,7 @@ using Robust.Shared.Console;
 namespace Content.Server._DEN.Administration.Commands;
 
 [AdminCommand(AdminFlags.Admin)]
-public sealed class ApplyProfileCommand : LocalizedEntityCommands
+public sealed partial class ApplyProfileCommand : LocalizedEntityCommands
 {
     [Dependency] private readonly HumanoidAppearanceSystem _humanoidAppearanceSystem = null!;
     [Dependency] private readonly IPlayerManager _playerManager = null!;
@@ -105,7 +105,7 @@ public sealed class ApplyProfileCommand : LocalizedEntityCommands
 }
 
 [AdminCommand(AdminFlags.Admin)]
-public sealed class ListProfileCharactersCommand : LocalizedEntityCommands
+public sealed partial class ListProfileCharactersCommand : LocalizedEntityCommands
 {
     [Dependency] private readonly HumanoidAppearanceSystem _humanoidAppearanceSystem = null!;
     [Dependency] private readonly IPlayerManager _playerManager = null!;

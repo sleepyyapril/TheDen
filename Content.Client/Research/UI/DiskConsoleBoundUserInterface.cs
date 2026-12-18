@@ -12,7 +12,7 @@ using Robust.Client.UserInterface;
 
 namespace Content.Client.Research.UI
 {
-    public sealed class DiskConsoleBoundUserInterface : BoundUserInterface
+    public  DiskConsoleBoundUserInterface : BoundUserInterface
     {
         [ViewVariables]
         private DiskConsoleMenu? _menu;

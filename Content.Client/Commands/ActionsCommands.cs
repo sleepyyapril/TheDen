@@ -21,7 +21,7 @@ namespace Content.Client.Commands;
 // sandboxing and uncomment this code (and the SaveActionAssignments() function).
 /*
 [AnyCommand]
-public sealed class SaveActionsCommand : IConsoleCommand
+public  SaveActionsCommand : IConsoleCommand
 {
     public string Command => "saveacts";
     public string Description => "Saves the current action toolbar assignments to a file";
@@ -47,7 +47,7 @@ public sealed class SaveActionsCommand : IConsoleCommand
 */
 
 [AnyCommand]
-public sealed class LoadActionsCommand : LocalizedCommands
+public  LoadActionsCommand : LocalizedCommands
 {
     [Dependency] private readonly IEntitySystemManager _entitySystemManager = default!;
 

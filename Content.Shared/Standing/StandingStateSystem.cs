@@ -46,7 +46,7 @@ using Content.Shared.Inventory;
 
 namespace Content.Shared.Standing;
 
-public sealed class StandingStateSystem : EntitySystem
+public sealed partial class StandingStateSystem : EntitySystem
 {
     [Dependency] private readonly SharedAppearanceSystem _appearance = default!;
     [Dependency] private readonly SharedAudioSystem _audio = default!;
@@ -209,33 +209,33 @@ public sealed class StandingStateSystem : EntitySystem
 }
 
 
-public sealed class DropHandItemsEvent : EventArgs { }
+public sealed partial class DropHandItemsEvent : EventArgs { }
 
 /// <summary>
 ///     Subscribe if you can potentially block a down attempt.
 /// </summary>
-public sealed class DownAttemptEvent : CancellableEntityEventArgs { }
+public sealed partial class DownAttemptEvent : CancellableEntityEventArgs { }
 
 /// <summary>
 ///     Subscribe if you can potentially block a stand attempt.
 /// </summary>
-public sealed class StandAttemptEvent : CancellableEntityEventArgs { }
+public sealed partial class StandAttemptEvent : CancellableEntityEventArgs { }
 
 /// <summary>
 ///     Raised when an entity becomes standing
 /// </summary>
-public sealed class StoodEvent : EntityEventArgs { }
+public sealed partial class StoodEvent : EntityEventArgs { }
 
 /// <summary>
 ///     Raised when an entity is not standing
 /// </summary>
-public sealed class DownedEvent : EntityEventArgs { }
+public sealed partial class DownedEvent : EntityEventArgs { }
 
 /// <summary>
 ///     Whether or not this entity can support standing up when they have less than the required amount of legs.
 ///     Cancel this event if the entity should be able to stand anyway.
 /// </summary>
-public sealed class CannotSupportStandingEvent : CancellableEntityEventArgs, IInventoryRelayEvent
+public sealed partial class CannotSupportStandingEvent : CancellableEntityEventArgs, IInventoryRelayEvent
 {
     public SlotFlags TargetSlots => SlotFlags.WITHOUT_POCKET;
     public int LegCount;

@@ -30,7 +30,7 @@ using Content.Shared.Mind.Components;
 namespace Content.Server.Abilities.Psionics;
 
 
-public sealed class PsionicHypnoSystem : EntitySystem
+public sealed partial class PsionicHypnoSystem : EntitySystem
 {
     [Dependency] private readonly SharedPsionicAbilitiesSystem _psionics = default!;
     [Dependency] private readonly DoAfterSystem _doAfterSystem = default!;

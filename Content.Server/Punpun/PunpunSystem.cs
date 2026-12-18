@@ -13,7 +13,7 @@ using Robust.Server.GameObjects;
 
 namespace Content.Server.Punpun;
 
-public sealed class PunpunSystem : EntitySystem
+public sealed partial class PunpunSystem : EntitySystem
 {
     [Dependency] private readonly InventorySystem _inventory = default!;
     [Dependency] private readonly ServerMetaDataSystem _meta = default!;

@@ -14,7 +14,7 @@ using Robust.Shared.Random;
 
 namespace Content.Server.Shipyard;
 
-public sealed class ShipyardConsoleSystem : SharedShipyardConsoleSystem
+public sealed partial class ShipyardConsoleSystem : SharedShipyardConsoleSystem
 {
     [Dependency] private readonly CargoSystem _cargo = default!;
     [Dependency] private readonly EntityWhitelistSystem _whitelist = default!;

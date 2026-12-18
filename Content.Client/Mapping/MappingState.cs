@@ -45,7 +45,7 @@ using Vector2 = System.Numerics.Vector2;
 
 namespace Content.Client.Mapping;
 
-public sealed class MappingState : GameplayStateBase
+public  MappingState : GameplayStateBase
 {
     [Dependency] private readonly IClientAdminManager _admin = default!;
     [Dependency] private readonly IEntityManager _entityManager = default!;
@@ -1398,7 +1398,7 @@ public sealed class MappingState : GameplayStateBase
         EntityOrTile,
     }
 
-    public sealed class CursorMeta
+    public  CursorMeta
     {
         /// <summary>
         ///     Defines how the overlay will be rendered

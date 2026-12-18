@@ -27,7 +27,7 @@ using Robust.Shared.Enums;
 namespace Content.Server.Chat.Commands
 {
     [AnyCommand]
-    internal sealed class SayCommand : IConsoleCommand
+    internal sealed partial class SayCommand : IConsoleCommand
     {
         public string Command => "say";
         public string Description => "Send chat messages to the local channel or a specified radio channel.";

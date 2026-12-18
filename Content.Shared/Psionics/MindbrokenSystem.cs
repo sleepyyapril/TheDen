@@ -7,7 +7,7 @@ using Content.Shared.Examine;
 
 namespace Content.Shared.Abilities.Psionics;
 
-public sealed class MindbrokenSystem : EntitySystem
+public sealed partial class MindbrokenSystem : EntitySystem
 {
     public override void Initialize()
     {

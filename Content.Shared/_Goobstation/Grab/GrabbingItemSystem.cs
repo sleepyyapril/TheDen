@@ -18,7 +18,7 @@ using Robust.Shared.Serialization;
 
 namespace Content.Shared._Goobstation.Grab;
 
-public sealed class GrabbingItemSystem : EntitySystem
+public sealed partial class GrabbingItemSystem : EntitySystem
 {
     [Dependency] private readonly SharedHandsSystem _handsSystem = default!;
     [Dependency] private readonly SharedDoAfterSystem _doAfter = default!;

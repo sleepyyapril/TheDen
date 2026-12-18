@@ -17,7 +17,7 @@ using System.Linq;
 
 namespace Content.Server.Weapons.Ranged.Systems
 {
-    public sealed class ChemicalAmmoSystem : EntitySystem
+    public sealed partial class ChemicalAmmoSystem : EntitySystem
     {
         [Dependency] private readonly SolutionContainerSystem _solutionContainerSystem = default!;
 

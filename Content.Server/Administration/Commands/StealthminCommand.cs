@@ -13,7 +13,7 @@ namespace Content.Server.Administration.Commands;
 
 [UsedImplicitly]
 [AdminCommand(AdminFlags.Stealth)]
-public sealed class StealthminCommand : LocalizedCommands
+public sealed partial class StealthminCommand : LocalizedCommands
 {
     public override string Command => "stealthmin";
 

@@ -22,7 +22,7 @@ namespace Content.Server._DEN.Markings;
 /// <summary>
 /// This handles animating markings between colors.
 /// </summary>
-public sealed class AnimatedMarkingsSystem : EntitySystem
+public sealed partial class AnimatedMarkingsSystem : EntitySystem
 {
     [Dependency] private readonly ActionsSystem _actionsSystem = null!;
     [Dependency] private readonly IConfigurationManager _cfgManager = null!;

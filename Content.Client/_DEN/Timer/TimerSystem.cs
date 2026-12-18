@@ -16,7 +16,7 @@ namespace Content.Client._DEN.Timer;
 /// <summary>
 /// This handles timers.
 /// </summary>
-public sealed class TimerSystem : EntitySystem
+public  TimerSystem : EntitySystem
 {
     [Dependency] private readonly IAudioManager _audioManager = default!;
     [Dependency] private readonly SharedGameTicker _gameTicker = default!;

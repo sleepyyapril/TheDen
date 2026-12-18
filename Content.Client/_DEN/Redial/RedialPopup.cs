@@ -9,7 +9,7 @@ using Robust.Client.UserInterface.Controls;
 
 namespace Content.Client._DEN.Redial;
 
-public sealed class RedialPopup : FancyWindow
+public  RedialPopup : FancyWindow
 {
     [Dependency] private readonly IGameController _gameController = null!;
     [Dependency] private readonly ILogManager _logManager = null!;

@@ -15,7 +15,7 @@ namespace Content.Shared.InteractionVerbs.Events;
 ///     Note that this is raised before IsAllowed checks are performed on any of the verbs.
 /// </summary>
 [ByRefEvent]
-public sealed class GetInteractionVerbsEvent(List<ProtoId<InteractionVerbPrototype>> verbs)
+public sealed partial class GetInteractionVerbsEvent(List<ProtoId<InteractionVerbPrototype>> verbs)
 {
     public List<ProtoId<InteractionVerbPrototype>> Verbs = verbs;
 

@@ -13,7 +13,7 @@ using Robust.Shared.Console;
 namespace Content.Client._DEN.Timer;
 
 [AnyCommand]
-internal sealed class TimerCommand : LocalizedCommands
+internal  TimerCommand : LocalizedCommands
 {
     [Dependency] private readonly IEntitySystemManager _sysManager = default!;
 

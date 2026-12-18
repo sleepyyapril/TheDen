@@ -12,7 +12,7 @@ using Content.Server.Disposal.Unit.Components;
 
 namespace Content.Server.Disposal.Unit.EntitySystems;
 
-public sealed class BeingDisposedSystem : EntitySystem
+public sealed partial class BeingDisposedSystem : EntitySystem
 {
     public override void Initialize()
     {

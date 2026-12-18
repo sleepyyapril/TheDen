@@ -9,7 +9,7 @@ using Robust.Shared.Serialization;
 namespace Content.Shared._DEN.Hub;
 
 [Serializable, NetSerializable]
-public sealed record HubServer(
+public sealed partial record HubServer(
     string ServerId,
     string StatusUrl,
     string ConnectAddress,
@@ -20,7 +20,7 @@ public sealed record HubServer(
     bool CanConnect);
 
 [Serializable, NetSerializable]
-public sealed class HubServersUpdatedEvent(Dictionary<string, HubServer> servers) : EntityEventArgs
+public sealed partial class HubServersUpdatedEvent(Dictionary<string, HubServer> servers) : EntityEventArgs
 {
     public Dictionary<string, HubServer> Servers { get; init; } = servers;
 }

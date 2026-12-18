@@ -9,7 +9,7 @@ using Robust.Shared.Serialization;
 namespace Content.Shared.CartridgeLoader.Cartridges;
 
 [Serializable, NetSerializable]
-public sealed class StockTradingUiMessageEvent(StockTradingUiAction action, int companyIndex, int amount)
+public sealed partial class StockTradingUiMessageEvent(StockTradingUiAction action, int companyIndex, int amount)
     : CartridgeMessageEvent
 {
     public readonly StockTradingUiAction Action = action;

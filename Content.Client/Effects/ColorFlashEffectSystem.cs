@@ -18,7 +18,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Client.Effects;
 
-public sealed class ColorFlashEffectSystem : SharedColorFlashEffectSystem
+public  ColorFlashEffectSystem : SharedColorFlashEffectSystem
 {
     [Dependency] private readonly IGameTiming _timing = default!;
     [Dependency] private readonly AnimationPlayerSystem _animation = default!;

@@ -42,7 +42,7 @@ public sealed partial class NanoChatLookupView : PanelContainer
         }
     }
 
-    public sealed class ContactContainer : PanelContainer
+    public  ContactContainer : PanelContainer
     {
         public ContactContainer(NanoChatRecipient contact, NanoChatUiState state, bool isEvenRow, Action<NanoChatRecipient>? onStartChat)
         {

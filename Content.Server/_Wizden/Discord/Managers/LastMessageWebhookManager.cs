@@ -8,7 +8,7 @@ using Content.Server.Discord;
 
 namespace Content.Server._Wizden.Discord.Managers;
 
-public sealed class LastMessageWebhookManager
+public sealed partial class LastMessageWebhookManager
 {
     [Dependency] private readonly DiscordWebhook _discordWebhook = default!;
 

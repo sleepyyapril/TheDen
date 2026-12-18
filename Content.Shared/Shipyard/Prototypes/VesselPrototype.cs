@@ -10,7 +10,7 @@ using Robust.Shared.Utility;
 namespace Content.Shared.Shipyard.Prototypes;
 
 [Prototype("vessel")]
-public sealed class VesselPrototype : IPrototype
+public sealed partial class VesselPrototype : IPrototype
 {
     [ViewVariables, IdDataField]
     public string ID { get; } = default!;

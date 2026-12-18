@@ -22,7 +22,7 @@ namespace Content.Shared.Soul
     /// Represents an <see cref="GolemComponent"/> state that can be sent to the client
     /// </summary>
     [Serializable, NetSerializable]
-    public sealed class GolemBoundUserInterfaceState : BoundUserInterfaceState
+    public sealed partial class GolemBoundUserInterfaceState : BoundUserInterfaceState
     {
         public string Name { get; }
         public string MasterName { get; }
@@ -35,7 +35,7 @@ namespace Content.Shared.Soul
     }
 
     [Serializable, NetSerializable]
-    public sealed class GolemNameChangedMessage : BoundUserInterfaceMessage
+    public sealed partial class GolemNameChangedMessage : BoundUserInterfaceMessage
     {
         public string Name { get; }
 
@@ -46,7 +46,7 @@ namespace Content.Shared.Soul
     }
 
     [Serializable, NetSerializable]
-    public sealed class GolemMasterNameChangedMessage : BoundUserInterfaceMessage
+    public sealed partial class GolemMasterNameChangedMessage : BoundUserInterfaceMessage
     {
         public string MasterName { get; }
         public GolemMasterNameChangedMessage(string masterName)
@@ -59,7 +59,7 @@ namespace Content.Shared.Soul
     ///     Install this golem!!!!
     /// </summary>
     [Serializable, NetSerializable]
-    public sealed class GolemInstallRequestMessage : BoundUserInterfaceMessage
+    public sealed partial class GolemInstallRequestMessage : BoundUserInterfaceMessage
     {
         public GolemInstallRequestMessage()
         {}

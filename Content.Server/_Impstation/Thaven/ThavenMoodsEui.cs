@@ -13,7 +13,7 @@ using Content.Shared._Impstation.Thaven.Components;
 
 namespace Content.Server._Impstation.Thaven;
 
-public sealed class ThavenMoodsEui : BaseEui
+public sealed partial class ThavenMoodsEui : BaseEui
 {
     private readonly ThavenMoodsSystem _moodsSystem;
     private readonly EntityManager _entMan;

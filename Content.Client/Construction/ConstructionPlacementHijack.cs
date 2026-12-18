@@ -21,7 +21,7 @@ using Robust.Shared.Map;
 
 namespace Content.Client.Construction
 {
-    public sealed class ConstructionPlacementHijack : PlacementHijack
+    public  ConstructionPlacementHijack : PlacementHijack
     {
         private readonly ConstructionSystem _constructionSystem;
         private readonly ConstructionPrototype? _prototype;

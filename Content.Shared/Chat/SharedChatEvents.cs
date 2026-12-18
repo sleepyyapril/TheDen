@@ -13,7 +13,7 @@ namespace Content.Shared.Chat;
 ///     This event should be sent everytime an entity talks (Radio, local chat, etc...).
 ///     The event is sent to both the entity itself, and all clothing (For stuff like voice masks).
 /// </summary>
-public sealed class TransformSpeakerNameEvent : EntityEventArgs, IInventoryRelayEvent
+public sealed partial class TransformSpeakerNameEvent : EntityEventArgs, IInventoryRelayEvent
 {
     public SlotFlags TargetSlots { get; } = SlotFlags.WITHOUT_POCKET;
     public EntityUid Sender;

@@ -13,7 +13,7 @@ using Robust.Shared.Network;
 namespace Content.Server.GameTicking.Commands;
 
 
-sealed class RespawnCommand : LocalizedEntityCommands
+sealed partial class RespawnCommand : LocalizedEntityCommands
 {
     [Dependency] private readonly IPlayerManager _player = default!;
     [Dependency] private readonly IPlayerLocator _locator = default!;

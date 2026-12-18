@@ -15,7 +15,7 @@ using Robust.Shared.Console;
 namespace Content.Server.Administration.Commands
 {
     [UsedImplicitly]
-    public sealed class PromoteHostCommand : IConsoleCommand
+    public sealed partial class PromoteHostCommand : IConsoleCommand
     {
         public string Command => "promotehost";
         public string Description => "Grants client temporary full host admin privileges. Use this to bootstrap admins.";

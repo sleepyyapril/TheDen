@@ -18,7 +18,7 @@ namespace Content.Server._DEN.GameTicking.Rules;
 /// <summary>
 /// This handles the High Danger rule.
 /// </summary>
-public sealed class HighDangerRuleSystem : GameRuleSystem<HighDangerRuleComponent>
+public sealed partial class HighDangerRuleSystem : GameRuleSystem<HighDangerRuleComponent>
 {
     [Dependency] private readonly IPrototypeManager _prototypeManager = default!;
     [Dependency] private readonly IAdminLogManager _adminLogger = default!;

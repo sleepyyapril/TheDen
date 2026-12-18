@@ -11,7 +11,7 @@ using Robust.Client.GameObjects;
 
 namespace Content.Client.Revenant;
 
-public sealed class RevenantOverloadedLightsSystem : SharedRevenantOverloadedLightsSystem
+public  RevenantOverloadedLightsSystem : SharedRevenantOverloadedLightsSystem
 {
     [Dependency] private readonly SharedPointLightSystem _lights = default!;
 

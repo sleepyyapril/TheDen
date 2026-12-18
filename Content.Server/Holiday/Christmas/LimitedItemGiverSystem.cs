@@ -17,7 +17,7 @@ namespace Content.Server.Holiday.Christmas;
 /// <summary>
 /// This handles handing out items from item givers.
 /// </summary>
-public sealed class LimitedItemGiverSystem : EntitySystem
+public sealed partial class LimitedItemGiverSystem : EntitySystem
 {
     [Dependency] private readonly HandsSystem _hands = default!;
     [Dependency] private readonly HolidaySystem _holiday = default!;

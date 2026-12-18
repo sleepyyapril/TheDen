@@ -17,7 +17,7 @@ namespace Content.Shared.Info;
 /// <summary>
 ///  Sent by the server to show the rules to the client instantly.
 /// </summary>
-public sealed class ShowRulesPopupMessage : NetMessage
+public sealed partial class ShowRulesPopupMessage : NetMessage
 {
     public override MsgGroups MsgGroup => MsgGroups.Command;
 
@@ -37,7 +37,7 @@ public sealed class ShowRulesPopupMessage : NetMessage
 /// <summary>
 ///     Sent by the client when it has accepted the rules.
 /// </summary>
-public sealed class RulesAcceptedMessage : NetMessage
+public sealed partial class RulesAcceptedMessage : NetMessage
 {
     public override MsgGroups MsgGroup => MsgGroups.Command;
 

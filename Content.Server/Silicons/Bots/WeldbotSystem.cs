@@ -23,7 +23,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Server.Silicons.Bots;
 
-public sealed class WeldbotSystem : SharedWeldbotSystem
+public sealed partial class WeldbotSystem : SharedWeldbotSystem
 {
     [Dependency] private readonly ChatSystem _chat = default!;
     [Dependency] private readonly IPrototypeManager _proto = default!;

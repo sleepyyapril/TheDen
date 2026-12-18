@@ -14,7 +14,7 @@ using Robust.Server.ServerStatus;
 
 namespace Content.Server.Acz;
 
-public sealed class ContentMagicAczProvider : IMagicAczProvider
+public sealed partial class ContentMagicAczProvider : IMagicAczProvider
 {
     private readonly IDependencyCollection _deps;
 

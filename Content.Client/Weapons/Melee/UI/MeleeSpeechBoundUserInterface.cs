@@ -14,7 +14,7 @@ namespace Content.Client.Weapons.Melee.UI;
 /// <summary>
 /// Initializes a <see cref="MeleeSpeechWindow"/> and updates it when new server messages are received.
 /// </summary>
-public sealed class MeleeSpeechBoundUserInterface : BoundUserInterface
+public  MeleeSpeechBoundUserInterface : BoundUserInterface
 {
     [ViewVariables]
     private MeleeSpeechWindow? _window;

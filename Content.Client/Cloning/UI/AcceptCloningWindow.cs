@@ -20,7 +20,7 @@ using static Robust.Client.UserInterface.Controls.BoxContainer;
 
 namespace Content.Client.Cloning.UI
 {
-    public sealed class AcceptCloningWindow : DefaultWindow
+    public  AcceptCloningWindow : DefaultWindow
     {
         public readonly Button DenyButton;
         public readonly Button AcceptButton;

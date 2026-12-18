@@ -15,7 +15,7 @@ using Content.Shared.Stunnable;
 
 namespace Content.Server.Weapons;
 
-public sealed class DamageMarkerSystem : SharedDamageMarkerSystem
+public sealed partial class DamageMarkerSystem : SharedDamageMarkerSystem
 {
     // Lavaland Change Start
     [Dependency] private readonly PressureEfficiencyChangeSystem _pressure = default!;

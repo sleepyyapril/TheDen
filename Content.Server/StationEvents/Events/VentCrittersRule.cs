@@ -36,7 +36,7 @@ namespace Content.Server.StationEvents.Events;
 /// This entire file is rewritten, ignore upstream changes.
 /// </remarks>
 ///
-public sealed class VentCrittersRule : StationEventSystem<VentCrittersRuleComponent>
+public sealed partial class VentCrittersRule : StationEventSystem<VentCrittersRuleComponent>
 {
     /*
      * DO NOT COPY PASTE THIS TO MAKE YOUR MOB EVENT.
@@ -157,7 +157,7 @@ public sealed class VentCrittersRule : StationEventSystem<VentCrittersRuleCompon
 /// <summary>
 /// Contains location data for the vents that have been selected to spawn critters
 /// </summary>
-public sealed class VentCritterLocationData
+public sealed partial class VentCritterLocationData
 {
     public EntityUid LocationUid;
     public VentCritterSpawnLocationComponent SpawnLocationComponent;

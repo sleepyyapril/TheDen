@@ -302,7 +302,7 @@ public sealed partial class StoreMenu : DefaultWindow
         RefundButton.Visible = allowRefund;
     }
 
-    private sealed class StoreCategoryButton : Button
+    private  StoreCategoryButton : Button
     {
         public string? Id;
     }

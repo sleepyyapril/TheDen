@@ -29,7 +29,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Server._Lavaland.Mobs.Hierophant;
 
-public sealed class HierophantSystem : EntitySystem
+public sealed partial class HierophantSystem : EntitySystem
 {
     [Dependency] private readonly SharedAudioSystem _audio = default!;
     [Dependency] private readonly SharedTransformSystem _xform = default!;

@@ -12,7 +12,7 @@ using Robust.Shared.Random;
 
 namespace Content.Client.StationEvents;
 
-public sealed class SolarFlareOverlay : Overlay
+public  SolarFlareOverlay : Overlay
 {
     public override OverlaySpace Space => OverlaySpace.WorldSpaceBelowWorld;
 

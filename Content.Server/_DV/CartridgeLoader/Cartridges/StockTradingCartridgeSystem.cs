@@ -16,7 +16,7 @@ using Content.Shared.CartridgeLoader.Cartridges;
 
 namespace Content.Server._DV.CartridgeLoader.Cartridges;
 
-public sealed class StockTradingCartridgeSystem : EntitySystem
+public sealed partial class StockTradingCartridgeSystem : EntitySystem
 {
     [Dependency] private readonly CartridgeLoaderSystem _cartridgeLoader = default!;
     [Dependency] private readonly StationSystem _station = default!;

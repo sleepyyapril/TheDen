@@ -23,7 +23,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Client.Info
 {
-    public sealed class ServerInfo : BoxContainer
+    public  ServerInfo : BoxContainer
     {
         private readonly RichTextLabel _richTextLabel;
 

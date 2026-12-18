@@ -14,7 +14,7 @@ namespace Content.Server.Xenoarchaeology.XenoArtifacts.Effects.Systems;
 /// <summary>
 /// This handles <see cref="ChemicalPuddleArtifactComponent"/>
 /// </summary>
-public sealed class ChemicalPuddleArtifactSystem : EntitySystem
+public sealed partial class ChemicalPuddleArtifactSystem : EntitySystem
 {
     [Dependency] private readonly IRobustRandom _random = default!;
     [Dependency] private readonly ArtifactSystem _artifact = default!;

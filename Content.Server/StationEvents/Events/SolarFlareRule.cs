@@ -20,7 +20,7 @@ using Content.Shared.StationEvents.Events;
 
 namespace Content.Server.StationEvents.Events;
 
-public sealed class SolarFlareRule : StationEventSystem<SolarFlareRuleComponent>
+public sealed partial class SolarFlareRule : StationEventSystem<SolarFlareRuleComponent>
 {
     [Dependency] private readonly PoweredLightSystem _poweredLight = default!;
     [Dependency] private readonly SharedDoorSystem _door = default!;

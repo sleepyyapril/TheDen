@@ -27,7 +27,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Client.NetworkConfigurator.Systems;
 
-public sealed class NetworkConfiguratorSystem : SharedNetworkConfiguratorSystem
+public  NetworkConfiguratorSystem : SharedNetworkConfiguratorSystem
 {
     [Dependency] private readonly IPlayerManager _playerManager = default!;
     [Dependency] private readonly IOverlayManager _overlay = default!;
@@ -112,7 +112,7 @@ public sealed class NetworkConfiguratorSystem : SharedNetworkConfiguratorSystem
         _overlay.RemoveOverlay(overlay);
     }
 
-    private sealed class StatusControl : Control
+    private  StatusControl : Control
     {
         private readonly RichTextLabel _label;
         private readonly NetworkConfiguratorComponent _configurator;
@@ -148,7 +148,7 @@ public sealed class NetworkConfiguratorSystem : SharedNetworkConfiguratorSystem
     }
 }
 
-public sealed class ClearAllNetworkLinkOverlays : IConsoleCommand
+public  ClearAllNetworkLinkOverlays : IConsoleCommand
 {
     public string Command => "clearnetworklinkoverlays";
     public string Description => "Clear all network link overlays.";

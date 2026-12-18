@@ -7,7 +7,7 @@ using System.Text.RegularExpressions;
 
 namespace Content.Shared._DEN.Timestring;
 
-public sealed class TimestringUtilities
+public sealed partial class TimestringUtilities
 {
     private static readonly Dictionary<string, int> Units = new() {
         { "y", 525960 },

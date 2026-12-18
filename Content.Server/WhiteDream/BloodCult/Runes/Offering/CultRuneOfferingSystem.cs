@@ -22,7 +22,7 @@ using Content.Shared.WhiteDream.BloodCult.BloodCultist;
 
 namespace Content.Server.WhiteDream.BloodCult.Runes.Offering;
 
-public sealed class CultRuneOfferingSystem : EntitySystem
+public sealed partial class CultRuneOfferingSystem : EntitySystem
 {
     [Dependency] private readonly BloodCultRuleSystem _bloodCultRule = default!;
     [Dependency] private readonly BodySystem _body = default!;

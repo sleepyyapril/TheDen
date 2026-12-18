@@ -20,7 +20,7 @@ public enum CrewMedalUiKey : byte
 /// Message sent when the reason for the medal is changed via the user interface.
 /// </summary>
 [Serializable, NetSerializable]
-public sealed class CrewMedalReasonChangedMessage(string Reason) : BoundUserInterfaceMessage
+public sealed partial class CrewMedalReasonChangedMessage(string Reason) : BoundUserInterfaceMessage
 {
     /// <summary>
     /// The new reason for the medal.

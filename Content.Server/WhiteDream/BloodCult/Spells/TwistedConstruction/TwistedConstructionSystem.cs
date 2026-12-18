@@ -14,7 +14,7 @@ using Robust.Server.GameObjects;
 
 namespace Content.Server.WhiteDream.BloodCult.Spells.TwistedConstruction;
 
-public sealed class TwistedConstructionSystem : EntitySystem
+public sealed partial class TwistedConstructionSystem : EntitySystem
 {
     [Dependency] private readonly DoAfterSystem _doAfter = default!;
     [Dependency] private readonly MindSystem _mind = default!;

@@ -19,7 +19,7 @@ using SixLabors.ImageSharp.PixelFormats;
 
 namespace Content.Client.Clickable
 {
-    internal sealed class ClickMapManager : IClickMapManager, IPostInjectInit
+    internal  ClickMapManager : IClickMapManager, IPostInjectInit
     {
         private static readonly string[] IgnoreTexturePaths =
         {
@@ -137,7 +137,7 @@ namespace Content.Client.Clickable
             return false;
         }
 
-        private sealed class RsiClickMapData
+        private  RsiClickMapData
         {
             public readonly ClickMap ClickMap;
             public readonly Dictionary<RSI.StateId, Vector2i[][]> Offsets;
@@ -149,7 +149,7 @@ namespace Content.Client.Clickable
             }
         }
 
-        internal sealed class ClickMap
+        internal  ClickMap
         {
             [ViewVariables] private readonly byte[] _data;
 

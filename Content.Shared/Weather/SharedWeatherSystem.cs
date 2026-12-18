@@ -237,7 +237,7 @@ public abstract class SharedWeatherSystem : EntitySystem
     }
 
     [Serializable, NetSerializable]
-    protected sealed class WeatherComponentState : ComponentState
+    protected sealed partial class WeatherComponentState : ComponentState
     {
         public Dictionary<string, WeatherData> Weather;
 

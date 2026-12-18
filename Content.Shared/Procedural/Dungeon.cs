@@ -6,7 +6,7 @@
 
 namespace Content.Shared.Procedural;
 
-public sealed class Dungeon
+public sealed partial class Dungeon
 {
     public readonly List<DungeonRoom> Rooms;
 

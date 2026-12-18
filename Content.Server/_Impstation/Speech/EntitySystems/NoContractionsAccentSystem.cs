@@ -7,7 +7,7 @@ using Content.Server.Speech.Components;
 
 namespace Content.Server.Speech.EntitySystems;
 
-public sealed class NoContractionsAccentComponentAccentSystem : EntitySystem
+public sealed partial class NoContractionsAccentComponentAccentSystem : EntitySystem
 {
     [Dependency] private readonly ReplacementAccentSystem _replacement = default!;
     private static readonly Regex RegexLowerS = new("s+");

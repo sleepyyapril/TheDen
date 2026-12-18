@@ -42,7 +42,7 @@ using Robust.Shared.Player;
 namespace Content.Client.Inventory
 {
     [UsedImplicitly]
-    public sealed class ClientInventorySystem : InventorySystem
+    public  ClientInventorySystem : InventorySystem
     {
         [Dependency] private readonly IPlayerManager _playerManager = default!;
         [Dependency] private readonly IUserInterfaceManager _ui = default!;
@@ -276,7 +276,7 @@ namespace Content.Client.Inventory
             }
         }
 
-        public sealed class SlotData
+        public  SlotData
         {
             [ViewVariables] // Shitmed Change - Mostly for debugging.
             public SlotDefinition SlotDef;

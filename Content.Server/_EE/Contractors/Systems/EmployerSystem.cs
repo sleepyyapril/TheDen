@@ -23,7 +23,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Server._EE.Contractors.Systems;
 
-public sealed class EmployerSystem : EntitySystem
+public sealed partial class EmployerSystem : EntitySystem
 {
     [Dependency] private readonly IPrototypeManager _prototype = default!;
     [Dependency] private readonly ISerializationManager _serialization = default!;

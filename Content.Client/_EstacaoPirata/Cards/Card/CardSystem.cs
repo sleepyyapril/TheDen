@@ -13,7 +13,7 @@ namespace Content.Client._EstacaoPirata.Cards.Card;
 /// <summary>
 /// This handles...
 /// </summary>
-public sealed class CardSystem : EntitySystem
+public  CardSystem : EntitySystem
 {
     [Dependency] private readonly SpriteSystem _spriteSystem = default!;
     [Dependency] private readonly CardSpriteSystem _cardSpriteSystem = default!;

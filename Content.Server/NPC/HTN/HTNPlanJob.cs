@@ -17,7 +17,7 @@ namespace Content.Server.NPC.HTN;
 /// <summary>
 /// A time-sliced job that will retrieve an HTN plan eventually.
 /// </summary>
-public sealed class HTNPlanJob : Job<HTNPlan>
+public sealed partial class HTNPlanJob : Job<HTNPlan>
 {
     private readonly HTNTask _rootTask;
     private NPCBlackboard _blackboard;
@@ -231,7 +231,7 @@ public sealed class HTNPlanJob : Job<HTNPlan>
     /// <summary>
     /// Stores the state of an HTN Plan while planning it. This is so we can rollback if a particular branch is unsuitable.
     /// </summary>
-    private sealed class DecompositionState
+    private sealed partial class DecompositionState
     {
         /// <summary>
         /// Blackboard as at decomposition.

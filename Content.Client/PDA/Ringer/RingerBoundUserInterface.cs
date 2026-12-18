@@ -18,7 +18,7 @@ using Robust.Shared.Timing;
 namespace Content.Client.PDA.Ringer
 {
     [UsedImplicitly]
-    public sealed class RingerBoundUserInterface : BoundUserInterface
+    public  RingerBoundUserInterface : BoundUserInterface
     {
         [ViewVariables]
         private RingtoneMenu? _menu;

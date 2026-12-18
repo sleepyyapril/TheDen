@@ -68,13 +68,13 @@ public sealed partial class ServerApi
     }
 }
 
-internal sealed class ActionSetRedialBody
+internal sealed partial class ActionSetRedialBody
 {
     public required string Address { get; init; }
     public required string Message { get; init; }
 }
 
-internal sealed class ActionSoftRestartBody
+internal sealed partial class ActionSoftRestartBody
 {
     public required string Message { get; init; }
 }

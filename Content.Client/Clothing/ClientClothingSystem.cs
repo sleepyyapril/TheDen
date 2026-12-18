@@ -46,7 +46,7 @@ using static Robust.Client.GameObjects.SpriteComponent;
 
 namespace Content.Client.Clothing;
 
-public sealed class ClientClothingSystem : ClothingSystem
+public  ClientClothingSystem : ClothingSystem
 {
     public const string Jumpsuit = "jumpsuit";
 

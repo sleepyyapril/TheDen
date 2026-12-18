@@ -9,7 +9,7 @@ using Robust.Shared.Serialization;
 namespace Content.Shared.Botany.PlantAnalyzer;
 
 [Serializable, NetSerializable]
-public sealed class PlantAnalyzerScannedUserMessage(NetEntity? targetEntity, bool? scanMode, PlantAnalyzerPlantData? plantData, PlantAnalyzerTrayData? trayData, PlantAnalyzerTolerancesData? tolerancesData, PlantAnalyzerProduceData? produceData, TimeSpan? printReadyAt) : BoundUserInterfaceMessage
+public sealed partial class PlantAnalyzerScannedUserMessage(NetEntity? targetEntity, bool? scanMode, PlantAnalyzerPlantData? plantData, PlantAnalyzerTrayData? trayData, PlantAnalyzerTolerancesData? tolerancesData, PlantAnalyzerProduceData? produceData, TimeSpan? printReadyAt) : BoundUserInterfaceMessage
 {
     public readonly NetEntity? TargetEntity = targetEntity;
     public readonly bool? ScanMode = scanMode;
@@ -24,7 +24,7 @@ public sealed class PlantAnalyzerScannedUserMessage(NetEntity? targetEntity, boo
 /// Everything that is kept independed of a given plant/seed.
 /// </summary>
 [Serializable, NetSerializable]
-public sealed class PlantAnalyzerTrayData(float waterLevel, float nutritionLevel, float toxins, float pestLevel, float weedLevel, List<string>? chemicals)
+public sealed partial class PlantAnalyzerTrayData(float waterLevel, float nutritionLevel, float toxins, float pestLevel, float weedLevel, List<string>? chemicals)
 {
     public float WaterLevel = waterLevel;
     public float NutritionLevel = nutritionLevel;
@@ -40,7 +40,7 @@ public sealed class PlantAnalyzerTrayData(float waterLevel, float nutritionLevel
 /// Which is most of the "Tolerances" reagion plus the gases it may need.
 /// </summary>
 [Serializable, NetSerializable]
-public sealed class PlantAnalyzerTolerancesData(float nutrientConsumption, float waterConsumption, float idealHeat, float heatTolerance, float idealLight, float lightTolerance, float toxinsTolerance, float lowPressureTolerance, float highPressureTolerance, float pestTolerance, float weedTolerance, List<Gas> consumeGasses)
+public sealed partial class PlantAnalyzerTolerancesData(float nutrientConsumption, float waterConsumption, float idealHeat, float heatTolerance, float idealLight, float lightTolerance, float toxinsTolerance, float lowPressureTolerance, float highPressureTolerance, float pestTolerance, float weedTolerance, List<Gas> consumeGasses)
 {
     public float WaterConsumption = waterConsumption;
     public float NutrientConsumption = nutrientConsumption;
@@ -60,7 +60,7 @@ public sealed class PlantAnalyzerTolerancesData(float nutrientConsumption, float
 /// Information about the plant inside the tray.
 /// </summary>
 [Serializable, NetSerializable]
-public sealed class PlantAnalyzerPlantData(string seedDisplayName, float health, float endurance, float age, float lifespan, bool dead, bool viable, bool mutating, bool kudzu)
+public sealed partial class PlantAnalyzerPlantData(string seedDisplayName, float health, float endurance, float age, float lifespan, bool dead, bool viable, bool mutating, bool kudzu)
 {
     public string SeedDisplayName = seedDisplayName;
     public float Health = health;
@@ -77,7 +77,7 @@ public sealed class PlantAnalyzerPlantData(string seedDisplayName, float health,
 /// Information about the output of a plant (produce and gas).
 /// </summary>
 [Serializable, NetSerializable]
-public sealed class PlantAnalyzerProduceData(int yield, float potency, List<string> chemicals, List<string> produce, List<Gas> exudeGasses, bool seedless)
+public sealed partial class PlantAnalyzerProduceData(int yield, float potency, List<string> chemicals, List<string> produce, List<Gas> exudeGasses, bool seedless)
 {
     public int Yield = yield;
     public string Potency = ObscurePotency(potency);
@@ -114,6 +114,6 @@ public sealed class PlantAnalyzerProduceData(int yield, float potency, List<stri
 }
 
 [Serializable, NetSerializable]
-public sealed class PlantAnalyzerPrintMessage : BoundUserInterfaceMessage
+public sealed partial class PlantAnalyzerPrintMessage : BoundUserInterfaceMessage
 {
 }

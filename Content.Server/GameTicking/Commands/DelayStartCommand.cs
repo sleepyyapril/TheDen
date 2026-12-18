@@ -15,7 +15,7 @@ using Robust.Shared.Console;
 namespace Content.Server.GameTicking.Commands
 {
     [AdminCommand(AdminFlags.Round)]
-    sealed class DelayStartCommand : IConsoleCommand
+    sealed partial class DelayStartCommand : IConsoleCommand
     {
         public string Command => "delaystart";
         public string Description => "Delays the round start.";

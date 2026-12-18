@@ -74,7 +74,7 @@ namespace Content.Shared.Containers.ItemSlots
     }
 
     [Serializable, NetSerializable]
-    public sealed class ItemSlotsComponentState : ComponentState
+    public sealed partial class ItemSlotsComponentState : ComponentState
     {
         public readonly Dictionary<string, ItemSlot> Slots;
 

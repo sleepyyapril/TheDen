@@ -9,7 +9,7 @@ using Content.Shared.Flight.Events;
 using Content.Client.Flight.Components;
 
 namespace Content.Client.Flight;
-public sealed class FlightSystem : SharedFlightSystem
+public  FlightSystem : SharedFlightSystem
 {
     [Dependency] private readonly IEntityManager _entityManager = default!;
     public override void Initialize()

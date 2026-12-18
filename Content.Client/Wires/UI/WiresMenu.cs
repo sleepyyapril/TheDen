@@ -34,7 +34,7 @@ using static Robust.Client.UserInterface.Controls.BoxContainer;
 
 namespace Content.Client.Wires.UI
 {
-    public sealed class WiresMenu : BaseWindow
+    public  WiresMenu : BaseWindow
     {
         [Dependency] private readonly IResourceCache _resourceCache = default!;
 
@@ -310,7 +310,7 @@ namespace Content.Client.Wires.UI
             return false;
         }
 
-        private sealed class WireControl : Control
+        private  WireControl : Control
         {
             private IResourceCache _resourceCache;
 
@@ -399,7 +399,7 @@ namespace Content.Client.Wires.UI
                 return base.HasPoint(point) && point.Y <= 80;
             }
 
-            private sealed class WireRender : Control
+            private  WireRender : Control
             {
                 private readonly WireColor _color;
                 private readonly bool _isCut;
@@ -478,7 +478,7 @@ namespace Content.Client.Wires.UI
             }
         }
 
-        private sealed class StatusLight : Control
+        private  StatusLight : Control
         {
             private static readonly Animation _blinkingFast = new()
             {
@@ -603,7 +603,7 @@ namespace Content.Client.Wires.UI
             }
         }
 
-        private sealed class HelpPopup : Popup
+        private  HelpPopup : Popup
         {
             public HelpPopup()
             {

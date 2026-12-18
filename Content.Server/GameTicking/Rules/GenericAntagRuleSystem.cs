@@ -16,7 +16,7 @@ namespace Content.Server.GameTicking.Rules;
 /// Handles round end text for simple antags.
 /// Adding objectives is handled in its own system.
 /// </summary>
-public sealed class GenericAntagRuleSystem : GameRuleSystem<GenericAntagRuleComponent>
+public sealed partial class GenericAntagRuleSystem : GameRuleSystem<GenericAntagRuleComponent>
 {
     public override void Initialize()
     {

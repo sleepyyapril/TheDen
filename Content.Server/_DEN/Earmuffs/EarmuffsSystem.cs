@@ -3,7 +3,7 @@ using Content.Shared._DEN.Earmuffs;
 namespace Content.Server._DEN.Earmuffs;
 
 
-public sealed class EarmuffsSystem : SharedEarmuffsSystem
+public sealed partial class EarmuffsSystem : SharedEarmuffsSystem
 {
     public override void Initialize()
     {

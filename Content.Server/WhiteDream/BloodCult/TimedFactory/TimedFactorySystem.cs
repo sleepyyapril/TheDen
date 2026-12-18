@@ -12,7 +12,7 @@ using Robust.Server.GameObjects;
 
 namespace Content.Server.WhiteDream.BloodCult.TimedFactory;
 
-public sealed class TimedFactorySystem : EntitySystem
+public sealed partial class TimedFactorySystem : EntitySystem
 {
     [Dependency] private readonly AppearanceSystem _appearance = default!;
     [Dependency] private readonly HandsSystem _hands = default!;

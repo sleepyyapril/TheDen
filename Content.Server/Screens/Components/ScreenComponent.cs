@@ -14,7 +14,7 @@ public sealed partial class ScreenComponent : Component
 /// <summary>
 ///     Player-facing hashable string consts for NetworkPayload
 /// </summary>
-public sealed class ScreenMasks
+public sealed partial class ScreenMasks
 {
     public static readonly string Text = Loc.GetString("screen-text");
     public static readonly string Color = Loc.GetString("screen-color");
@@ -23,7 +23,7 @@ public sealed class ScreenMasks
 /// <summary>
 ///     Player-facing hashable string consts for NetworkPayload
 /// </summary>
-public sealed class ShuttleTimerMasks
+public sealed partial class ShuttleTimerMasks
 {
     public static readonly string ShuttleTime = Loc.GetString("shuttle-timer-shuttle-time");
     public static readonly string DestTime = Loc.GetString("shuttle-timer-dest-time");

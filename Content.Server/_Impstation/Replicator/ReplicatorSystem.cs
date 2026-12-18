@@ -31,7 +31,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Server._Impstation.Replicator;
 
-public sealed class ReplicatorSystem : EntitySystem
+public sealed partial class ReplicatorSystem : EntitySystem
 {
     [Dependency] private readonly IGameTiming _timing = default!;
 

@@ -190,7 +190,7 @@ public abstract partial class SharedDisposalUnitComponent : Component
     }
 
     [Serializable, NetSerializable]
-    public sealed class DisposalUnitBoundUserInterfaceState : BoundUserInterfaceState, IEquatable<DisposalUnitBoundUserInterfaceState>
+    public sealed partial class DisposalUnitBoundUserInterfaceState : BoundUserInterfaceState, IEquatable<DisposalUnitBoundUserInterfaceState>
     {
         public readonly string UnitName;
         public readonly string UnitState;
@@ -224,7 +224,7 @@ public abstract partial class SharedDisposalUnitComponent : Component
     ///     Message data sent from client to server when a disposal unit ui button is pressed.
     /// </summary>
     [Serializable, NetSerializable]
-    public sealed class UiButtonPressedMessage : BoundUserInterfaceMessage
+    public sealed partial class UiButtonPressedMessage : BoundUserInterfaceMessage
     {
         public readonly UiButton Button;
 

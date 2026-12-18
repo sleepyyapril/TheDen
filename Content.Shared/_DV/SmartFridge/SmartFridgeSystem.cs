@@ -15,7 +15,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Shared._DV.SmartFridge;
 
-public sealed class SmartFridgeSystem : EntitySystem
+public sealed partial class SmartFridgeSystem : EntitySystem
 {
     [Dependency] private readonly IGameTiming _timing = default!;
     [Dependency] private readonly AccessReaderSystem _accessReader = default!;

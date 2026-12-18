@@ -16,7 +16,7 @@ using Robust.Client.UserInterface;
 namespace Content.Client.Chemistry.UI
 {
     [UsedImplicitly]
-    public sealed class TransferAmountBoundUserInterface : BoundUserInterface
+    public  TransferAmountBoundUserInterface : BoundUserInterface
     {
         [ViewVariables]
         private TransferAmountWindow? _window;

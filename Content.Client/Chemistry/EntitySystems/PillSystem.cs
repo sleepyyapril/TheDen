@@ -9,7 +9,7 @@ using Robust.Client.GameObjects;
 
 namespace Content.Client.Chemistry.EntitySystems;
 
-public sealed class PillSystem : EntitySystem
+public  PillSystem : EntitySystem
 {
     [Dependency] private readonly SpriteSystem _sprite = null!;
 

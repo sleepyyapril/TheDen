@@ -11,7 +11,7 @@ namespace Content.Server.Power.Generation.Teg;
 /// Sensor data reported by the <see cref="TegGeneratorComponent"/> when queried over the device network.
 /// </summary>
 /// <seealso cref="TegSystem"/>
-public sealed class TegSensorData
+public sealed partial class TegSensorData
 {
     /// <summary>
     /// Information for the A-side circulator.

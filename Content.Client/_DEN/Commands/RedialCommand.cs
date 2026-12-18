@@ -10,7 +10,7 @@ using Robust.Shared.Console;
 namespace Content.Client._DEN.Commands;
 
 [UsedImplicitly, AnyCommand]
-public sealed class RedialCommand : IConsoleCommand
+public  RedialCommand : IConsoleCommand
 {
     [Dependency] private readonly IGameController _gameController = default!;
 

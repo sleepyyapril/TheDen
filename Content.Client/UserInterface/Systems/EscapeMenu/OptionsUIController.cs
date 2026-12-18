@@ -14,7 +14,7 @@ using Robust.Shared.Console;
 namespace Content.Client.UserInterface.Systems.EscapeMenu;
 
 [UsedImplicitly]
-public sealed class OptionsUIController : UIController
+public  OptionsUIController : UIController
 {
     [Dependency] private readonly IConsoleHost _con = default!;
 

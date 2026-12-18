@@ -20,7 +20,7 @@ using Content.Shared.Rejuvenate;
 
 namespace Content.Shared.Abilities.Psionics
 {
-    public sealed class SharedPsionicAbilitiesSystem : EntitySystem
+    public sealed partial class SharedPsionicAbilitiesSystem : EntitySystem
     {
         [Dependency] private readonly EntityLookupSystem _lookup = default!;
         [Dependency] private readonly SharedPopupSystem _popups = default!;
@@ -128,7 +128,7 @@ namespace Content.Shared.Abilities.Psionics
          component.CurrentDampening / _contests.MoodContest(uid, true);
     }
 
-    public sealed class PsionicPowerUsedEvent : HandledEntityEventArgs
+    public sealed partial class PsionicPowerUsedEvent : HandledEntityEventArgs
     {
         public EntityUid User { get; }
         public string Power;
@@ -140,7 +140,7 @@ namespace Content.Shared.Abilities.Psionics
         }
     }
 
-    public sealed class OnAttemptPowerUseEvent : CancellableEntityEventArgs
+    public sealed partial class OnAttemptPowerUseEvent : CancellableEntityEventArgs
     {
         public EntityUid User { get; }
         public string Power = string.Empty;
@@ -154,7 +154,7 @@ namespace Content.Shared.Abilities.Psionics
 
     [Serializable]
     [NetSerializable]
-    public sealed class PsionicsChangedEvent : EntityEventArgs
+    public sealed partial class PsionicsChangedEvent : EntityEventArgs
     {
         public readonly NetEntity Euid;
         public PsionicsChangedEvent(NetEntity euid)

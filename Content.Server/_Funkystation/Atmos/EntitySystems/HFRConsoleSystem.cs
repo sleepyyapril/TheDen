@@ -20,7 +20,7 @@ using Content.Shared.Construction.Components;
 
 namespace Content.Server._Funkystation.Atmos.Systems;
 
-public sealed class HFRConsoleSystem : EntitySystem
+public sealed partial class HFRConsoleSystem : EntitySystem
 {
     [Dependency] private readonly UserInterfaceSystem _userInterfaceSystem = default!;
     [Dependency] private readonly SharedMapSystem _mapSystem = default!;

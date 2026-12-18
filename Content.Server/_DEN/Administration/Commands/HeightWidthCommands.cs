@@ -16,7 +16,7 @@ using Robust.Shared.Console;
 namespace Content.Server._DEN.Administration.Commands;
 
 [AdminCommand(AdminFlags.Admin)]
-sealed class SetHeightWidth : IConsoleCommand
+sealed partial class SetHeightWidth : IConsoleCommand
 {
     [Dependency] private readonly IEntityManager _entManager = default!;
     [Dependency] private readonly IPlayerManager _playerManager = default!;
@@ -103,7 +103,7 @@ sealed class SetHeightWidth : IConsoleCommand
 }
 
 [AdminCommand(AdminFlags.Admin)]
-sealed class GetHeightWidth : IConsoleCommand
+sealed partial class GetHeightWidth : IConsoleCommand
 {
     [Dependency] private readonly IEntityManager _entManager = default!;
     [Dependency] private readonly IPlayerManager _playerManager = default!;

@@ -13,7 +13,7 @@ using Content.Client.Overlays;
 
 namespace Content.Client.Floofstation;
 
-public sealed class HypnotizedSystem : EquipmentHudSystem<HypnotizedComponent>
+public  HypnotizedSystem : EquipmentHudSystem<HypnotizedComponent>
 {
     [Dependency] private readonly IPrototypeManager _prototype = default!;
     [Dependency] private readonly IPlayerManager _playerManager = default!;

@@ -14,7 +14,7 @@ using Robust.Shared.Audio;
 
 namespace Content.Server._DV.Biscuit;
 
-public sealed class BiscuitSystem : EntitySystem
+public sealed partial class BiscuitSystem : EntitySystem
 {
     [Dependency] private readonly AppearanceSystem _appearanceSystem = default!;
     [Dependency] private readonly ItemSlotsSystem _slotSystem = default!;

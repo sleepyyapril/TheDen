@@ -57,7 +57,7 @@ public sealed partial class CuffableComponent : Component
 }
 
 [Serializable, NetSerializable]
-public sealed class CuffableComponentState : ComponentState
+public sealed partial class CuffableComponentState : ComponentState
 {
     public readonly bool CanStillInteract;
     public readonly int NumHandsCuffed;

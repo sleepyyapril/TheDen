@@ -41,7 +41,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Server.Body.Systems;
 
-public sealed class InternalsSystem : EntitySystem
+public sealed partial class InternalsSystem : EntitySystem
 {
     [Dependency] private readonly AlertsSystem _alerts = default!;
     [Dependency] private readonly AtmosphereSystem _atmos = default!;
@@ -321,7 +321,7 @@ public sealed class InternalsSystem : EntitySystem
 /// <summary>
 ///   Raised on an equipee when it has breath tools connected.
 /// </summary>
-public sealed class BreathToolConnectedEvent : EntityEventArgs
+public sealed partial class BreathToolConnectedEvent : EntityEventArgs
 {
     public readonly EntityUid Equipee;
     public readonly EntityUid BreathTool;

@@ -7,7 +7,7 @@ using Content.Shared.Objectives.Components;
 
 namespace Content.Server._Harmony.Objectives.Systems;
 
-public sealed class NoCompletionObjectiveSystem : EntitySystem
+public sealed partial class NoCompletionObjectiveSystem : EntitySystem
 {
     public override void Initialize()
     {

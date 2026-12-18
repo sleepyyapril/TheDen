@@ -29,7 +29,7 @@ using Robust.Shared.Configuration;
 
 namespace Content.Client.Singularity
 {
-    public sealed class SingularityOverlay : Overlay, IEntityEventSubscriber
+    public  SingularityOverlay : Overlay, IEntityEventSubscriber
     {
         [Dependency] private readonly IEntityManager _entMan = default!;
         [Dependency] private readonly IPrototypeManager _prototypeManager = default!;

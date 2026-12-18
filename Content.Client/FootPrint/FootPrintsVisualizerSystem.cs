@@ -11,7 +11,7 @@ using Robust.Shared.Random;
 
 namespace Content.Client.FootPrint;
 
-public sealed class FootPrintsVisualizerSystem : VisualizerSystem<FootPrintComponent>
+public  FootPrintsVisualizerSystem : VisualizerSystem<FootPrintComponent>
 {
     [Dependency] private readonly SharedAppearanceSystem _appearance = default!;
     [Dependency] private readonly IRobustRandom _random = default!;

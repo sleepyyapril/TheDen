@@ -14,7 +14,7 @@ using Robust.Client.UserInterface;
 namespace Content.Client.Cargo.BUI;
 
 [UsedImplicitly]
-public sealed class CargoBountyConsoleBoundUserInterface : BoundUserInterface
+public  CargoBountyConsoleBoundUserInterface : BoundUserInterface
 {
     [ViewVariables]
     private CargoBountyMenu? _menu;

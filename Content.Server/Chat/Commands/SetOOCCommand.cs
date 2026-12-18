@@ -14,7 +14,7 @@ using Robust.Shared.Console;
 namespace Content.Server.Chat.Commands;
 
 [AdminCommand(AdminFlags.Server)]
-public sealed class SetOOCCommand : IConsoleCommand
+public sealed partial class SetOOCCommand : IConsoleCommand
 {
     public string Command => "setooc";
     public string Description => Loc.GetString("set-ooc-command-description");

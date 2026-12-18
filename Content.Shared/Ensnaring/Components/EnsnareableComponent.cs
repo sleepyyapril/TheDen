@@ -57,7 +57,7 @@ public sealed partial class EnsnareableComponent : Component
 }
 
 [Serializable, NetSerializable]
-public sealed class EnsnareableComponentState : ComponentState
+public sealed partial class EnsnareableComponentState : ComponentState
 {
     public readonly bool IsEnsnared;
 
@@ -67,7 +67,7 @@ public sealed class EnsnareableComponentState : ComponentState
     }
 }
 
-public sealed class EnsnaredChangedEvent : EntityEventArgs
+public sealed partial class EnsnaredChangedEvent : EntityEventArgs
 {
     public readonly bool IsEnsnared;
 

@@ -22,7 +22,7 @@ using Robust.Shared.Random;
 
 namespace Content.Server.Silicon.DeadStartupButtonSystem;
 
-public sealed class DeadStartupButtonSystem : SharedDeadStartupButtonSystem
+public sealed partial class DeadStartupButtonSystem : SharedDeadStartupButtonSystem
 {
     [Dependency] private readonly SharedAudioSystem _audio = default!;
     [Dependency] private readonly MobStateSystem _mobState = default!;

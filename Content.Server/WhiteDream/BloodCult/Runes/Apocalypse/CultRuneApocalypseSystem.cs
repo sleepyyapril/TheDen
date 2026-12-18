@@ -17,7 +17,7 @@ using Robust.Shared.Random;
 
 namespace Content.Server.WhiteDream.BloodCult.Runes.Apocalypse;
 
-public sealed class CultRuneApocalypseSystem : EntitySystem
+public sealed partial class CultRuneApocalypseSystem : EntitySystem
 {
     [Dependency] private readonly ISharedPlayerManager _playerManager = default!;
     [Dependency] private readonly IRobustRandom _random = default!;

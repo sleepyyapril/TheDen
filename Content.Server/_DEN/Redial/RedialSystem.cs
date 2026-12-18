@@ -18,7 +18,7 @@ namespace Content.Server._DEN.Redial;
 /// <summary>
 /// This handles entity-based redial requests.
 /// </summary>
-public sealed class RedialSystem : EntitySystem
+public sealed partial class RedialSystem : EntitySystem
 {
     [Dependency] private readonly IChatManager _chatManager = null!;
     [Dependency] private readonly IPlayerManager _playerManager = null!;

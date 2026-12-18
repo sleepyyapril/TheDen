@@ -11,7 +11,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Goobstation.UIKit.UserInterface.RichText;
 
-public sealed class EntityTextureTag : BaseTextureTag
+public  EntityTextureTag : BaseTextureTag
 {
     public override string Name => "enttex";
 

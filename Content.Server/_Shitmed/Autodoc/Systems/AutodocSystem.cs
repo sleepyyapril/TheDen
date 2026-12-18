@@ -17,7 +17,7 @@ using Content.Shared.Bed.Sleep;
 
 namespace Content.Server._Shitmed.Autodoc.Systems;
 
-public sealed class AutodocSystem : SharedAutodocSystem
+public sealed partial class AutodocSystem : SharedAutodocSystem
 {
     [Dependency] private readonly InternalsSystem _internals = default!;
     [Dependency] private readonly ChatSystem _chat = default!;

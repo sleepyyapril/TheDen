@@ -10,7 +10,7 @@ using Robust.Client.GameObjects;
 
 namespace Content.Client.Bed;
 
-public sealed class StasisBedSystem : VisualizerSystem<StasisBedVisualsComponent>
+public  StasisBedSystem : VisualizerSystem<StasisBedVisualsComponent>
 {
     protected override void OnAppearanceChange(EntityUid uid, StasisBedVisualsComponent component, ref AppearanceChangeEvent args)
     {

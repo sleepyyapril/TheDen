@@ -15,7 +15,7 @@ public enum BorgUiKey : byte
 }
 
 [Serializable, NetSerializable]
-public sealed class BorgBuiState : BoundUserInterfaceState
+public sealed partial class BorgBuiState : BoundUserInterfaceState
 {
     public float ChargePercent;
 
@@ -29,19 +29,19 @@ public sealed class BorgBuiState : BoundUserInterfaceState
 }
 
 [Serializable, NetSerializable]
-public sealed class BorgEjectBrainBuiMessage : BoundUserInterfaceMessage
+public sealed partial class BorgEjectBrainBuiMessage : BoundUserInterfaceMessage
 {
 
 }
 
 [Serializable, NetSerializable]
-public sealed class BorgEjectBatteryBuiMessage : BoundUserInterfaceMessage
+public sealed partial class BorgEjectBatteryBuiMessage : BoundUserInterfaceMessage
 {
 
 }
 
 [Serializable, NetSerializable]
-public sealed class BorgSetNameBuiMessage : BoundUserInterfaceMessage
+public sealed partial class BorgSetNameBuiMessage : BoundUserInterfaceMessage
 {
     public string Name;
 
@@ -52,7 +52,7 @@ public sealed class BorgSetNameBuiMessage : BoundUserInterfaceMessage
 }
 
 [Serializable, NetSerializable]
-public sealed class BorgRemoveModuleBuiMessage : BoundUserInterfaceMessage
+public sealed partial class BorgRemoveModuleBuiMessage : BoundUserInterfaceMessage
 {
     public NetEntity Module;
 

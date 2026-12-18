@@ -16,7 +16,7 @@ namespace Content.Client.Administration.UI.ManageSolutions
     ///     Admin Eui for displaying and editing the reagents in a solution.
     /// </summary>
     [UsedImplicitly]
-    public sealed class EditSolutionsEui : BaseEui
+    public  EditSolutionsEui : BaseEui
     {
         private readonly EditSolutionsWindow _window;
 

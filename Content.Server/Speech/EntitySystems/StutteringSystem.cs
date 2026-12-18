@@ -18,7 +18,7 @@ using Robust.Shared.Random;
 
 namespace Content.Server.Speech.EntitySystems
 {
-    public sealed class StutteringSystem : SharedStutteringSystem
+    public sealed partial class StutteringSystem : SharedStutteringSystem
     {
         [Dependency] private readonly StatusEffectsSystem _statusEffectsSystem = default!;
         [Dependency] private readonly IRobustRandom _random = default!;

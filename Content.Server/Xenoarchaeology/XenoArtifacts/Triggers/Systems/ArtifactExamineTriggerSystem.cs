@@ -10,7 +10,7 @@ using Content.Shared.Ghost;
 
 namespace Content.Server.Xenoarchaeology.XenoArtifacts.Triggers.Systems;
 
-public sealed class ArtifactExamineTriggerSystem : EntitySystem
+public sealed partial class ArtifactExamineTriggerSystem : EntitySystem
 {
     [Dependency] private readonly ArtifactSystem _artifact = default!;
 

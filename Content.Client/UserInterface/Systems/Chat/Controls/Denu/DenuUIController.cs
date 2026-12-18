@@ -17,7 +17,7 @@ using Range = Robust.Client.UserInterface.Controls.Range;
 namespace Content.Client.UserInterface.Systems.Chat.Controls.Denu;
 
 
-public sealed class DenuUIController : UIController
+public  DenuUIController : UIController
 {
     [UISystemDependency] private readonly TypingIndicatorSystem _typingIndicatorSystem = default!;
     [UISystemDependency] private readonly EarmuffsSystem _earmuffsSystem = default!;

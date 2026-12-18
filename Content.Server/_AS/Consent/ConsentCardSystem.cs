@@ -14,7 +14,7 @@ using Robust.Shared.Player;
 
 namespace Content.Server._AS.Consent;
 
-public sealed class ConsentCardSystem : SharedConsentCardSystem
+public sealed partial class ConsentCardSystem : SharedConsentCardSystem
 {
     [Dependency] private readonly ISharedAdminLogManager _adminLog = default!;
     [Dependency] private readonly SharedPopupSystem _popup = default!;

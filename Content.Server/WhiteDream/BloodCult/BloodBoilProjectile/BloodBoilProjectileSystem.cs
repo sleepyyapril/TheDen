@@ -7,7 +7,7 @@ using Robust.Shared.Physics.Events;
 
 namespace Content.Server.WhiteDream.BloodCult.BloodBoilProjectile;
 
-public sealed class BloodBoilProjectileSystem : EntitySystem
+public sealed partial class BloodBoilProjectileSystem : EntitySystem
 {
     public override void Initialize()
     {

@@ -10,7 +10,7 @@ using Robust.Client.Graphics;
 
 namespace Content.Client.Fluids;
 
-public sealed class PuddleDebugOverlaySystem : SharedPuddleDebugOverlaySystem
+public  PuddleDebugOverlaySystem : SharedPuddleDebugOverlaySystem
 {
     [Dependency] private readonly IOverlayManager _overlayManager = default!;
 

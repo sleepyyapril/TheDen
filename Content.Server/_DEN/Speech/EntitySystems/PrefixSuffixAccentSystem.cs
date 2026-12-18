@@ -13,7 +13,7 @@ namespace Content.Server._DEN.Speech.EntitySystems;
 ///     This may optionally be processed alongside other accents (giving it the potential to be affected
 ///     by stuttering, et cetera) or after all accents (for things like formatting tags.)
 /// </summary>
-public sealed class PrefixSuffixAccentSystem : EntitySystem
+public sealed partial class PrefixSuffixAccentSystem : EntitySystem
 {
     public override void Initialize()
     {

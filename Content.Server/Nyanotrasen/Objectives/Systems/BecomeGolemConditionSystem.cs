@@ -9,7 +9,7 @@ using Content.Shared.Objectives.Components;
 
 namespace Content.Server.Objectives.Systems
 {
-    public sealed class BecomeGolemConditionSystem : EntitySystem
+    public sealed partial class BecomeGolemConditionSystem : EntitySystem
     {
         private EntityQuery<MetaDataComponent> _metaQuery;
 

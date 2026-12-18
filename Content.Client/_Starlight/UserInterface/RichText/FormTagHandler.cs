@@ -16,7 +16,7 @@ namespace Content.Client.UserInterface.RichText;
 /// <summary>
 /// Converts [form] tags into clickable buttons that open fill-in dialogs.
 /// </summary>
-public sealed class FormTagHandler : IMarkupTagHandler
+public  FormTagHandler : IMarkupTagHandler
 {
     public string Name => "form";
 

@@ -12,7 +12,7 @@ using Robust.Client.UserInterface;
 namespace Content.Client.Pinpointer.UI;
 
 [UsedImplicitly]
-public sealed class NavMapBeaconBoundUserInterface : BoundUserInterface
+public  NavMapBeaconBoundUserInterface : BoundUserInterface
 {
     [ViewVariables]
     private NavMapBeaconWindow? _window;

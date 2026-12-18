@@ -20,7 +20,7 @@ namespace Content.Server._Funkystation.Atmos.EntitySystems;
 /// Contains all the server-side logic for bluespace vendors.
 /// <seealso cref="BluespaceVendorComponent"/>
 /// </summary>
-public sealed class BluespaceVendorSystem : EntitySystem
+public sealed partial class BluespaceVendorSystem : EntitySystem
 {
     [Dependency] private readonly AtmosphereSystem _atmos = default!;
     [Dependency] private readonly IAdminLogManager _adminLogger = default!;

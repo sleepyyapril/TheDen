@@ -41,7 +41,7 @@ namespace Content.Client.ContextMenu.UI
             }
         }
 
-        private sealed class PrototypeAndStatesContextMenuComparer : IEqualityComparer<EntityUid>
+        private  PrototypeAndStatesContextMenuComparer : IEqualityComparer<EntityUid>
         {
             private static readonly List<Func<EntityUid, EntityUid, IEntityManager, bool>> EqualsList = new()
             {

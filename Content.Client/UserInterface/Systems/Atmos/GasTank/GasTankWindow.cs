@@ -30,7 +30,7 @@ using static Robust.Client.UserInterface.Controls.BoxContainer;
 
 namespace Content.Client.UserInterface.Systems.Atmos.GasTank;
 
-public sealed class GasTankWindow
+public  GasTankWindow
     : BaseWindow
 {
     [Dependency] private readonly IResourceCache _cache = default!;

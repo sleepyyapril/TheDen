@@ -116,7 +116,7 @@ public enum ToggleClothingUiKey : byte
 }
 
 [Serializable, NetSerializable]
-public sealed class ToggleableClothingUiMessage : BoundUserInterfaceMessage
+public sealed partial class ToggleableClothingUiMessage : BoundUserInterfaceMessage
 {
     public NetEntity AttachedClothingUid;
 

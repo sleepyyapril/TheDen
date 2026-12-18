@@ -21,7 +21,7 @@ using Robust.Shared.Player;
 
 namespace Content.Server.Burial.Systems;
 
-public sealed class BurialSystem : EntitySystem
+public sealed partial class BurialSystem : EntitySystem
 {
     [Dependency] private readonly SharedDoAfterSystem _doAfterSystem = default!;
     [Dependency] private readonly SharedEntityStorageSystem _storageSystem = default!;

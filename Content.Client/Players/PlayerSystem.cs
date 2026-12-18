@@ -10,7 +10,7 @@ using Robust.Shared.Player;
 
 namespace Content.Client.Players;
 
-public sealed class PlayerSystem : SharedPlayerSystem
+public  PlayerSystem : SharedPlayerSystem
 {
     public override ContentPlayerData? ContentData(ICommonSession? session)
     {

@@ -12,7 +12,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Client.Remote.UI;
 
-public sealed class DoorRemoteStatusControl : Control
+public  DoorRemoteStatusControl : Control
 {
     private readonly Entity<DoorRemoteComponent> _entity;
     private readonly RichTextLabel _label;

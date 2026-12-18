@@ -562,7 +562,7 @@ public abstract partial class SharedStaminaSystem : EntitySystem
 public record struct BeforeStaminaDamageEvent(float Value, bool Cancelled = false);
 
 [Serializable, NetSerializable]
-public sealed class StaminaAnimationEvent(NetEntity entity) : EntityEventArgs
+public sealed partial class StaminaAnimationEvent(NetEntity entity) : EntityEventArgs
 {
     public NetEntity Entity = entity;
 }

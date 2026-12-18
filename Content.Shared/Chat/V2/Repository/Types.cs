@@ -26,7 +26,7 @@ public struct ChatRecord(string userName, NetUserId userId, IChatEvent storedEve
 /// </summary>
 /// <param name="ev"></param>
 [Serializable, NetSerializable]
-public sealed class MessageCreatedEvent(IChatEvent ev) : EntityEventArgs
+public sealed partial class MessageCreatedEvent(IChatEvent ev) : EntityEventArgs
 {
     public IChatEvent Event = ev;
 }
@@ -37,7 +37,7 @@ public sealed class MessageCreatedEvent(IChatEvent ev) : EntityEventArgs
 /// <param name="id"></param>
 /// <param name="newMessage"></param>
 [Serializable, NetSerializable]
-public sealed class MessagePatchedEvent(uint id, string newMessage) : EntityEventArgs
+public sealed partial class MessagePatchedEvent(uint id, string newMessage) : EntityEventArgs
 {
     public uint MessageId = id;
     public string NewMessage = newMessage;
@@ -48,7 +48,7 @@ public sealed class MessagePatchedEvent(uint id, string newMessage) : EntityEven
 /// </summary>
 /// <param name="id"></param>
 [Serializable, NetSerializable]
-public sealed class MessageDeletedEvent(uint id) : EntityEventArgs
+public sealed partial class MessageDeletedEvent(uint id) : EntityEventArgs
 {
     public uint MessageId = id;
 }
@@ -58,7 +58,7 @@ public sealed class MessageDeletedEvent(uint id) : EntityEventArgs
 /// </summary>
 /// <param name="set"></param>
 [Serializable, NetSerializable]
-public sealed class MessagesNukedEvent(List<uint> set) : EntityEventArgs
+public sealed partial class MessagesNukedEvent(List<uint> set) : EntityEventArgs
 {
     public uint[] MessageIds = CollectionsMarshal.AsSpan(set).ToArray();
 }

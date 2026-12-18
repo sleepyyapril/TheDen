@@ -92,7 +92,7 @@ public sealed partial class BlockingComponent : Component
 /// <summary>
 ///     Raised directed on the blocking object when attempting to block.
 /// </summary>
-public sealed class BeforeBlockingEvent(EntityUid user, EntityUid? origin) : CancellableEntityEventArgs
+public sealed partial class BeforeBlockingEvent(EntityUid user, EntityUid? origin) : CancellableEntityEventArgs
 {
     public EntityUid User = user;
     public EntityUid? Origin = origin;

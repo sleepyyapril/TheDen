@@ -5,7 +5,7 @@
 
 namespace Content.Server.GameTicking;
 
-public sealed class RoundEndedEvent : EntityEventArgs
+public sealed partial class RoundEndedEvent : EntityEventArgs
 {
     public int RoundId { get; }
     public TimeSpan RoundDuration { get; }

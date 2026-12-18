@@ -23,7 +23,7 @@ namespace Content.Server.Shipyard;
 /// <summary>
 /// Handles spawning and ftling ships.
 /// </summary>
-public sealed class ShipyardSystem : EntitySystem
+public sealed partial class ShipyardSystem : EntitySystem
 {
     [Dependency] private readonly IConfigurationManager _config = default!;
     [Dependency] private readonly MapDeleterShuttleSystem _mapDeleterShuttle = default!;

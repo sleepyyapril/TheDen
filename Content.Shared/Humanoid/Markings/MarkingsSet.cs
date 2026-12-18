@@ -745,7 +745,7 @@ public sealed partial class MarkingSet
     }
 }
 
-public sealed class ForwardMarkingEnumerator : IEnumerable<Marking>
+public sealed partial class ForwardMarkingEnumerator : IEnumerable<Marking>
 {
     private List<Marking> _markings;
 
@@ -765,7 +765,7 @@ public sealed class ForwardMarkingEnumerator : IEnumerable<Marking>
     }
 }
 
-public sealed class ReverseMarkingEnumerator : IEnumerable<Marking>
+public sealed partial class ReverseMarkingEnumerator : IEnumerable<Marking>
 {
     private List<Marking> _markings;
 
@@ -785,7 +785,7 @@ public sealed class ReverseMarkingEnumerator : IEnumerable<Marking>
     }
 }
 
-public sealed class MarkingsEnumerator : IEnumerator<Marking>
+public sealed partial class MarkingsEnumerator : IEnumerator<Marking>
 {
     private List<Marking> _markings;
     private bool _reverse;

@@ -13,7 +13,7 @@ using Content.Shared.Light.Components;
 
 namespace Content.Server._Lavaland.Weapons;
 
-public sealed class WeaponAttachmentSystem : SharedWeaponAttachmentSystem
+public sealed partial class WeaponAttachmentSystem : SharedWeaponAttachmentSystem
 {
     [Dependency] private readonly SharedHandheldLightSystem _handheldLight = default!;
     [Dependency] private readonly ItemSlotsSystem _itemSlots = default!;

@@ -19,7 +19,7 @@ namespace Content.Client.Labels.UI
     /// <summary>
     /// Initializes a <see cref="HandLabelerWindow"/> and updates it when new server messages are received.
     /// </summary>
-    public sealed class HandLabelerBoundUserInterface : BoundUserInterface
+    public  HandLabelerBoundUserInterface : BoundUserInterface
     {
         [Dependency] private readonly IEntityManager _entManager = default!;
 

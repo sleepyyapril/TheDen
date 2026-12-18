@@ -23,7 +23,7 @@ using Robust.Shared.Audio.Systems;
 
 namespace Content.Server.Abilities.Psionics
 {
-    public sealed class DispelPowerSystem : EntitySystem
+    public sealed partial class DispelPowerSystem : EntitySystem
     {
         [Dependency] private readonly StatusEffectsSystem _statusEffects = default!;
         [Dependency] private readonly DamageableSystem _damageableSystem = default!;
@@ -121,7 +121,7 @@ namespace Content.Server.Abilities.Psionics
             _damageableSystem.TryChangeDamage(uid, damage, true, true);
         }
     }
-    public sealed class DispelledEvent : HandledEntityEventArgs {}
+    public sealed partial class DispelledEvent : HandledEntityEventArgs {}
 }
 
 

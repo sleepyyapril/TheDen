@@ -283,7 +283,7 @@ public sealed partial class ContentAudioSystem
     /// <param name="MusicStreamEntityUid">
     /// EntityUid of launched soundtrack (from <see cref="SharedAudioSystem.PlayGlobal(string,Robust.Shared.Player.Filter,bool,System.Nullable{Robust.Shared.Audio.AudioParams})"/>).
     /// </param>
-    private sealed record LobbySoundtrackInfo(string Filename, TimeSpan NextTrackOn, EntityUid MusicStreamEntityUid);
+    private sealed partial record LobbySoundtrackInfo(string Filename, TimeSpan NextTrackOn, EntityUid MusicStreamEntityUid);
 }
 
 /// <summary>
@@ -291,4 +291,4 @@ public sealed partial class ContentAudioSystem
 /// Is used by <see cref="ContentAudioSystem.LobbySoundtrackChanged"/> and <see cref="LobbyState.UpdateLobbySoundtrackInfo"/>.
 /// </summary>
 /// <param name="SoundtrackFilename">Filename of newly set soundtrack, or null if soundtrack playback is stopped.</param>
-public sealed record LobbySoundtrackChangedEvent(string? SoundtrackFilename = null);
+public sealed partial record LobbySoundtrackChangedEvent(string? SoundtrackFilename = null);

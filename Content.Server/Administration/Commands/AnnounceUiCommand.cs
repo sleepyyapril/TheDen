@@ -19,7 +19,7 @@ using Robust.Shared.Console;
 namespace Content.Server.Administration.Commands
 {
     [AdminCommand(AdminFlags.Admin)]
-    public sealed class AnnounceUiCommand : IConsoleCommand
+    public sealed partial class AnnounceUiCommand : IConsoleCommand
     {
         public string Command => "announceui";
 

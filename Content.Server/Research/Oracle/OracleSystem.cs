@@ -38,7 +38,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Server.Research.Oracle;
 
-public sealed class OracleSystem : EntitySystem
+public sealed partial class OracleSystem : EntitySystem
 {
     [Dependency] private readonly ChatSystem _chat = default!;
     [Dependency] private readonly TelepathicChatSystem _tChat = default!;

@@ -12,7 +12,7 @@ namespace Content.Client.Mining;
 /// <summary>
 /// This handles the lifetime of the <see cref="MiningOverlay"/> for a given entity.
 /// </summary>
-public sealed class MiningOverlaySystem : EntitySystem
+public  MiningOverlaySystem : EntitySystem
 {
     [Dependency] private readonly IPlayerManager _player = default!;
     [Dependency] private readonly IOverlayManager _overlayMan = default!;

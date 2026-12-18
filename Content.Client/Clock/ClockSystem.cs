@@ -7,7 +7,7 @@ using Robust.Client.GameObjects;
 
 namespace Content.Client.Clock;
 
-public sealed class ClockSystem : SharedClockSystem
+public  ClockSystem : SharedClockSystem
 {
     public override void Update(float frameTime)
     {

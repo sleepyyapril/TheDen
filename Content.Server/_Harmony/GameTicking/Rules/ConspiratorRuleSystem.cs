@@ -19,7 +19,7 @@ using System.Diagnostics.CodeAnalysis;
 
 namespace Content.Server._Harmony.GameTicking.Rules;
 
-public sealed class ConspiratorRuleSystem : GameRuleSystem<ConspiratorRuleComponent>
+public sealed partial class ConspiratorRuleSystem : GameRuleSystem<ConspiratorRuleComponent>
 {
     [Dependency] private readonly AntagSelectionSystem _antag = default!;
     [Dependency] private readonly SharedMindSystem _mind = default!;

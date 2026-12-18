@@ -14,7 +14,7 @@ using PhaseShiftedComponent = Content.Shared.WhiteDream.BloodCult.Constructs.Pha
 
 namespace Content.Server.WhiteDream.BloodCult;
 
-public sealed class ConstructActionsSystem : EntitySystem
+public sealed partial class ConstructActionsSystem : EntitySystem
 {
     [Dependency] private readonly ITileDefinitionManager _tileDef = default!;
 

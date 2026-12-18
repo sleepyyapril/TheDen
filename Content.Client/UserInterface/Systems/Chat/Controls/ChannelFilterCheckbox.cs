@@ -9,7 +9,7 @@ using Robust.Client.UserInterface.Controls;
 
 namespace Content.Client.UserInterface.Systems.Chat.Controls;
 
-public sealed class ChannelFilterCheckbox : CheckBox
+public  ChannelFilterCheckbox : CheckBox
 {
     public readonly ChatChannel Channel;
 

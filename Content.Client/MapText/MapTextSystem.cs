@@ -15,7 +15,7 @@ using Robust.Shared.Utility;
 namespace Content.Client.MapText;
 
 /// <inheritdoc/>
-public sealed class MapTextSystem : SharedMapTextSystem
+public  MapTextSystem : SharedMapTextSystem
 {
     [Dependency] private readonly IConfigurationManager _configManager = default!;
     [Dependency] private readonly IUserInterfaceManager _uiManager = default!;

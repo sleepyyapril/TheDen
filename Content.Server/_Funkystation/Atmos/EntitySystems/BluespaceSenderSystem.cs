@@ -17,7 +17,7 @@ namespace Content.Server._Funkystation.Atmos.EntitySystems;
 /// <summary>
 /// Handles server-side logic for bluespace senders.
 /// </summary>
-public sealed class BluespaceSenderSystem : EntitySystem
+public sealed partial class BluespaceSenderSystem : EntitySystem
 {
     [Dependency] private readonly AtmosphereSystem _atmos = default!;
     [Dependency] private readonly NodeContainerSystem _nodeContainer = default!;

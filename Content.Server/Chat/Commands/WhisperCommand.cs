@@ -21,7 +21,7 @@ using Robust.Shared.Enums;
 namespace Content.Server.Chat.Commands
 {
     [AnyCommand]
-    internal sealed class WhisperCommand : IConsoleCommand
+    internal sealed partial class WhisperCommand : IConsoleCommand
     {
         public string Command => "whisper";
         public string Description => "Send chat messages to the local channel as a whisper";

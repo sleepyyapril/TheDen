@@ -17,7 +17,7 @@ namespace Content.Server.Xenoarchaeology.XenoArtifacts.Effects.Systems;
 /// <summary>
 ///     Handles allowing activated artifacts to phase through walls.
 /// </summary>
-public sealed class PhasingArtifactSystem : EntitySystem
+public sealed partial class PhasingArtifactSystem : EntitySystem
 {
     [Dependency] private readonly SharedPhysicsSystem _physics = default!;
 

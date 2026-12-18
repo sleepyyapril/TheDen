@@ -21,7 +21,7 @@ using Robust.Server.Player;
 namespace Content.Server.Psionics;
 
 [AdminCommand(AdminFlags.Logs)]
-public sealed class ListPsionicsCommand : LocalizedEntityCommands
+public sealed partial class ListPsionicsCommand : LocalizedEntityCommands
 {
     public override string Command => "lspsionics";
 
@@ -40,7 +40,7 @@ public sealed class ListPsionicsCommand : LocalizedEntityCommands
 }
 
 [AdminCommand(AdminFlags.Fun)]
-public sealed class AddPsionicPowerCommand : LocalizedEntityCommands
+public sealed partial class AddPsionicPowerCommand : LocalizedEntityCommands
 {
     [Dependency] private readonly IEntityManager _entMan = default!;
     [Dependency] private readonly IPlayerManager _playerMan = default!;
@@ -89,7 +89,7 @@ public sealed class AddPsionicPowerCommand : LocalizedEntityCommands
 }
 
 [AdminCommand(AdminFlags.Fun)]
-public sealed class AddRandomPsionicPowerCommand : LocalizedEntityCommands
+public sealed partial class AddRandomPsionicPowerCommand : LocalizedEntityCommands
 {
     [Dependency] private readonly IEntityManager _entMan = default!;
     [Dependency] private readonly IPlayerManager _playerMan = default!;
@@ -118,7 +118,7 @@ public sealed class AddRandomPsionicPowerCommand : LocalizedEntityCommands
 }
 
 [AdminCommand(AdminFlags.Fun)]
-public sealed class RemovePsionicPowerCommand : LocalizedEntityCommands
+public sealed partial class RemovePsionicPowerCommand : LocalizedEntityCommands
 {
     [Dependency] private readonly IEntityManager _entMan = default!;
     [Dependency] private readonly IPlayerManager _playerMan = default!;
@@ -178,7 +178,7 @@ public sealed class RemovePsionicPowerCommand : LocalizedEntityCommands
 }
 
 [AdminCommand(AdminFlags.Fun)]
-public sealed class RemoveAllPsionicPowersCommand : LocalizedEntityCommands
+public sealed partial class RemoveAllPsionicPowersCommand : LocalizedEntityCommands
 {
     [Dependency] private readonly IEntityManager _entMan = default!;
     [Dependency] private readonly IPlayerManager _playerMan = default!;

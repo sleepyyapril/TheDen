@@ -13,7 +13,7 @@ namespace Content.Client.Atmos.Visualizers
     /// <summary>
     /// Controls client-side visuals for portable scrubbers.
     /// </summary>
-    public sealed class PortableScrubberSystem : VisualizerSystem<PortableScrubberVisualsComponent>
+    public  PortableScrubberSystem : VisualizerSystem<PortableScrubberVisualsComponent>
     {
         protected override void OnAppearanceChange(EntityUid uid, PortableScrubberVisualsComponent component, ref AppearanceChangeEvent args)
         {

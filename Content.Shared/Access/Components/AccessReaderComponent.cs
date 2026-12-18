@@ -124,7 +124,7 @@ public readonly partial record struct AccessRecord(
 }
 
 [Serializable, NetSerializable]
-public sealed class AccessReaderComponentState : ComponentState
+public sealed partial class AccessReaderComponentState : ComponentState
 {
     public bool Enabled;
 
@@ -149,7 +149,7 @@ public sealed class AccessReaderComponentState : ComponentState
     }
 }
 
-public sealed class AccessReaderConfigurationChangedEvent : EntityEventArgs
+public sealed partial class AccessReaderConfigurationChangedEvent : EntityEventArgs
 {
     public AccessReaderConfigurationChangedEvent()
     {

@@ -28,7 +28,7 @@ namespace Content.Server.Power.Generator;
 /// <seealso cref="FuelGeneratorComponent"/>
 /// <seealso cref="ChemicalFuelGeneratorAdapterComponent"/>
 /// <seealso cref="SolidFuelGeneratorAdapterComponent"/>
-public sealed class GeneratorSystem : SharedGeneratorSystem
+public sealed partial class GeneratorSystem : SharedGeneratorSystem
 {
     [Dependency] private readonly AppearanceSystem _appearance = default!;
     [Dependency] private readonly AmbientSoundSystem _ambientSound = default!;
@@ -301,7 +301,7 @@ public record struct GeneratorUseFuel(float FuelUsed);
 /// <summary>
 /// Raised by <see cref="GeneratorSystem"/> to empty a generator of its fuel contents.
 /// </summary>
-public sealed class GeneratorEmpty
+public sealed partial class GeneratorEmpty
 {
     public static readonly GeneratorEmpty Instance = new();
 }

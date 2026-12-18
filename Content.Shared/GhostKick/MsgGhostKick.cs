@@ -11,7 +11,7 @@ using Robust.Shared.Serialization;
 
 namespace Content.Shared.GhostKick;
 
-public sealed class MsgGhostKick : NetMessage
+public sealed partial class MsgGhostKick : NetMessage
 {
     public override MsgGroups MsgGroup => MsgGroups.Core;
 

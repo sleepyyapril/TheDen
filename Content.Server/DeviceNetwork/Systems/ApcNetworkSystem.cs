@@ -17,7 +17,7 @@ using Content.Server.Power.Nodes;
 namespace Content.Server.DeviceNetwork.Systems
 {
     [UsedImplicitly]
-    public sealed class ApcNetworkSystem : EntitySystem
+    public sealed partial class ApcNetworkSystem : EntitySystem
     {
         [Dependency] private readonly NodeContainerSystem _nodeContainer = default!;
 

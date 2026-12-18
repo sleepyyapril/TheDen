@@ -23,7 +23,7 @@ using Content.Shared.Cabinet;
 
 namespace Content.Server.Cabinet;
 
-public sealed class ItemCabinetSystem : SharedItemCabinetSystem
+public sealed partial class ItemCabinetSystem : SharedItemCabinetSystem
 {
     // shitposting on main???
 }

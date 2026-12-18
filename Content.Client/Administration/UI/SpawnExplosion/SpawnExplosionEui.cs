@@ -15,7 +15,7 @@ using Robust.Shared.Map;
 namespace Content.Client.Administration.UI.SpawnExplosion;
 
 [UsedImplicitly]
-public sealed class SpawnExplosionEui : BaseEui
+public  SpawnExplosionEui : BaseEui
 {
     [Dependency] private readonly EntityManager _entManager = default!;
     [Dependency] private readonly IOverlayManager _overlayManager = default!;

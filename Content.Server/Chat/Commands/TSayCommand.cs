@@ -26,7 +26,7 @@ using Robust.Shared.Player;
 namespace Content.Server.Chat.Commands
 {
     [AnyCommand]
-    internal sealed class TSayCommand : IConsoleCommand
+    internal sealed partial class TSayCommand : IConsoleCommand
     {
         public string Command => "tsay";
         public string Description => "Send chat messages to the telepathic.";

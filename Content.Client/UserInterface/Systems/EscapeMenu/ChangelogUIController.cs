@@ -11,7 +11,7 @@ using Robust.Client.UserInterface.Controllers;
 namespace Content.Client.UserInterface.Systems.EscapeMenu;
 
 [UsedImplicitly]
-public sealed class ChangelogUIController : UIController
+public  ChangelogUIController : UIController
 {
     private ChangelogWindow _changeLogWindow = default!;
 

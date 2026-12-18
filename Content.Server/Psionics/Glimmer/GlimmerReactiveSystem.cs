@@ -37,7 +37,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Server.Psionics.Glimmer;
 
-public sealed class GlimmerReactiveSystem : EntitySystem
+public sealed partial class GlimmerReactiveSystem : EntitySystem
 {
     [Dependency] private readonly GlimmerSystem _glimmerSystem = default!;
     [Dependency] private readonly SharedAppearanceSystem _appearanceSystem = default!;

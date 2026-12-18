@@ -15,7 +15,7 @@ using Robust.Shared.Console;
 namespace Content.Server.NPC.Commands;
 
 [AdminCommand(AdminFlags.Debug)]
-public sealed class NPCCommand : IConsoleCommand
+public sealed partial class NPCCommand : IConsoleCommand
 {
     public string Command => "npc";
     public string Description => "Opens the debug window for NPCs";

@@ -16,7 +16,7 @@ using Robust.Shared.Toolshed.TypeParsers;
 namespace Content.Server.Language.Commands;
 
 [ToolshedCommand(Name = "language"), AdminCommand(AdminFlags.Admin)]
-public sealed class AdminLanguageCommand : ToolshedCommand
+public sealed partial class AdminLanguageCommand : ToolshedCommand
 {
     private LanguageSystem? _languagesField;
     private LanguageSystem Languages => _languagesField ??= GetSys<LanguageSystem>();

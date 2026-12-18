@@ -32,7 +32,7 @@ using System.Threading;
 
 namespace Content.Server.Mood;
 
-public sealed class MoodSystem : EntitySystem
+public sealed partial class MoodSystem : EntitySystem
 {
     [Dependency] private readonly AlertsSystem _alerts = default!;
     [Dependency] private readonly IPrototypeManager _prototypeManager = default!;

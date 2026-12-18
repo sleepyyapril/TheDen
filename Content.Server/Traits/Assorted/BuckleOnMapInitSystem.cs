@@ -8,7 +8,7 @@ using Content.Shared.Buckle;
 
 namespace Content.Server.Traits.Assorted;
 
-public sealed class BuckleOnMapInitSystem : EntitySystem
+public sealed partial class BuckleOnMapInitSystem : EntitySystem
 {
     [Dependency] private readonly SharedBuckleSystem _buckleSystem = default!;
     [Dependency] private readonly SharedTransformSystem _transform = default!; // Goobstation

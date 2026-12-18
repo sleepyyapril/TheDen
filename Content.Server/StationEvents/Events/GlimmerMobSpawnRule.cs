@@ -19,7 +19,7 @@ using Robust.Shared.Map;
 
 namespace Content.Server.StationEvents.Events;
 
-public sealed class GlimmerMobRule : StationEventSystem<GlimmerMobRuleComponent>
+public sealed partial class GlimmerMobRule : StationEventSystem<GlimmerMobRuleComponent>
 {
     [Dependency] private readonly GameTicker _gameTicker = default!;
     [Dependency] private readonly GlimmerSystem _glimmer = default!;

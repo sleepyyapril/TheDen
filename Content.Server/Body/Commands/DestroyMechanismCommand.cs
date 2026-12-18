@@ -25,7 +25,7 @@ using Robust.Shared.Random;
 namespace Content.Server.Body.Commands
 {
     [AdminCommand(AdminFlags.Fun)]
-    sealed class DestroyMechanismCommand : IConsoleCommand
+    sealed partial class DestroyMechanismCommand : IConsoleCommand
     {
         public string Command => "destroymechanism";
         public string Description => "Destroys a mechanism from your entity";

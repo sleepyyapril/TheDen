@@ -34,7 +34,7 @@ using Robust.Shared.Prototypes;
 
 namespace Content.Server._Goobstation.Bingle;
 
-public sealed class BinglePitSystem : EntitySystem
+public sealed partial class BinglePitSystem : EntitySystem
 {
     [Dependency] private readonly SharedContainerSystem _containerSystem = default!;
     [Dependency] private readonly BingleSystem _bingleSystem = default!;

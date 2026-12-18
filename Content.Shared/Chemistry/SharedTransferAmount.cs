@@ -10,7 +10,7 @@ using Robust.Shared.Serialization;
 namespace Content.Shared.Chemistry
 {
     [Serializable, NetSerializable]
-    public sealed class TransferAmountBoundInterfaceState : BoundUserInterfaceState
+    public sealed partial class TransferAmountBoundInterfaceState : BoundUserInterfaceState
     {
         public FixedPoint2 Max;
         public FixedPoint2 Min;
@@ -23,7 +23,7 @@ namespace Content.Shared.Chemistry
     }
 
     [Serializable, NetSerializable]
-    public sealed class TransferAmountSetValueMessage : BoundUserInterfaceMessage
+    public sealed partial class TransferAmountSetValueMessage : BoundUserInterfaceMessage
     {
         public FixedPoint2 Value;
 

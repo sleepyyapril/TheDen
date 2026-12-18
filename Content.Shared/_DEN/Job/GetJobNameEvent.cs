@@ -10,7 +10,7 @@ using Content.Shared.Roles;
 namespace Content.Shared._DEN.Job;
 
 [ByRefEvent]
-public sealed record GetJobNameEvent
+public sealed partial record GetJobNameEvent
 {
     public bool Handled { get; set; }
     public JobPrototype Job { get; set; }

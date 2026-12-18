@@ -13,7 +13,7 @@ namespace Content.Server.Cargo.Systems
     }
 
     [CVarDefs]
-    public sealed class CargoCVars
+    public sealed partial class CargoCVars
     {
         /// <summary>
         ///     Determines if a trade station spawns in its own FTL map.

@@ -6,7 +6,7 @@
 
 namespace Content.Server.Roles;
 
-public sealed class RoleBriefingSystem : EntitySystem
+public sealed partial class RoleBriefingSystem : EntitySystem
 {
     public override void Initialize()
     {

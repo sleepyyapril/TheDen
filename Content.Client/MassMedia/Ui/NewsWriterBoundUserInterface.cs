@@ -15,7 +15,7 @@ using Robust.Shared.Utility;
 namespace Content.Client.MassMedia.Ui;
 
 [UsedImplicitly]
-public sealed class NewsWriterBoundUserInterface : BoundUserInterface
+public  NewsWriterBoundUserInterface : BoundUserInterface
 {
     [ViewVariables]
     private NewsWriterMenu? _menu;

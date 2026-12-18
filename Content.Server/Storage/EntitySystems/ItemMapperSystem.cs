@@ -17,5 +17,5 @@ namespace Content.Server.Storage.EntitySystems
 {
     /// <inheritdoc/>
     [UsedImplicitly]
-    public sealed class ItemMapperSystem : SharedItemMapperSystem {}
+    public sealed partial class ItemMapperSystem : SharedItemMapperSystem {}
 }

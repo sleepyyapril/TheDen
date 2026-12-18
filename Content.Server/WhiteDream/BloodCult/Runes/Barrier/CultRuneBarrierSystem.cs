@@ -5,7 +5,7 @@
 
 namespace Content.Server.WhiteDream.BloodCult.Runes.Barrier;
 
-public sealed class CultRuneBarrierSystem : EntitySystem
+public sealed partial class CultRuneBarrierSystem : EntitySystem
 {
     public override void Initialize()
     {

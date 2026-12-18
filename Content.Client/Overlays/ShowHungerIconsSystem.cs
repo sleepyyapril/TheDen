@@ -14,7 +14,7 @@ using Content.Shared.StatusIcon.Components;
 
 namespace Content.Client.Overlays;
 
-public sealed class ShowHungerIconsSystem : EquipmentHudSystem<ShowHungerIconsComponent>
+public  ShowHungerIconsSystem : EquipmentHudSystem<ShowHungerIconsComponent>
 {
     [Dependency] private readonly HungerSystem _hunger = default!;
 

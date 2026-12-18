@@ -10,7 +10,7 @@ using Robust.Shared.Random;
 
 namespace Content.Shared._DEN.Kitchen;
 
-public sealed class SharedButcherySystem : EntitySystem
+public sealed partial class SharedButcherySystem : EntitySystem
 {
     [Dependency] private readonly IRobustRandom _robustRandom = default!;
     [Dependency] private readonly SharedRottingSystem _rotting = default!;

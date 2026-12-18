@@ -14,7 +14,7 @@ namespace Content.Server.GameTicking.Rules;
 /// <summary>
 /// Handles storing grids from <see cref="RuleLoadedGridsEvent"/> and antags spawning on their spawners.
 /// </summary>
-public sealed class RuleGridsSystem : GameRuleSystem<RuleGridsComponent>
+public sealed partial class RuleGridsSystem : GameRuleSystem<RuleGridsComponent>
 {
     [Dependency] private readonly EntityWhitelistSystem _whitelist = default!;
     [Dependency] private readonly SharedTransformSystem _transform = default!;

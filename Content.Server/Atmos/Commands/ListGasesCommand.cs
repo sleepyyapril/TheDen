@@ -18,7 +18,7 @@ using Robust.Shared.Console;
 namespace Content.Server.Atmos.Commands
 {
     [AdminCommand(AdminFlags.Debug)]
-    public sealed class ListGasesCommand : IConsoleCommand
+    public sealed partial class ListGasesCommand : IConsoleCommand
     {
         public string Command => "listgases";
         public string Description => "Prints a list of gases and their indices.";

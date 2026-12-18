@@ -17,7 +17,7 @@ using System.Linq;
 
 namespace Content.Server._Impstation.Radiation.Systems;
 
-public sealed class RadiationNoticingSystem : EntitySystem
+public sealed partial class RadiationNoticingSystem : EntitySystem
 {
     [Dependency] private readonly IRobustRandom _random = default!;
     [Dependency] private readonly SharedPopupSystem _popupSystem = default!;

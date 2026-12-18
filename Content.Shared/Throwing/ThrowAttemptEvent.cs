@@ -10,7 +10,7 @@
 
 namespace Content.Shared.Throwing
 {
-    public sealed class ThrowAttemptEvent : CancellableEntityEventArgs
+    public sealed partial class ThrowAttemptEvent : CancellableEntityEventArgs
     {
         public ThrowAttemptEvent(EntityUid uid, EntityUid itemUid)
         {
@@ -26,5 +26,5 @@ namespace Content.Shared.Throwing
     /// <summary>
     /// Raised when we try to pushback an entity from throwing
     /// </summary>
-    public sealed class ThrowPushbackAttemptEvent : CancellableEntityEventArgs {}
+    public sealed partial class ThrowPushbackAttemptEvent : CancellableEntityEventArgs {}
 }

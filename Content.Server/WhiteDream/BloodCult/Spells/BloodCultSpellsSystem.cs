@@ -27,7 +27,7 @@ using Robust.Shared.Utility;
 
 namespace Content.Server.WhiteDream.BloodCult.Spells;
 
-public sealed class BloodCultSpellsSystem : EntitySystem
+public sealed partial class BloodCultSpellsSystem : EntitySystem
 {
     [Dependency] private readonly IPrototypeManager _proto = default!;
 

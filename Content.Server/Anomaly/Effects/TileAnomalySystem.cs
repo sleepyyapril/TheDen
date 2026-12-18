@@ -19,7 +19,7 @@ using Robust.Shared.Random;
 
 namespace Content.Server.Anomaly.Effects;
 
-public sealed class TileAnomalySystem : SharedTileAnomalySystem
+public sealed partial class TileAnomalySystem : SharedTileAnomalySystem
 {
     [Dependency] private readonly SharedAnomalySystem _anomaly = default!;
     [Dependency] private readonly ITileDefinitionManager _tiledef = default!;

@@ -13,7 +13,7 @@ namespace Content.Server._DEN.Hub;
 /// <summary>
 /// This handles refreshing the server hub.
 /// </summary>
-public sealed class HubRefreshSystem : EntitySystem
+public sealed partial class HubRefreshSystem : EntitySystem
 {
     [Dependency] private readonly IConfigurationManager _cfg = null!;
     [Dependency] private readonly IGameTiming _timing = null!;

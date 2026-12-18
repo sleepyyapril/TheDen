@@ -7,7 +7,7 @@ using System.Text;
 
 namespace Content.Client.Instruments.MidiParser;
 
-public sealed class MidiStreamWrapper
+public  MidiStreamWrapper
 {
     private readonly MemoryStream _stream;
     private byte[] _buffer;

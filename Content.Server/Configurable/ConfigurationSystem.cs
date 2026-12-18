@@ -22,7 +22,7 @@ using static Content.Shared.Configurable.ConfigurationComponent;
 
 namespace Content.Server.Configurable;
 
-public sealed class ConfigurationSystem : EntitySystem
+public sealed partial class ConfigurationSystem : EntitySystem
 {
     [Dependency] private readonly UserInterfaceSystem _uiSystem = default!;
     [Dependency] private readonly SharedToolSystem _toolSystem = default!;
@@ -92,7 +92,7 @@ public sealed class ConfigurationSystem : EntitySystem
     /// <summary>
     /// Sent when configuration values got changes
     /// </summary>
-    public sealed class ConfigurationUpdatedEvent : EntityEventArgs
+    public sealed partial class ConfigurationUpdatedEvent : EntityEventArgs
     {
         public ConfigurationComponent Configuration;
 

@@ -11,7 +11,7 @@ using Robust.Shared.Timing;
 
 namespace Content.Client.Disposal.UI;
 
-public sealed class PressureBar : ProgressBar
+public  PressureBar : ProgressBar
 {
     public bool UpdatePressure(TimeSpan fullTime)
     {

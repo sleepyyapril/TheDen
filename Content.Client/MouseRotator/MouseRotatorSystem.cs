@@ -17,7 +17,7 @@ using Robust.Shared.Timing;
 namespace Content.Client.MouseRotator;
 
 /// <inheritdoc/>
-public sealed class MouseRotatorSystem : SharedMouseRotatorSystem
+public  MouseRotatorSystem : SharedMouseRotatorSystem
 {
     [Dependency] private readonly IInputManager _input = default!;
     [Dependency] private readonly IPlayerManager _player = default!;

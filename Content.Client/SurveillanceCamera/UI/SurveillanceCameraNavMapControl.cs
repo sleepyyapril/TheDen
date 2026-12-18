@@ -11,7 +11,7 @@ using Content.Shared.SurveillanceCamera.Components;
 
 namespace Content.Client.SurveillanceCamera.UI;
 
-public sealed class SurveillanceCameraNavMapControl : NavMapControl
+public  SurveillanceCameraNavMapControl : NavMapControl
 {
     [Dependency] private readonly IEntityManager _entityManager = default!;
     [Dependency] private readonly IResourceCache _resourceCache = default!;

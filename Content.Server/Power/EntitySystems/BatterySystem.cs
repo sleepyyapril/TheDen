@@ -34,7 +34,7 @@ using Robust.Shared.Timing;
 namespace Content.Server.Power.EntitySystems
 {
     [UsedImplicitly]
-    public sealed class BatterySystem : EntitySystem
+    public sealed partial class BatterySystem : EntitySystem
     {
         [Dependency] private readonly SharedContainerSystem _containers = default!; // WD EDIT
         [Dependency] protected readonly IGameTiming Timing = default!;

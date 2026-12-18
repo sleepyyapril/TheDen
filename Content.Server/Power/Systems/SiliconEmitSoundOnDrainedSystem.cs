@@ -11,7 +11,7 @@ using Content.Shared.Mobs;
 
 namespace Content.Server.Silicon;
 
-public sealed class EmitSoundOnCritSystem : EntitySystem
+public sealed partial class EmitSoundOnCritSystem : EntitySystem
 {
     [Dependency] private readonly EmitSoundSystem _emitSound = default!;
     public override void Initialize()

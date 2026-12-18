@@ -13,7 +13,7 @@ using Robust.Client.UserInterface;
 
 namespace Content.Client.Cargo.BUI;
 
-public sealed class CargoPalletConsoleBoundUserInterface : BoundUserInterface
+public  CargoPalletConsoleBoundUserInterface : BoundUserInterface
 {
     [ViewVariables]
     private CargoPalletMenu? _menu;

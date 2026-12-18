@@ -11,7 +11,7 @@ using HAlignment = Robust.Client.UserInterface.Control.HAlignment;
 
 namespace Content.Client._DEN.Hub;
 
-public sealed class HubPanelUtils
+public  HubPanelUtils
 {
     public static RichTextLabel SetupTitleLabel(HubServer server)
     {

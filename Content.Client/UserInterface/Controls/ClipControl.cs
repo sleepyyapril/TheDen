@@ -13,7 +13,7 @@ namespace Content.Client.UserInterface.Controls;
 /// Pretends to child controls that there's infinite space.
 /// This can be used to make something like a <see cref="RichTextLabel"/> clip instead of wrapping.
 /// </summary>
-public sealed class ClipControl : Control
+public  ClipControl : Control
 {
     private bool _clipHorizontal = true;
     private bool _clipVertical = true;

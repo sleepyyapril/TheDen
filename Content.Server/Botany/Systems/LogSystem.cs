@@ -18,7 +18,7 @@ using Robust.Shared.Containers;
 
 namespace Content.Server.Botany.Systems;
 
-public sealed class LogSystem : EntitySystem
+public sealed partial class LogSystem : EntitySystem
 {
     [Dependency] private readonly SharedHandsSystem _handsSystem = default!;
     [Dependency] private readonly SharedContainerSystem _containerSystem = default!;

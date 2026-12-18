@@ -376,7 +376,7 @@ public sealed partial class PowerMonitoringWindow
     }
 }
 
-public sealed class PowerMonitoringWindowEntry : PowerMonitoringWindowBaseEntry
+public  PowerMonitoringWindowEntry : PowerMonitoringWindowBaseEntry
 {
     public BoxContainer MainContainer;
     public BoxContainer SourcesContainer;
@@ -425,7 +425,7 @@ public sealed class PowerMonitoringWindowEntry : PowerMonitoringWindowBaseEntry
     }
 }
 
-public sealed class PowerMonitoringWindowSubEntry : PowerMonitoringWindowBaseEntry
+public  PowerMonitoringWindowSubEntry : PowerMonitoringWindowBaseEntry
 {
     public TextureRect? Icon;
 
@@ -464,7 +464,7 @@ public abstract class PowerMonitoringWindowBaseEntry : BoxContainer
     }
 }
 
-public sealed class PowerMonitoringButton : Button
+public  PowerMonitoringButton : Button
 {
     public BoxContainer MainContainer;
     public TextureRect TextureRect;

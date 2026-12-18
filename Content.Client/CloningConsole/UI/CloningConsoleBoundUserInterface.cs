@@ -15,7 +15,7 @@ using Robust.Client.UserInterface;
 namespace Content.Client.CloningConsole.UI
 {
     [UsedImplicitly]
-    public sealed class CloningConsoleBoundUserInterface : BoundUserInterface
+    public  CloningConsoleBoundUserInterface : BoundUserInterface
     {
         [ViewVariables]
         private CloningConsoleWindow? _window;

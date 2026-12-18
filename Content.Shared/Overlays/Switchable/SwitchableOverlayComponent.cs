@@ -52,7 +52,7 @@ public abstract partial class SwitchableOverlayComponent : BaseOverlayComponent
 }
 
 [Serializable, NetSerializable]
-public sealed class SwitchableVisionOverlayComponentState : IComponentState
+public sealed partial class SwitchableVisionOverlayComponentState : IComponentState
 {
     public Color Color;
     public bool IsActive;

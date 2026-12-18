@@ -7,7 +7,7 @@ using Robust.Client.UserInterface.Controls;
 
 namespace Content.Client.UserInterface.Controls;
 
-public sealed class MonotoneCheckBox : CheckBox
+public  MonotoneCheckBox : CheckBox
 {
     public new const string StyleClassCheckBox = "monotoneCheckBox";
     public new const string StyleClassCheckBoxChecked = "monotoneCheckBoxChecked";

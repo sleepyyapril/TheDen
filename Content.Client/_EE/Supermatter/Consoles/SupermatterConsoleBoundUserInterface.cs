@@ -2,7 +2,7 @@ using Content.Shared._EE.Supermatter.Components;
 
 namespace Content.Client._EE.Supermatter.Consoles;
 
-public sealed class SupermatterConsoleBoundUserInterface(EntityUid owner, Enum uiKey) : BoundUserInterface(owner, uiKey)
+public  SupermatterConsoleBoundUserInterface(EntityUid owner, Enum uiKey) : BoundUserInterface(owner, uiKey)
 {
     [ViewVariables]
     private SupermatterConsoleWindow? _menu;

@@ -11,7 +11,7 @@ using Robust.Shared.Console;
 namespace Content.Server._Goobstation.Administration.Commands;
 
 [AdminCommand(AdminFlags.Admin)]
-public sealed class TimeTransferPanelCommand : LocalizedCommands
+public sealed partial class TimeTransferPanelCommand : LocalizedCommands
 {
     [Dependency] private readonly EuiManager _euis = default!;
 

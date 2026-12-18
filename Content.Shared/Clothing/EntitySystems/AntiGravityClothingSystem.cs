@@ -9,7 +9,7 @@ using Content.Shared.Inventory;
 
 namespace Content.Shared.Clothing.EntitySystems;
 
-public sealed class AntiGravityClothingSystem : EntitySystem
+public sealed partial class AntiGravityClothingSystem : EntitySystem
 {
     /// <inheritdoc/>
     public override void Initialize()

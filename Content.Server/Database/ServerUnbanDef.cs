@@ -8,7 +8,7 @@ using Robust.Shared.Network;
 
 namespace Content.Server.Database
 {
-    public sealed class ServerUnbanDef
+    public sealed partial class ServerUnbanDef
     {
         public int BanId { get; }
 

@@ -23,7 +23,7 @@ using Content.Shared.Traits.Assorted.Components;
 
 namespace Content.Client.Traits;
 
-public sealed class ParacusiaSystem : SharedParacusiaSystem
+public  ParacusiaSystem : SharedParacusiaSystem
 {
     [Dependency] private readonly IGameTiming _timing = default!;
     [Dependency] private readonly IPlayerManager _player = default!;

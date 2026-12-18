@@ -10,7 +10,7 @@ namespace Content.Shared.Wieldable;
 /// <summary>
 ///     Raised on the item that has been unwielded.
 /// </summary>
-public sealed class ItemUnwieldedEvent : EntityEventArgs
+public sealed partial class ItemUnwieldedEvent : EntityEventArgs
 {
     public EntityUid? User;
     /// <summary>

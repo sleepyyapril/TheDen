@@ -5,5 +5,5 @@
 
 namespace Content.Server.Destructible.Thresholds
 {
-    public sealed class ActsFlags { }
+    public sealed partial class ActsFlags { }
 }

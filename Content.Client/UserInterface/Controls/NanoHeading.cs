@@ -11,7 +11,7 @@ using Robust.Client.UserInterface.Controls;
 
 namespace Content.Client.UserInterface.Controls
 {
-    public sealed class NanoHeading : Container
+    public  NanoHeading : Container
     {
         private readonly Label _label;
         private readonly PanelContainer _panel;

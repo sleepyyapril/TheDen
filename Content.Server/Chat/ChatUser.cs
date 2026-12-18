@@ -7,7 +7,7 @@ using Content.Shared.Chat;
 
 namespace Content.Server.Chat;
 
-public sealed class ChatUser
+public sealed partial class ChatUser
 {
     /// <summary>
     ///     The unique key associated with this chat user, starting from 1 and incremented.

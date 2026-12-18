@@ -12,7 +12,7 @@ using Content.Server.Abilities.Psionics;
 
 namespace Content.Server.Psionics
 {
-    public sealed class AcceptPsionicsEui : BaseEui
+    public sealed partial class AcceptPsionicsEui : BaseEui
     {
         private readonly PsionicAbilitiesSystem _psionicsSystem;
         private readonly EntityUid _entity;

@@ -9,7 +9,7 @@ using Robust.Shared.Random;
 
 namespace Content.Client.Emp;
 
-public sealed class EmpSystem : SharedEmpSystem
+public  EmpSystem : SharedEmpSystem
 {
     [Dependency] private readonly IRobustRandom _random = default!;
 
