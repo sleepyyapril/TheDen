@@ -247,7 +247,7 @@ namespace Content.Server.Database
             var lastJobLoadout = profile.lastJobLoadout;
             var antags = profile.Antags.Select(a => a.AntagName);
             var traits = profile.Traits.Select(t => t.TraitName);
-            var loadouts = profile.Loadouts.Select(Shared.Clothing.Loadouts.Systems.Loadout (l) => l);
+            var loadouts = profile.Loadouts.Select(Shared.Clothing.Loadouts.Systems.Loadout (Shared.Clothing.Loadouts.Systems.Loadout l) => l);
             var alternateJobTitles = profile.AlternateJobTitles
                 .ToDictionary(title => title.JobId, title => title.AlternateJobTitle);
 
